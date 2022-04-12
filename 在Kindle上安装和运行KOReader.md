@@ -10,7 +10,7 @@
 ## 安装
 除了阅读器本身，还需要安装一个启动器。你可以选择 KPVBooklet 或 KUAL，也可以两者同时安装，需要注意的是 KPVBooklet 只支持运行固件版本为 5.x 的设备，在最近的固件版本 5.x 上可能无法正常运行)(译者注：截止到 2022-4-12，KPVBooklet 仍可在最新的 Kindle OS 5.14.2 上正常工作）。
 
-  1. 将你的 Kindle 越狱，参考[本帖](https://www.mobileread.com/forums/showthread.php?t=320564)或其他，这取决于你的设备（见本页面顶部的注意）。
+  1. 将你的 Kindle 越狱，参考[书伴的教程](https://bookfere.com/category/skills/jailbreak)或 [MobileRead（如果你有英语能力）](https://www.mobileread.com/forums/forumdisplay.php?f=150)。
   2. 安装启动器
       * 安装 KUAL，参考[官方帖子](http://www.mobileread.com/forums/showthread.php?t=203326)。如果你已经越狱，那很大可能你已经有了:)。
       * 安装 KPVBooklet，参考[这个 Wiki 页面](https://github.com/koreader/kpvbooklet/wiki)。
