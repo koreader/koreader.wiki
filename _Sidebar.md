@@ -83,12 +83,12 @@
 
 
 
-# [简体中文](https://github.com/koreader/koreader/wiki/KOReader维基)
+# [简体中文](https://github.com/koreader/koreader/wiki/KOReader-Wiki-CN)
 
-  * [KOReader手势操作](https://github.com/koreader/koreader/wiki/KOReader手势操作)
-  * [KOReader用户手册](https://github.com/koreader/koreader/wiki/KOReader用户手册)
-  * [在Kindle上安装和运行KOReader](https://github.com/koreader/koreader/wiki/在Kindle上安装和运行KOReader)
-  * [如何在Kobo上安装KOReader](https://github.com/koreader/koreader/wiki/如何在Kobo上安装KOReader)
+  * [KOReader 手势操作](https://github.com/koreader/koreader/wiki/KOReader手势操作)
+  * [KOReader 用户手册](https://github.com/koreader/koreader/wiki/KOReader用户手册)
+  * [在 Kindle 上安装和运行 KOReader](https://github.com/koreader/koreader/wiki/在Kindle上安装和运行KOReader)
+  * [在 Kobo 上安装和运行 KOReader](https://github.com/koreader/koreader/wiki/如何在Kobo上安装KOReader)
   * [更改默认设置](https://github.com/koreader/koreader/wiki/更改默认设置)
   * [更新日志](https://github.com/koreader/koreader/wiki/更新日志)
   * [进度同步](https://github.com/koreader/koreader/wiki/进度同步)
