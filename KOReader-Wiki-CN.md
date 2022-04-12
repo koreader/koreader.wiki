@@ -1,9 +1,9 @@
 <img align="right" src="https://github.com/koreader/koreader/raw/master/resources/koreader.png" height="256" width="256" />
-欢迎来到 <strong>Kindle/Kobo Open Reader (KOReader)</strong> 的维基文档！
+欢迎来到 <strong>Kindle/Kobo Open Reader (KOReader)</strong> 的 Wiki 文档！
 
 你可以在[下载页](https://github.com/koreader/koreader/releases)中获得最新版本的 KOReader。
 
-其他语言版本的维基文档：
+其他语言版本的 Wiki 文档：
 
 * [English](https://github.com/koreader/koreader/wiki)
 
@@ -21,7 +21,7 @@ KOReader 基于 kindlepdfviewer 重写。kindlepdfviewer 项目由 [hawhill](htt
 * [在 PocketBook 上使用 KOReader](http://www.mobileread.com/forums/showthread.php?t=254659)
 * [在 Android 上使用 KOReader](http://www.mobileread.com/forums/showthread.php?t=240617)
 
-关于在更多其他设备上的使用请查看 [NiLuJe 的编译版本](http://www.mobileread.com/forums/showpost.php?p=2658945&postcount=2)。你能在里面找到 KOReader 在没有触摸屏的 Kindle 上的使用方法。（大概一周左右编译一个版本，没有 stable、nightly 标签）
+~~关于在更多其他设备上的使用请查看 [NiLuJe 的编译版本](http://www.mobileread.com/forums/showpost.php?p=2658945&postcount=2)。你能在里面找到 KOReader 在没有触摸屏的 Kindle 上的使用方法。（大概一周左右编译一个版本，没有 stable、nightly 标签）~~ 已废弃
 
 ## 使用指南 ##
 
@@ -32,10 +32,10 @@ KOReader 基于 kindlepdfviewer 重写。kindlepdfviewer 项目由 [hawhill](htt
 
 ### 开始 ###
 
-* [[在 Kindle 上安装|在Kindle上安装和运行KOReader]]
-* [[在 Kobo 上安装|如何在Kobo上安装KOReader]]
+* [[在 Kindle 上安装|在 Kindle 上安装和运行 KOReader]]
+* [[在 Kobo 上安装|在 Kobo 上安装和运行 KOReader]]
 * [[在 PocketBook 上安装|Installation-on-PocketBook-devices]]
-* [[KOReader 手势操作|KOReader手势操作]]
+* [[KOReader 手势操作|了解如何使用 KOReader 手势操作]]
 * [[字典支持|Dictionary-support]]
 * [[维基百科支持|Wikipedia-support]]
 * [[OPDS 支持|OPDS-support]]
