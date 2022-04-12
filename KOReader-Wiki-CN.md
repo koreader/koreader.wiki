@@ -32,10 +32,10 @@ KOReader 基于 kindlepdfviewer 重写。kindlepdfviewer 项目由 [hawhill](htt
 
 ### 开始 ###
 
-* [[在 Kindle 上安装|在 Kindle 上安装和运行 KOReader]]
-* [[在 Kobo 上安装|在 Kobo 上安装和运行 KOReader]]
+* [[在 Kindle 上安装|在Kindle上安装和运行KOReader]]
+* [[在 Kobo 上安装|如何在Kobo上安装KOReader]]
 * [[在 PocketBook 上安装|Installation-on-PocketBook-devices]]
-* [[KOReader 手势操作|了解如何使用 KOReader 手势操作]]
+* [[KOReader 手势操作|KOReader手势操作]]
 * [[字典支持|Dictionary-support]]
 * [[维基百科支持|Wikipedia-support]]
 * [[OPDS 支持|OPDS-support]]
