@@ -2,7 +2,7 @@
 
 # KOReader WIKI
 
-[简体中文](wiki/KOReader维基)
+[简体中文](wiki/KOReader Wiki CN)
 
 _KOReader is a document viewer for E-ink devices. Supported document formats include PDF, DjVu, XPS, CBZ, FB2, PDB, TXT, HTML, RTF, CHM, EPUB, DOC, MOBI, and ZIP files. The latest Kindle and Kobo devices are supported. The original software stays available to use after installation._
 
