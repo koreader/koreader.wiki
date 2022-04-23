@@ -1,9 +1,15 @@
+### How to lookup a word
+
 KOReader supports dictionary lookup in EPUB and even in scanned PDF/DJVU documents.
 All you need to do to select a phrase for the dictionary and Wikipedia is hold on a word, or hold and drag to select multiple words for other functions.
 
 [![Dictionary lookup](https://github.com/koreader/koreader/wiki/screenshots/dictionary_lookup.png)](https://github.com/koreader/koreader/wiki/screenshots/dictionary_lookup.png)
 
-To use the dictionary lookup function, you first need to install one or more dictionaries in the [StarDict](https://en.wikipedia.org/wiki/StarDict) format. A list of freely available dictionaries can be found on the [Firedict site](https://tuxor1337.frama.io/firedict/dictionaries.html). ([Firedict](https://tuxor1337.github.io/firedict/) "is a simple offline dictionary software for Firefox OS with support for the StarDict format.")
+### How to install a dictionary
+
+To use the dictionary lookup function, you first need to install one or more dictionaries in the [StarDict](https://en.wikipedia.org/wiki/StarDict) format. 
+
+The StarDict format dictionary files have suffixes `*.idx`, `*.ifo` or `*.ifo.gz`, `*.dict` or `*.dict.dz`.
 
 The dictionaries need to be installed into one of those directories:
   * `/sdcard/koreader/data/dict` directory for Android
@@ -14,16 +20,20 @@ The dictionaries need to be installed into one of those directories:
   * `$HOME/.config/koreader/data/dict` directory for Linux
   * `$HOME/Library/Application Support/data/dict` directory for macOS
 
-Since *v2020.04* you can override the directory where dictionaries are installed. This is useful if your device has more than one app that can deal with stardict dictionaries to avoid duplicities.
+Since *v2020.04* you can override the directory where dictionaries are installed. This is useful if your device has more than one app that can deal with StarDict dictionaries to avoid duplicates.
 
 You'll need to add the full path to `defaults.persistent.lua`
 
 For example:
 `STARDICT_DATA_DIR = "/mnt/onboard/.adds/vlasovsoft/dictionary"`
 
-# 
+### Where to find  dictionaries
 
-The StarDict format dictionary files have suffixes `*.idx`, `*.ifo` or `*.ifo.gz`, `*.dict` or `*.dict.dz`.
+- The [ebook-reader-dict](https://github.com/BoboTiG/ebook-reader-dict) project provides StarDict version of daily dumps of (Wiktionary)[https://www.wiktionary.org/] monolingual dictionaries for a variety of languages
+- The [WikDict](https://www.wikdict.com) project provides bilingual StarDict dictionaries ([download link](https://www.wikdict.com/page/download)) based on (Wiktionary)[https://www.wiktionary.org/] for a lot of language pairs
+- The [DictInfo](https://www.dictinfo.com/) website provides outdated monolingual dictionaries base on (Wiktionary)[https://www.wiktionary.org/]
+- The [Firedict site](https://tuxor1337.frama.io/firedict/dictionaries.html) contains a list of freely available dictionaries
+- One can convert between different dictionaries version using [PyGlossary](https://github.com/ilius/pyglossary)
 
 ### HTML encoding within StarDict dictionaries supported
 
