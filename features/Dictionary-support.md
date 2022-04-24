@@ -29,11 +29,14 @@ For example:
 
 ### Where to find  dictionaries
 
-- The [ebook-reader-dict](https://github.com/BoboTiG/ebook-reader-dict) project provides StarDict version of daily dumps of [Wiktionary](https://www.wiktionary.org/) monolingual dictionaries for a variety of languages
-- The [WikDict](https://www.wikdict.com) project provides bilingual StarDict dictionaries ([download link](https://www.wikdict.com/page/download)) based on [Wiktionary](https://www.wiktionary.org/) for a lot of language pairs
-- The [DictInfo](https://www.dictinfo.com/) website provides outdated monolingual dictionaries based on [Wiktionary](https://www.wiktionary.org/)
-- The [Firedict site](https://tuxor1337.frama.io/firedict/dictionaries.html) contains a list of freely available dictionaries
-- One can convert between different dictionaries formats using [PyGlossary](https://github.com/ilius/pyglossary)
+- The [ebook-reader-dict](https://github.com/BoboTiG/ebook-reader-dict) project provides StarDict version of daily dumps of [Wiktionary](https://www.wiktionary.org/) monolingual dictionaries for a variety of languages.
+- The [WikDict](https://www.wikdict.com) project provides bilingual StarDict dictionaries ([download link](https://www.wikdict.com/page/download)) based on [Wiktionary](https://www.wiktionary.org/) for a lot of language pairs.
+- The [DictInfo](https://www.dictinfo.com/) website provides outdated monolingual dictionaries based on [Wiktionary](https://www.wiktionary.org/).
+- The [Firedict site](https://tuxor1337.frama.io/firedict/dictionaries.html) contains a list of freely available dictionaries.
+- One can convert between different dictionaries formats using [PyGlossary](https://github.com/ilius/pyglossary).
+- Some freely available dictionaries can be converted to the StarDict format with [stardicter](https://blog.cihar.com/archives/2017/01/27/stardicter-011/). See also [wiktionary-to-stardict](https://gitlab.com/artefact2/wiktionary-to-stardict).
+- You may also be able to use `DICT` files used by the [standard dictd daemon](https://manpages.debian.org/dictd) and the related [dict packages](https://packages.debian.org/search?keywords=dict-) that contain `.dict` files. Those files can be converted to `stardict` format using the `/usr/lib/stardict-tools/dictd2dic` command provided in the `stardict-tools` package, although it seems to fail to create the necessary metadata files like the `.ifo` file.
+- You can download dictionaries from the internet within KOReader as shown [here.](https://github.com/koreader/koreader/wiki/Dictionary-download)
 
 ### HTML encoding within StarDict dictionaries supported
 
@@ -101,12 +104,6 @@ blockquote{
 Here is the screenshot of how it was before with `sametypesequence=x` by default, and after making it `sametypesequence=h` and adding `.lua` and `.css`:
 ![](https://i.imgur.com/0PViowR.png)
 
-### Converting from other sources
-
-Some freely available dictionaries can be converted to the StarDict format with [stardicter](https://blog.cihar.com/archives/2017/01/27/stardicter-011/). See also [wiktionary-to-stardict](https://gitlab.com/artefact2/wiktionary-to-stardict).
-
-You may also be able to use `DICT` files used by the [standard dictd daemon](https://manpages.debian.org/dictd) and the related [dict packages](https://packages.debian.org/search?keywords=dict-) that contain `.dict` files. Those files can be converted to `stardict` format using the `/usr/lib/stardict-tools/dictd2dic` command provided in the `stardict-tools` package, although it seems to fail to create the necessary metadata files like the `.ifo` file.
-
 ### Dictionary lookups in scanned pages
 
 KOReader has a built-in OCR engine for recognizing words in scanned PDF/DJVU pages. In order to use OCR in scanned pages, you need to install respective Tesseract trained data and add new document languages to `koreader/defaults.lua`, if your language is other than English or Chinese.
@@ -123,11 +120,6 @@ DKOPTREADER_CONFIG_DOC_LANGS_CODE = {"eng", "chi_sim"}    -- language code, make
 For example, for Kazakh these would be `Kazakh` and `kaz`; for Russian - `Russian` and `rus`, etc. If you are unsure of the code for your language, look at the tessdata first.
 
 `Forced OCR` option make KOReader to ignore any built-in text layers that come with pdf/djvu and use only OCR tessdata instead.
-
-
-### Dictionaries can be downloaded from the internet
-
-You can download dictionaries from the internet as shown [here.](https://github.com/koreader/koreader/wiki/Dictionary-download)
 
 ### Sorting how dictionaries are displayed
 
