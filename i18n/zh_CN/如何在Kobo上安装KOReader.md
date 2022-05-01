@@ -15,6 +15,14 @@ __基于Filemonitor的旧版安装教程:__
 - 安装"Files Monitor"，参看 (http://www.mobileread.com/forums/showthread.php?t=218283).
 - 将余下的KoboRoot.tgz和koreader文件夹解压到".kobo"目录. 
 
+__基于Baskerville的fmon安装教程:__
+先安装Baskerville的fmon, 参看 https://github.com/baskerville/fmon/releases
+
+- 用USB线连接阅读器与电脑，在阅读器的根目录下新增一个名为icons的资料夹，再把 Koreader里的图档Koreader.png复制进去，安全退出kobo。
+- 点选kobo上的My Collections，增加一个Collection，把刚刚出现的Koreader缩图加入Collection，之后点开缩图， 再回首页，重启kobo。
+- 重新连接电脑，把fmon解压缩到阅读器的根目录下（会出现两个次目录：.adds和 .kobo）
+- 把Koreader的资料夹解压缩到.adds里，安全退出kobo，耐心等待刷新重启。
+
 在主界面选择KOReader图片会启动KOReader. 安装过程很简单吧？不过要注意，那张图片的处理要细心些(严格按照上面的教程一步一步执行)如果这是你初次安装koreader, 执行了恢复工厂设置，或不小心将这个图片删除了，你的机子在开机时有可能会不断地自动启动到koreader, 除非恢复工厂设置，不然无法退出。
 
 # 升级
