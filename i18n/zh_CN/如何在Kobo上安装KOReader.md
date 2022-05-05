@@ -2,6 +2,15 @@
 __下载适合Kobo使用的KOReader:__
 - 到[测试版下载页面](https://github.com/koreader/koreader/releases)或[稳定版下载页面](https://github.com/koreader/koreader/releases/tag/v2014.04-stable)，选择名称为koreader-kobo-arm开头的压缩包下载。
 
+__重要讯息:__
+
+在韧体4.17版以上，Nickel会尝试索引隐藏目录中的内容，而KOReader碰巧就在其中;)。
+
+如果选择手动安装KOReader，首先检查Kobo配置文件(.kobo/kobo/kobo eReader.conf) 包含:
+
+[FeatureSettings]
+ExcludeSyncFolders=(\\.(?!kobo|adobe).+|([^.][^/]*/)+\\..+)
+
 __基于Start Menu的新版安装教程:__
 - 安装 "Start Menu"，参看 (http://www.mobileread.com/forums/showthread.php?t=233259)
 - 将koreader文件夹解压到Kobo机子里的".kobo"目录 (KoboRoot.tgz和koreader.png两文件不用，它们是给基于旧版本的Filemonitor使用的. 见下文.). 
