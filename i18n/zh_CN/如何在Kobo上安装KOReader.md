@@ -9,7 +9,6 @@ __重要讯息:__
 如果选择手动安装KOReader，首先检查Kobo配置文件(.kobo/kobo/kobo eReader.conf) 包含:
 
 [FeatureSettings]
-
 ExcludeSyncFolders=(\\.(?!kobo|adobe).+|([^.][^/]*/)+\\..+)
 
 __基于Start Menu的新版安装教程:__
