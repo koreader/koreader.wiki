@@ -1,5 +1,5 @@
 ## Installation
-You need to obtain a recent PocketBook package from [the releases page](https://github.com/koreader/koreader/releases). Then unzip the archive on your computer. There will be two directories in the unzipped directory, namely `applications` and `system`. To see if your device is currently supported, you can try searching for it [here](https://github.com/koreader/koreader/blob/master/frontend/device/pocketbook/device.lua).
+You need to obtain a recent PocketBook package from [the releases page](https://github.com/koreader/koreader/releases). Then unzip the archive on your computer. There will be two directories in the unzipped directory, namely `applications` and `system`.
 
 1. Install KOReader in the applications menu
     1. copy and merge the `applications` directory in the unzipped archive into your PocketBook's USB root directory
