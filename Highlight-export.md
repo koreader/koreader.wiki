@@ -9,7 +9,7 @@ You can select one or more export targets from the **Export Highlights > Choose 
 Get your Readwise authorization token from here: https://readwise.io/access_token
 
 ### Joplin
-
+See Joplin setup instructions here: https://github.com/koreader/koreader/wiki/Joplin
 
 ### Markdown Formatting
 You can configure Markdown formatting by navigating to **Export Highlights > Choose Formats and Services > Markdown**.
