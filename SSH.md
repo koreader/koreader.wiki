@@ -1,4 +1,4 @@
-####**available on kobo, kindle, cervantes**
+**available on kobo, kindle, cervantes**
 
 In KOReader the _SSH server_ settings are under Network in the _tools menu_ (Cog icon).
 
