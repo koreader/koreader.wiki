@@ -1,3 +1,5 @@
+####**available on kobo, kindle, cervantes**
+
 In KOReader the _SSH server_ settings are under Network in the _tools menu_ (Cog icon).
 
 The ssh server is dropbear. Openssh's sftp server is also installed.
