@@ -7,7 +7,7 @@ You need to obtain a recent PocketBook package from [the releases page](https://
 1. Associate file extensions so that koreader opens given file formats from main explorer
     1. Run koreader app
     2. Tap the "gear" settings menu
-    3. Device->Associcate file extensions->Enable all
+    3. Device->Associate file extensions->Enable all
     4. If the menu is missing, you need to remove `system/config/extensions.cfg` as koreader refuses to overwrite your custom definitions.
 
 
