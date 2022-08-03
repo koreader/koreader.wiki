@@ -37,7 +37,7 @@ Connect the device to your computer as an USB share and retrieve the file. Paths
 |  Platform |  Path  |
 |---|---|
 | **Kobo**  |  `koreader/crash.log` |
-| **Kindle**  | `.adds/koreader/crash.log`  | 
+| **Kindle**  | `koreader/crash.log`  | 
 | **Pocketbook**  |  `applications/koreader/crash.log` |
 
 2.2 SSH
@@ -46,6 +46,7 @@ Get the file directly from your device using ssh/scpy. Paths are absolute.
 
 |  Platform |  Path  |
 |---|---|
+| **Kindle**  |  `/mnt/us/koreader/crash.log` |
 | **Cervantes**  |  `/mnt/private/koreader/crash.log` |
 | **Remarkable**  | `/opt/koreader/crash.log`  | 
 
