@@ -1,5 +1,3 @@
-[fix me or just put me in credits]: shameless copy of https://freshrss.github.io/FreshRSS/en/contributing.html
-
 ## Bug reporting 101
 
 Have you found a bug? Don’t panic, here are some steps to report it with ease:
@@ -44,3 +42,7 @@ If you have to create a new ticket, please try to keep in mind the following adv
     <sub>1</sub> Connect to computer as an USB share and copy that file.
 
     <sub>2</sub> Use `scpy` (or similar Windows app?) to get the log (ie: `scpy root@ip:/path/to/crash.log crash.log`)
+
+## Credits
+
+Part of this text is a verbatim copy of https://freshrss.github.io/FreshRSS/en/contributing.html. Thanks!
