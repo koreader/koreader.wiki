@@ -61,7 +61,7 @@ Since now, whatever book you open last in KOReader should end up as a screensave
 1. Go to `System settings -> Personalize -> Logos -> Power-off Logo`
 2. Select `Random logo`
 3. Open any book in Koreader
-4. Go to `Settings -> Screen -> Save cover image`
+4. Go to `Settings -> Screen -> Cover Image -> Save cover image`
 5. Select `Save book cover`
 6. Select `Set system screensaver image`
 7. Set path to: `/mnt/ext1/system/logo/offlogo/cover.bmp` and save ***
