@@ -4,9 +4,9 @@ Saves the cover image of the current book in a file
 
 ## Introduction
 
-This plugin works as a workaround to solve the lack of support for screensaver in android e-ink devices. While it can be useful in other brands it was tested on **Tolinos** only.
+This plugin works as a workaround to solve the lack of support for screensaver in android e-ink devices. While it can be useful in other brands it was designed and intended for **Tolinos** only.
 
-When you have a book opened, you can find the plugin in the menu `Gear->Screen->Save cover image`
+When you have a book opened, you can find the plugin in the menu `Gear->Screen->Cover Image`
 
 There you can 
 1. enter the filename to save the cover image.
@@ -64,7 +64,9 @@ Since now, whatever book you open last in KOReader should end up as a screensave
 4. Go to `Settings -> Screen -> Save cover image`
 5. Select `Save book cover`
 6. Select `Set system screensaver image`
-7. Set path to: `/mnt/ext1/system/logo/offlogo/cover.bmp` and save
+7. Set path to: `/mnt/ext1/system/logo/offlogo/cover.bmp` and save ***
 8. Check `Save book cover`
 9. Select `Size, background and format`
 10. Check `Scale, gray background` and `BMP file format`
+
+***: if that doesn't work use "pb_shutdownlogo.bmp" instead. (Tested on Pocketbook Era)
