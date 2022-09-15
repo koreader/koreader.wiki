@@ -43,6 +43,14 @@ When wanting to install the KOReader APK through ADB, then follow these steps:
 - run `adb install ./koreader.apk` (replace `./koreader.apk` with the path to the APK)
 - wait for the command to finish and KOReader is installed
 
+## Tolino System Updates while KOReader is installed
+
+Due to how Tolino is set-up (at least in Vision 5), there are 2 important partitions:
+- System, ~500mb - stores the system and extra apps
+- Data, ~5GB (on a Vision 5)
+
+Tolino's base system consumes ~200mb and update packages are commonly ~100-170mb only are getting downloaded to the system partition, but this can get close to the limit already, but with KOReader installed and unpacked which is around ~40mb apk size and ~100mb unpackaged extra size, this can result in too low space for a update, so the workaround is to `Clean Data` of KOReader App before installing. This will not delete any configuration or books (with default paths) and will only delete the unpacked files from KOReader.
+
 ## Extra Notes
 
 - it is recommended to install a separate APK for a Home Screen, because KOReader itself is not a Home Screen and Tolino does not start other apps, so the only other way would be through ADB
