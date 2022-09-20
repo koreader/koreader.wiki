@@ -32,6 +32,7 @@ Since *v2020.04* you can override the directory where dictionaries are installed
 - Some freely available dictionaries can be converted to the StarDict format with [stardicter](https://blog.cihar.com/archives/2017/01/27/stardicter-011/). See also [wiktionary-to-stardict](https://gitlab.com/artefact2/wiktionary-to-stardict).
 - You may also be able to use `DICT` files used by the [standard dictd daemon](https://manpages.debian.org/dictd) and the related [dict packages](https://packages.debian.org/search?keywords=dict-) that contain `.dict` files. Those files can be converted to `stardict` format using the `/usr/lib/stardict-tools/dictd2dic` command provided in the `stardict-tools` package, although it seems to fail to create the necessary metadata files like the `.ifo` file.
 - You can download dictionaries from the internet within KOReader as shown [here.](https://github.com/koreader/koreader/wiki/Dictionary-download)
+- [Fictionaries](https://fictionary.gumroad.com/) provides dictionaries for various speculative fiction books and series.
 
 ### HTML encoding within StarDict dictionaries supported
 
