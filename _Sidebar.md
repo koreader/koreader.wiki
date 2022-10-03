@@ -90,5 +90,6 @@
   * [在 Kindle 上安装和运行 KOReader](https://github.com/koreader/koreader/wiki/在Kindle上安装和运行KOReader)
   * [在 Kobo 上安装和运行 KOReader](https://github.com/koreader/koreader/wiki/如何在Kobo上安装KOReader)
   * [更改默认设置](https://github.com/koreader/koreader/wiki/更改默认设置)
+  * [笔画输入法](https://github.com/koreader/koreader/wiki/笔画输入法)
   * [更新日志](https://github.com/koreader/koreader/wiki/更新日志)
   * [进度同步](https://github.com/koreader/koreader/wiki/进度同步)
