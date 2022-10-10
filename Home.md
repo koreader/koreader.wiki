@@ -10,7 +10,7 @@ _KOReader is a document viewer for E-ink devices. Supported document formats inc
 * saving and exporting notes to files or Evernote 
 * custom `.ttf` [[Fonts]] and stardict dictionaries
 * cloud storage (Dropbox, FTP) and synchronization
-* content providers: [Wikipedia](https://github.com/koreader/koreader/wiki/Wikipedia-support), [OPDS](https://github.com/koreader/koreader/wiki/OPDS-support) and Goodreads
+* content providers: [Wikipedia](https://github.com/koreader/koreader/wiki/Wikipedia-support) and [OPDS](https://github.com/koreader/koreader/wiki/OPDS-support)
 
 An extended survey can be found on [[Features list]] or jump directly to [Configuration](#configuration), [Community](#community).
 
