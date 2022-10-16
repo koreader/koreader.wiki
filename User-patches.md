@@ -6,7 +6,7 @@ For implementing or applying such patches only limited support _might_ be given 
 # Installation
 It is necessary to create a subfolder named `patches` in the `koreader` folder. (On Android this folder is located on the SD-card.)
 
-The patch can than be put into a file in `koreader\patches`.
+The patch can than be put into a file in `koreader\patches`. The content of the file has to be `Lua` code and the extension of the file as to be `.lua`
 
 The name of a patch has to start witch a number followed by a minus (`1234-name-of-the-patch.lua`).
 
@@ -27,6 +27,7 @@ The following list will show available patches with their `name`; `download-link
 ## Device independent
 * `2-TOC-title-patch.lua`; https://gist.github.com/zwim/1edcd34ef8a59166f203d5ee8c08f7e3; adds a button in the table of contents to toggle between the book name and `Table of contents`; the selection is book specific, this was the origin of developing user-patches (thanks to @poire-z).
 * `2-overlap_arrow_32.lua`; https://github.com/koreader/koreader/files/9035314/2-overlap_arrow_32.lua.txt;  How can I modify arrow of page overlap function? #9181;
+* `2-no-jump-in-flipping-mode.lua; https://github.com/koreader/koreader/files/9033370/2-no-jump-in-flipping-mode.lua.txt; Is it possbile to disable touch (navigate) property of the progress bar ? #9277; remove the `txt` extension
 
 ## Device specific
 
