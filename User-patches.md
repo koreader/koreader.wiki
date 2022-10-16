@@ -27,7 +27,9 @@ The following list will show available patches with their `name`; `download-link
 ## Device independent
 * `2-TOC-title-patch.lua`; https://gist.github.com/zwim/1edcd34ef8a59166f203d5ee8c08f7e3; adds a button in the table of contents to toggle between the book name and `Table of contents`; the selection is book specific, this was the origin of developing user-patches (thanks to @poire-z).
 * `2-overlap_arrow_32.lua`; https://github.com/koreader/koreader/files/9035314/2-overlap_arrow_32.lua.txt;  How can I modify arrow of page overlap function? #9181;
-* `2-no-jump-in-flipping-mode.lua; https://github.com/koreader/koreader/files/9033370/2-no-jump-in-flipping-mode.lua.txt; Is it possbile to disable touch (navigate) property of the progress bar ? #9277; remove the `txt` extension
+* `[2-no-jump-in-flipping-mode.lua](https://github.com/koreader/koreader/files/9033370/2-no-jump-in-flipping-mode.lua.txt)`; Is it possbile to disable touch (navigate) property of the progress bar ? #9277; 
+* `[2-dict-auto-copy-current-definition.lua](https://github.com/koreader/koreader/files/9123497/2-dict-auto-copy-current-definition.lua.txt)`; Possibility to share and/or copy into the clipboard dictionary definitions. #9336; 
+
 
 ## Device specific
 
