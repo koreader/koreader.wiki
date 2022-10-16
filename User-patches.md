@@ -20,7 +20,9 @@ Names starting with:
 * `8` are executed before exit and before settings get saved,
 * `9` are executed right before exit.
 
-# [Available patches](https://github.com/koreader/koreader/issues?q=+label%3A%22User+patch+available%22+)
+# Available_patches
+
+(https://github.com/koreader/koreader/issues?q=+label%3A%22User+patch+available%22+)
 
 The following list will show available patches with their `name`; `function`; `comments` 
 
