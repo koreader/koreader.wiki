@@ -1,6 +1,6 @@
 Chinese version: [笔画输入法](https://github.com/koreader/koreader/wiki/笔画输入法)
 
-Starting from version 2022-10 (to be released), KOReader integrates the Chinese stroke keyboard for inputting simplified and traditional Chinese characters.
+Starting from version 2022-10, KOReader integrates the Chinese stroke keyboard for inputting simplified and traditional Chinese characters.
 
 ### Choosing keyboard
 Long press the global key on other keyboard or choose 中文(zh) from Settings->Device->Keyboard->Keyboard layouts then single tap the global key to switch to Chinese keyboard.
