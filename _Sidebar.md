@@ -98,3 +98,4 @@
   * [笔画输入法](https://github.com/koreader/koreader/wiki/笔画输入法)
   * [更新日志](https://github.com/koreader/koreader/wiki/更新日志)
   * [进度同步](https://github.com/koreader/koreader/wiki/进度同步)
+  * [云盘存储](https://github.com/koreader/koreader/wiki/云盘存储)
