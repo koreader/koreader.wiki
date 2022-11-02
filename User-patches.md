@@ -32,6 +32,7 @@ The following list will show available patches with their `name`; `function`; `c
 * [2-no-jump-in-flipping-mode.lua](https://github.com/koreader/koreader/files/9033370/2-no-jump-in-flipping-mode.lua.txt); Is it possbile to disable touch (navigate) property of the progress bar ? #9277; download and remove the `.txt` extension.
 * [2-dict-auto-copy-current-definition.lua](https://github.com/koreader/koreader/files/9123497/2-dict-auto-copy-current-definition.lua.txt); Possibility to share and/or copy into the clipboard dictionary definitions. #9336; download and remove the `.txt` extension.
 * [2-translator-http-override.lua.txt](https://github.com/koreader/koreader/files/9689910/2-translator-http-override.lua.txt); Translation has not been available in China since about one day ago #9574; download and remove the `.txt` extension.
+* [2-movable-not-movable.lua.txt](https://github.com/koreader/koreader/files/9854501/2-movable-not-movable.lua.txt); Disable floating window movement? #9646; download and remove the `.txt` extension.
 
 
 ## Device specific
