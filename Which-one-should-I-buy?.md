@@ -10,7 +10,7 @@ If you ask current maintainers (as of 2022) most of them will tell you to:
 
 Even if those maintainers know that *some* Pocketbooks and *some* Android ereaders work **just fine** with KOReader and even when Pocketbook and Android, as platforms, have certain advantages that Kobo or Kindle/Cervantes/Remarkable) lack.
 
-This is why you need to **do your own research**. We will happily tell our personal favorites both in [a specific ticket](https://github.com/koreader/koreader/issues/9414),  [our forum](https://www.mobileread.com/forums/forumdisplay.php?f=276) and [our chat](https://gitter.im/koreader/koreader). It is a good practice to question maintainer bias and try to ask online or to a real life friends/family/neighbours.
+This is why you need to **do your own research**. We will happily tell our personal favorites both in [a specific ticket](https://github.com/koreader/koreader/issues/9414),  [our forum](https://www.mobileread.com/forums/forumdisplay.php?f=276) and [our chat](https://gitter.im/koreader/koreader). It is a good practice to question maintainer bias and try to ask online or to real life friends/family/neighbours.
 
 At the end of the day you need to realize that only you can answer the question: **which is the best device for me?**
 
