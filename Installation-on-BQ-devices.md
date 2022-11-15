@@ -7,7 +7,7 @@ You'll need an SD card.
 1. [Install Developer firmware and enable telnet](https://www.mobileread.com/forums/showpost.php?p=3762198&postcount=5).
 2. Download [KOReader dependencies](https://www.mobileread.com/forums/attachment.php?attachmentid=167598&d=1541853810)
 3. *(Optional)* download a [tool used to enable USB mass storage support on KOReader](https://www.mobileread.com/forums/attachment.php?attachmentid=171942&d=1560706352)
-4. [Download KOReader](https://iplogger.com/2Fcfj4)
+4. [Download KOReader](https://github.com/koreader/koreader/releases)
 5. Copy KOReader and dependencies to the SD card
 6. Insert the SD card on your e-reader and start a telnet connection.
 7. Uncompress/install KOReader and KOReader dependencies:
