@@ -33,6 +33,7 @@ The following list will show available patches with their `name`; `function`; `c
 * [2-dict-auto-copy-current-definition.lua](https://github.com/koreader/koreader/files/9123497/2-dict-auto-copy-current-definition.lua.txt); Possibility to share and/or copy into the clipboard dictionary definitions. #9336; download and remove the `.txt` extension.
 * [2-translator-http-override.lua.txt](https://github.com/koreader/koreader/files/9689910/2-translator-http-override.lua.txt); Translation has not been available in China since about one day ago #9574; download and remove the `.txt` extension.
 * [2-movable-not-movable.lua.txt](https://github.com/koreader/koreader/files/9854501/2-movable-not-movable.lua.txt); Disable floating window movement? #9646; download and remove the `.txt` extension.
+* [2-touchmenu-update-clock.lua](https://gist.github.com/zwim/40ab3866bee35f414feed95d1717e4c1); Enable updating clock and battery state in the touchmenu every minute; download.
 
 
 ## Device specific
