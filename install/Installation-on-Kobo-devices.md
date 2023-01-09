@@ -2,6 +2,8 @@
 
 The full Kobo lineup is currently supported, starting from the Touch.
 
+As of January 2023, the Kobo Clara 2E is only partially supported. KOReader will run but will often freeze and restart. This is a [known issue](https://github.com/koreader/koreader/issues/9806) and may have something to do with the Clara 2E's board.
+
 ## Important Notes
  
 NOTE: On FW >= 4.17, Nickel will attempt to index content found in hidden directories. KOReader happens to live in one of those ;).  
