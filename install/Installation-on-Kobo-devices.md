@@ -2,7 +2,7 @@
 
 The full Kobo lineup is currently supported, starting from the Touch.
 
-While the Clara 2E is supported, it exhibits severe stability issues that are entirely out of our control (i.e., screen refreshes may crash the kernel, causing a hang, followed or not by an automated watchdog-triggered reboot). This is a [known issue](https://github.com/koreader/koreader/issues/9806) affecting the board/kernel used by this device. Given that the Libra 2 and Nia run on very similar boards, caution is advised with those two, too.
+While the Clara 2E is supported, it exhibits severe stability issues that are entirely out of our control (i.e., screen refreshes may crash the kernel, causing a hang, followed or not by an automated watchdog-triggered reboot). This is a [known issue](https://github.com/koreader/koreader/issues/9806) affecting the board/kernel used by this device. Given that the [Libra 2](https://github.com/koreader/koreader/issues/8414) and Nia run on very similar boards, caution is advised with those two, too.
 
 ## Important Notes
  
