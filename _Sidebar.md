@@ -46,6 +46,7 @@
 * [OPDS-support](https://github.com/koreader/koreader/wiki/OPDS-support)
 * [Progress-sync](https://github.com/koreader/koreader/wiki/Progress-sync)
 * [Wikipedia-support](https://github.com/koreader/koreader/wiki/Wikipedia-support)
+* [ZIP file support](https://github.com/koreader/koreader/wiki/ZIP)
 
 # [Plugins](https://github.com/koreader/koreader/wiki/Plugins-overview)
 * [Auto frontlight](https://github.com/koreader/koreader/wiki/Auto-frontlight)
