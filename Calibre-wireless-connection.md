@@ -15,6 +15,14 @@ Note that if it's the first time you run Calibre plugin, you may be prompted to 
 
 ---
 
+# Faster sync
+
+If you're trying to copy many files wirelessly onto your device and the process seems to be taking a long time, try navigating one directory "up" in KOReader (if you're viewing the directory into which the files are being imported). Sync will continue, but will now be significantly faster since KOReader will no longer be trying to update your list of files with every new book that's received.
+
+This is particularly noticeable on Android.
+
+---
+
 # Changing filename template
 
 The usual way of changing filename templates doesn't work with the SmartDevice driver used for calibre wireless connection. Instead you need to customize the SmartDevice App Interface plugin directly by following these instructions.
