@@ -3,3 +3,8 @@ A: The Kindle devices have limited free RAM leaving for Koreader. And reflowing 
 
 ### 2. change you screenshot save directory (改变Koreader截屏保存位置）
 A: modify in the screenshoter.lua file ,which location is /koreader/frontend/ui/widget/.
+
+### 3. My Kobo device keeps freezing.
+A: This seems to happen on the Clara 2E. Try disabling "auto refresh" on the Status Bar, as well as disabling all notifications under the "Screen" menu. This seems to reduce the frequency of freezing.
+
+This is discussed at length at [#9806](https://github.com/koreader/koreader/issues/9806#issuecomment-1404222457)
