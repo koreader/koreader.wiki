@@ -34,7 +34,7 @@ The following list will show available patches with their `name`; `function`; `c
 * [2-translator-http-override.lua.txt](https://github.com/koreader/koreader/files/9689910/2-translator-http-override.lua.txt); Translation has not been available in China since about one day ago #9574; download and remove the `.txt` extension.
 * [2-movable-not-movable.lua.txt](https://github.com/koreader/koreader/files/9854501/2-movable-not-movable.lua.txt); Disable floating window movement? #9646; download and remove the `.txt` extension.
 * [2-touchmenu-update-clock.lua](https://gist.github.com/zwim/40ab3866bee35f414feed95d1717e4c1); Enable updating clock and battery state in the touchmenu every minute; download.
-
+* [2-no-keyboard-shortcuts.lua](https://github.com/koreader/koreader/issues/10177); Disable keyboard shortcuts on devices with keyboard (like the emulator); download.
 
 ## Device specific
 
