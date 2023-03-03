@@ -39,7 +39,7 @@ The following list will show available patches with their `name`; `function`; `c
 ## Device specific
 
 ### Kobo
-* [2-toggle-usbnet.lua](https://gist.github.com/zwim/b0d46fa83d9dbb853324f3e0c17562b5); adds an entry in the `Network` menu to toggle usbnet.
+* [2-toggle-usbnet.lua](https://gist.github.com/zwim/e5f9a12922f645fdf390faaadfeb5ac7); adds an entry in the `Network` menu to toggle usbnet.
 
 
 
