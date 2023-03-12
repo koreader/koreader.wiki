@@ -4,7 +4,7 @@ Koreader can read files stored/compressed in [ZIP files](https://en.wikipedia.or
 
 Koreader does not create zip files nor does it offer ZIP browsing support.
 
-If a filename only ends in /zip it is opened by default by the MuPDF engine. This means a ZIP of images will open in the same was as a file with a CBZ extension.
+If a filename only ends in /zip it is opened by default by the MuPDF engine. This means a ZIP of images will open in the same way as a file with a CBZ extension.
 
 ## Naming Convention
 
