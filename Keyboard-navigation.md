@@ -1,4 +1,4 @@
-The [desktop Linux version](https://github.com/koreader/koreader/wiki/Installation-on-desktop-Linux) of KOReader implements keyboard shortcuts for navigating the user interface and reading books.
+SDL targets, such as [desktop Linux](https://github.com/koreader/koreader/wiki/Installation-on-desktop-Linux), implement keyboard shortcuts for navigating the user interface and reading books.
 
 ## Reading mode
 | Key  | Action |
