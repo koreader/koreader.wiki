@@ -8,6 +8,10 @@ Install it from your package manager or from the commandline with `apt install k
 Download the `AppImage` and make it executable with `chmod +x koreader*.AppImage`
 Execute it with `./koreader*.AppImage`
 
+- Flathub
+
+You can install from Flathub: <https://flathub.org/apps/rocks.koreader.KOReader>.
+
 - For Arch Linux
 
 You can install the AppImage as above, or install the third-party package from AUR: https://aur.archlinux.org/packages/koreader-appimage/ for automatic updates.
