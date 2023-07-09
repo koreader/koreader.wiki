@@ -32,7 +32,6 @@ h1::after, section title p::after {
 	background-size: contain; /* to make the image fill the whole block without cropping */
 	background-repeat: no-repeat;
 	background-position: center;
-	/* font-family: "FreeSans"; /* to remove the weird arrow symbol */
 	padding: 0.75em 0;
 	margin: 0.25em 0;
 }
