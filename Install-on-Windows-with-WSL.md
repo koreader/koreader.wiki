@@ -1,4 +1,4 @@
-It's possible to run the koreader Debian builds on both (Ubuntu and Debian distribution in Windows)[https://learn.microsoft.com/en-us/windows/wsl/install]. Once installed, you can launch koreader from Windows like a [Linux GUI application using WSL](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gui-apps).
+It's possible to run the koreader Debian builds on both [Ubuntu and Debian distribution in Windows](https://learn.microsoft.com/en-us/windows/wsl/install). Once installed, you can launch koreader from Windows like a [Linux GUI application using WSL](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gui-apps).
 Some notes regarding the distributions:
 - On Debian, run this command for Koreader network to function properly:
 
