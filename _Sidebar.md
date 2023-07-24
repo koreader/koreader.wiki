@@ -10,6 +10,7 @@
 * [Install on ReMarkable](https://github.com/koreader/koreader/wiki/Installation-on-ReMarkable)
 * [Install on Desktop Linux](https://github.com/koreader/koreader/wiki/Installation-on-desktop-linux)
 * [Install on MacOS](https://github.com/koreader/koreader/wiki/Installation-on-MacOS)
+* [Install on Windows with WSL](https://github.com/koreader/koreader/wiki/Install-on-Windows-with-WSL)
 
 # Usage
 
