@@ -1,0 +1,1 @@
+To access Koreader from web browser, you can host Koreader as a web service on platforms that support running Linux Container. The image can be found [here](https://github.com/zephyros-dev/docker-koreader)
