@@ -11,6 +11,7 @@
 * [Install on Desktop Linux](https://github.com/koreader/koreader/wiki/Installation-on-desktop-linux)
 * [Install on MacOS](https://github.com/koreader/koreader/wiki/Installation-on-MacOS)
 * [Install on Windows with WSL](https://github.com/koreader/koreader/wiki/Install-on-Windows-with-WSL)
+* [Install using Linux Container (Docker, Podman)](https://github.com/koreader/koreader/wiki/Install-using-Linux-container-(Docker,-Podman)
 
 # Usage
 
