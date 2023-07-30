@@ -36,3 +36,5 @@ return {
     },
 }
 ```
+
+**NOTE** if changing settings for server or login information, you **must** restart KoReader for them to take effect!
