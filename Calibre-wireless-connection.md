@@ -1,4 +1,4 @@
-**NOTE: ** This page is deprecated. Please use https://github.com/koreader/koreader/wiki/calibre instead. Leave this entry as is for now, as it has been indexed by popular search engines.
+**NOTE:** This page is deprecated. Please use https://github.com/koreader/koreader/wiki/calibre instead. Leave this entry as is for now, as it has been indexed by popular search engines.
 
 The calibre plugin supports sending documents from your calibre library using a wireless connection. It also supports searching across the calibre metadata available on the device.
 
