@@ -2,19 +2,40 @@ The bundled highlight export plugin is able to export [highlights](https://githu
 
 This plugin replaces the deprecated [Evernote export](https://github.com/koreader/koreader/wiki/Evernote-export).
 
-## Setup Instruction
+## 1. First time setup
+
 You can select one or more export targets from the **Export Highlights > Choose Formats**.
 
-### Readwise
-Get your Readwise authorization token from here: https://readwise.io/access_token
-
-### Joplin
+### Supported services (remote)
+#### Joplin
 See Joplin setup instructions here: https://github.com/koreader/koreader/wiki/Joplin
 
-### Markdown Formatting
+#### Readwise
+Get your Readwise authorization token from here: https://readwise.io/access_token
+
+#### Memos / Flomo
+
+**TODO**
+
+### Supported formats (local)
+
+#### Plain text
+
+Nothing to configure
+
+#### Json
+
+Nothing to configure
+
+#### Html
+
+Nothing to configure
+
+#### Markdown
+
 You can configure Markdown formatting by navigating to **Export Highlights > Choose Formats and Services > Markdown**.
 
-## Usage
+## 2. Usage
 There are two export options are available:
 1. Export all notes in this book
 2. Export all notes in your library
