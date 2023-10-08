@@ -55,7 +55,7 @@
 * [Auto suspend](https://github.com/koreader/koreader/wiki/Auto-suspend)
 * [Background runner](https://github.com/koreader/koreader/wiki/Background-runner)
 * [Battery statistics](https://github.com/koreader/koreader/wiki/Battery-statistics)
-* [Calibre wireless connection](https://github.com/koreader/koreader/wiki/Calibre-wireless-connection)
+* [Calibre](https://github.com/koreader/koreader/wiki/Calibre-wireless-connection)
 * [Cover browser](https://github.com/koreader/koreader/wiki/Cover-browser)
 * [Cover image](https://github.com/koreader/koreader/wiki/Coverimage)
 * [Frontlight gesture controller](https://github.com/koreader/koreader/wiki/Frontlight-gesture-controller)
