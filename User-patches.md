@@ -40,6 +40,7 @@ The following list will show available patches with their `name`; `function`; `c
 
 ### Kobo
 * [2-toggle-usbnet.lua](https://gist.github.com/zwim/b0d46fa83d9dbb853324f3e0c17562b5); adds an entry in the `Network` menu to toggle usbnet.
+* [2-disable-hw-invert.lua](https://gist.github.com/NiLuJe/4be737eb123cf1199590b626be131345); disables hardware inversion for nightmode, in case it's unreliable on your device (generally, *really* old devices).
 
 
 
