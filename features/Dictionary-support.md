@@ -89,7 +89,7 @@ return function(html)
     html = html:gsub('"color:lightseagreen"', '"color:#20B2AA"')
     html = html:gsub('"color:darkgoldenrod"', '"color:#B8860B"')
     html = html:gsub('<rref[^>]*>', '<img src="data/dict/Longman Dictionary of Contemporary English 5th Ed/res/')
-    html = html:gsub('.jpg</rref>', '.jpg"/>')
+    html = html:gsub('.jpg</rref>', '.jpg">')
     return html
 end
 ```
