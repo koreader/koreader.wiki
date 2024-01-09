@@ -10,7 +10,7 @@ opkg install koreader
 
 ## Manual installation
 
-0. Install [rm2fb](https://github.com/ddvk/remarkable2-framebuffer#installation) (reMarkable 2 only; check system version requirements at the link!)
+0. Install [rm2fb](https://github.com/ddvk/remarkable2-framebuffer#installation) (reMarkable 2 only; check system version requirements at the link first!)
 1. Download the [latest release](https://ota.koreader.rocks/) of KOReader
 2. Copy the file to your device:
 ```
