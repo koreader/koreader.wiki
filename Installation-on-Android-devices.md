@@ -12,6 +12,7 @@ KOReader isn't currently available on the Google Playstore. It will need to be i
 
     2.3 **From your computer**: download the latest release package to your computer. Once it is downloaded you can install it using `adb` with the command `adb install koreader-*.apk`
 
+Check out **[Android tips and tricks](https://github.com/koreader/koreader/wiki/Android-tips-and-tricks)** page for general tips.
 
 ## Err, there are two Android packages to choose from, which one should I pick?
 
