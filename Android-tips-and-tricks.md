@@ -91,6 +91,8 @@ For Onyx devices running Android version 11 and above, these additional steps ar
     adb shell settings delete global hidden_api_policy
     ```
 
+Note: After applying the permission changes, it is important to close and reopen KOReader for the changes to take effect.
+
 #### Other settings
 
 **Enable USB debugging**: Apps > top right hamburger icon > App Management > USB Debug Mode: enable
