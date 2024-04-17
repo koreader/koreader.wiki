@@ -21,7 +21,7 @@ return {
         ["download_queue"] = {},
         ["filter_tag"] = "",
         ["ignore_tags"] = "",
-        ["is_archiving_deleted"] = false,
+        ["is_archiving_deleted"] = true,
         ["is_auto_delete"] = false,
         ["is_delete_finished"] = true,
         ["is_delete_read"] = false,
