@@ -23,7 +23,7 @@ Names starting with:
 # Known limitations
 * On Android user patches don't work in the [FDroid version of KOReader](https://f-droid.org/en/packages/org.koreader.launcher.fdroid/). The package id for such version is `org.koreader.launcher.fdroid` and it is installed either from FDroid application or using the apk file available at the mentioned page. You have to manually install the release version that has the package id `org.koreader.launcher`
 
-# [View issues for recent patches not yet on the Notable patches list](https://github.com/koreader/koreader/issues?q=+label%3A%22User+patch+available%22+)
+# [View issues to see recent patches not yet on the Notable patches list](https://github.com/koreader/koreader/issues?q=+label%3A%22User+patch+available%22+)
 
 # Notable patches
 ## Device independent
