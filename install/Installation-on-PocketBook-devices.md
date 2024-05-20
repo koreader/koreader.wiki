@@ -9,7 +9,7 @@ You can associate the file extensions you want to open in KOReader directly from
 
 1. Run KOReader
 2. Open the main menu
-3. Go to "Gear"->Device->Associate file extensions.
+3. Go to "Gear" → Device → Associate file extensions.
 
 Choose the formats you want. You can enable all if you wish but **remember** that associating either `svg` or `log` files will expose a lot of internal KOReader files in your home. **Most people will want to avoid that**.
 
