@@ -45,3 +45,7 @@ Select Customize Plugin, here you can change your filename template and click ok
 
 
 To understand how calibre's template language works see the instructions in the calibre manual: https://manual.calibre-ebook.com/template_lang.html
+
+### 2.3 Compatibility between wireless and wired libraries.
+
+None, by default. See https://github.com/koreader/koreader/issues/12062#issuecomment-2190044070
