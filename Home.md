@@ -80,7 +80,10 @@ Contribute by writing code.
 * [How to port KOReader to other platform](http://koreader.rocks/doc/topics/Porting.md.html)
 
 
-
 [coding_style]:https://github.com/koreader/koreader-base/wiki/Coding-style
 [nightly build script]:https://gist.github.com/4002028
 [issue-tracker]:https://github.com/koreader/koreader/issues?state=open
+
+
+### Internationalization and localization
+* [koreader-translations](https://github.com/koreader/koreader-translations)
