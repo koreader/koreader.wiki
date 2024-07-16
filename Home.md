@@ -86,4 +86,5 @@ Contribute by writing code.
 
 
 ### Internationalization and localization
-* [koreader-translations](https://github.com/koreader/koreader-translations)
+* [Collaborate using Weblate](https://hosted.weblate.org/projects/koreader/koreader/)
+* [GitHub - koreader-translations](https://github.com/koreader/koreader-translations)
