@@ -19,6 +19,8 @@ You can send one or more documents to your KOreader device from your Calibre Lib
 
 Note that if it's the first time you run Calibre plugin, you may be prompted to choose the "Inbox" directory in which the received documents will be saved.
 
+If your device doesn't show up but you can connect to Calibre on your ereader, your wifi is probably disabled after being inactive.
+
 ---
 
 ### 2.1 Faster sync
