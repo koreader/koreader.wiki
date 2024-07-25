@@ -28,7 +28,7 @@ Connect/Share > Start Content Server
 - Calibre host: the address shown in Calibre (at 1a)
 - Port: the port (at 1a)
 <BR>
-5. Tap on LOCAL CALIBRE LIBRARY again. You will see a list of parameters that will match various parameters in your Calibre library - including custom columns you created yourself. 
+5. Tap on LOCAL CALIBRE LIBRARY again. You will see a list of parameters that will match various parameters in your Calibre library - including custom columns you created yourself. On newer version, there is an top-left plus sign button, tap on it, provide your favorite connection name and also provide URL to Calibre server content host. E.g.: "http://192.168.10.123:8080/opds".
 Eg.<BR>
 - By Newest<BR>
 - By Title<BR>
