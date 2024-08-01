@@ -17,6 +17,10 @@ You may need to create the `/fonts/` directory
 
 For each font, make a directory in `/applications/koreader/fonts/` and copy the `.ttf` file(s) there.
 
+### Kobo
+
+For each font, make a directory in `.adds/koreader/fonts/` and copy the `.ttf` file(s) there.
+
 ## Recommended fonts
 
 * [Chareink](https://www.mobileread.com/forums/showthread.php?t=184056) is a Serif font specifically designed for eInk devices.
