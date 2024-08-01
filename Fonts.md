@@ -19,7 +19,7 @@ For each font, make a directory in `/applications/koreader/fonts/` and copy the 
 
 ### Kobo
 
-For each font, make a directory in `.adds/koreader/fonts/` and copy the `.ttf` file(s) there.
+For each font, make a directory in `/.adds/koreader/fonts/` and copy the `.ttf` file(s) there.
 
 ## Recommended fonts
 
