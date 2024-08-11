@@ -1,8 +1,9 @@
-**available on kobo, kindle, cervantes**
+**This feature is only available on Kobo, Kindle, and Cervantes**
 
-In KOReader the _SSH server_ settings are under Network in the _tools menu_ (Cog icon).
+In KOReader, the SSH server settings are located under _Tools menu_ (Cog icon) -> _Network_ -> _SSH server_.
 
 The ssh server is [dropbear](https://github.com/mkj/dropbear). Openssh's sftp server is also installed.
+
 The `authorized_keys` file is at `settings/SSH/authorized_keys`.
 Username is root.
 `Login without password` lets you log in with any password (it's not to do with keys).
