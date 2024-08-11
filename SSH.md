@@ -4,10 +4,13 @@ In KOReader, the SSH server settings are located under _Tools menu_ (Cog icon) -
 
 The ssh server is [dropbear](https://github.com/mkj/dropbear). Openssh's sftp server is also installed.
 
-The `authorized_keys` file is at `settings/SSH/authorized_keys`.
-Username is root.
-`Login without password` lets you log in with any password (it's not to do with keys).
+The `SSH server` checkbox allows you to start the SSH server. After starting, a message will pop up with relevant information about the server, such as its IP address.
 
+The  `SSH port` menu item allows you to specify the SSH port.
+
+SSH public keys must be placed under the folder detailed by the `SSH public key` menu item.
+
+The `Login without password (DANGEROUS)` menu item lets you log in with any password.
 
 # Connecting through SFTP - without password
 
@@ -30,7 +33,6 @@ Try disabling TTY with option -T and disabling X11 forwarding with -x:
 ```
 ssh -T -x -v -p 2222 user@ip
 ```
-
 
 ## scp fails with error message `scp: not found` and `lost connection`
 The scp command is not installed / not supported on your device. 
