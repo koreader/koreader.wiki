@@ -1,16 +1,15 @@
 **This feature is only available on Kobo, Kindle, and Cervantes**
 
+The SSH server is [dropbear](https://github.com/mkj/dropbear). [OpenSSH](https://www.openssh.com)'s SFTP server is also installed.
+
 In KOReader, the SSH server settings are located under _Tools menu_ (Cog icon) -> _Network_ -> _SSH server_.
 
-The ssh server is [dropbear](https://github.com/mkj/dropbear). Openssh's sftp server is also installed.
+This menu contains the following items:
 
-The `SSH server` checkbox allows you to start the SSH server. After starting, a message will pop up with relevant information about the server, such as its IP address.
-
-The  `SSH port` menu item allows you to specify the SSH port.
-
-SSH public keys must be placed under the folder detailed by the `SSH public key` menu item.
-
-The `Login without password (DANGEROUS)` menu item lets you log in with any password.
+* The `SSH server` checkbox allows you to start the SSH server. After starting, a message will pop up with relevant information about the server, such as its IP address.
+* The  `SSH port` menu item allows you to specify the SSH port.
+* SSH public keys must be placed under the folder detailed by the `SSH public key` menu item.
+* The `Login without password (DANGEROUS)` menu item lets you log in with any password.
 
 # Connecting through SFTP - without password
 
