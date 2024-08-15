@@ -2,10 +2,6 @@ Recent ChromeOS versions support both Debian packages and Android APKs.
 
 ## Debian package
 
-#### Known issues
-
-- There's no way to hide ChromeOS bottom decoration while in tablet mode.
-
 #### Prerequisistes
 
 Linux support enabled on your chromebook.
