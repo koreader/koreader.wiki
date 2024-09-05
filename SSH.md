@@ -46,3 +46,8 @@ The parent directory of `dst_file` must exist.
 ### Workaround 2
 For more comfort, you can use [lsyncd](https://github.com/axkibe/lsyncd) to send modified files automatically to the target. You can find an example configuration file for this purpose at [lsyncd-workaround](https://github.com/thomasrebele/lsyncd-workaround).
 
+## ssh doesn't recognize a public key
+Ensure your ssh key is inside a file called `authorized_keys`, not a directory, and that multiple ssh keys are separated by newlines.
+
+Ensure your ssh key algorithm is `ecdsa` or otherwise configured (see [#8370](https://github.com/koreader/koreader/issues/8370))
+
