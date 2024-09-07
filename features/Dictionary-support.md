@@ -107,11 +107,9 @@ Here is the screenshot of how it was before with `sametypesequence=x` by default
 
 KOReader has a built-in OCR engine for recognizing words in scanned PDF/DJVU pages. In order to use OCR in scanned pages, you need to install respective Tesseract trained data and add new document languages to `koreader/defaults.lua`, if your language is other than English or Chinese.
 
-1) * Download [language data for Tesseract 3.04](https://github.com/tesseract-ocr/tessdata/tree/3.04.00) and copy the language data files (e.g. `eng.*` in `tesseract-ocr-3.02.eng.tar.gz` for English and `spa.*` in `tesseract-ocr-3.04.spa.tar.gz` for Spanish) into `koreader/data/tessdata`.
-* The main files are `*.traineddata`, however you can also add other complementary files such a cube data files. While making OCR slightly slower, they might provide better search results.
-* Files for Tesseract 4.0 are also acceptable, but quality varies a lot. You can try both of them to see what is best for you.
+1) Download [language data files for Tesseract 4.00+](https://tesseract-ocr.github.io/tessdoc/Data-Files) and copy the appropriate language data file (e.g. `eng.traineddata` in the `tesseract-fast repository` for English and `spa.traineddata` for Spanish) into `koreader/data/tessdata`.
 
-2) To add new langauges, open `koreader/defaults.lua` and add languages to these lines (116-117) in pairs of `Title` (not so important, this is how it appears in the Menu) and `ISO 3-letter code` (important!):
+2) To add new languages, open `koreader/defaults.lua` and add languages to these lines (116-117) in pairs of `Title` (not so important, this is how it appears in the Menu) and `ISO 3-letter code` (important!):
 ```
 DKOPTREADER_CONFIG_DOC_LANGS_TEXT = {"English", "Chinese"} 
 DKOPTREADER_CONFIG_DOC_LANGS_CODE = {"eng", "chi_sim"}    -- language code, make sure you have corresponding training data
