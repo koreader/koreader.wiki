@@ -109,12 +109,15 @@ KOReader has a built-in OCR engine for recognizing words in scanned PDF/DJVU pag
 
 1) Download [language data files for Tesseract 4.00+](https://tesseract-ocr.github.io/tessdoc/Data-Files) and copy the appropriate language data file (e.g. `eng.traineddata` in the `tesseract-fast repository` for English and `spa.traineddata` for Spanish) into `koreader/data/tessdata`.
 
-2) To add new languages, open `koreader/defaults.lua` and add languages to these lines (116-117) in pairs of `Title` (not so important, this is how it appears in the Menu) and `ISO 3-letter code` (important!):
+2) To add new languages open `koreader/defaults.custom.lua` and add languages to these two lines in pairs of `Title` (not so important, this is how it appears in the Menu) and `ISO 3-letter code` (important!):
 ```
 DKOPTREADER_CONFIG_DOC_LANGS_TEXT = {"English", "Chinese"} 
 DKOPTREADER_CONFIG_DOC_LANGS_CODE = {"eng", "chi_sim"}    -- language code, make sure you have corresponding training data
 ```
 For example, for Kazakh these would be `Kazakh` and `kaz`; for Russian - `Russian` and `rus`, etc. If you are unsure of the code for your language, look at the tessdata first.
+If you've never customized any advanced settings before, the file will *not* exist, in which case, just follow the directions in the next sentence, any modified entries will appear in bold, and will automatically be added to the file on exit (this will also help making sure that file in syntactically sound). 
+
+If you don't need to *add* new entries, and simply want to modify the existing ones, you can also go to `Tools` > `More tools` > `Advanced settings` in the filemanager's top menu, and find the `DKOPTREADER_CONFIG_DOC_LANGS_TEXT` & `DKOPTREADER_CONFIG_DOC_LANGS_CODE` entries there.
 
 `Forced OCR` option make KOReader to ignore any built-in text layers that come with pdf/djvu and use only OCR tessdata instead.
 
