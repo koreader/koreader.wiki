@@ -109,7 +109,7 @@ KOReader has a built-in OCR engine for recognizing words in scanned PDF/DJVU pag
 
 1) Download [language data files for Tesseract 4.00+](https://tesseract-ocr.github.io/tessdoc/Data-Files) and copy the appropriate language data file (e.g. `eng.traineddata` in the `tesseract-fast repository` for English and `spa.traineddata` for Spanish) into `koreader/data/tessdata`.
 
-2) To add new languages open `koreader/defaults.custom.lua` and add languages to these two lines in pairs of `Title` (not so important, this is how it appears in the Menu) and `ISO 3-letter code` (important!):
+2) To add new languages, open `koreader/defaults.custom.lua` and add languages to these two lines in pairs of `Title` (not terribly important, this is just the Menu label) and `ISO 3-letter code` (important, this needs to match the training data filename!):
 ```
 DKOPTREADER_CONFIG_DOC_LANGS_TEXT = {"English", "Chinese"} 
 DKOPTREADER_CONFIG_DOC_LANGS_CODE = {"eng", "chi_sim"}    -- language code, make sure you have corresponding training data
