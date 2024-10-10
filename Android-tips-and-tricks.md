@@ -15,7 +15,7 @@ return {
 }
 ```
 
-To know which keycodes are being emmited by your device please follow [this link](https://github.com/koreader/koreader/issues/5761#issuecomment-573345775)
+To know which keycodes are being emmited by your device please follow [this link](https://github.com/koreader/koreader/issues/12541#issuecomment-2388522276)
 
 
 ## Customize dictionary list
