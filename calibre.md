@@ -50,4 +50,26 @@ To understand how calibre's template language works see the instructions in the 
 
 ### 2.3 Compatibility between wireless and wired libraries.
 
-None, by default. See https://github.com/koreader/koreader/issues/12062#issuecomment-2190044070
+**None**.
+
+By default the wireless transfers will store documents on your "calibre inbox dir" (configurable from plugin settings).
+USB transfers rely on calibre and the way calibre interacts with your particular device's brand.
+
+#### OPTION 1: Changing filename templates
+
+1. Change the generic template
+2. Change the smart device app template
+3. Make sure both are exactly the same
+4. Change "calibre inbox dir" to the folder where calibre put books on your platform
+5. Accept the "I know what I'm doing" warning.
+
+
+#### OPTION 2: Disable calibre driver
+
+1. Disable the calibre driver for your device's brand (within calibre itself, drivers are implemented as plugins)
+2. Use "connect to folder" instead.
+3. Change "calibre inbox dir" to the folder where **you** put books
+
+
+Both options should give you the same feature set. If you rely heavily on calibre you might want to try **1** since it preserves the calibre driver for your platform.
+
