@@ -7,13 +7,17 @@ This plugin replaces the deprecated [Evernote export](https://github.com/koreade
 You can select one or more export targets from the **Export Highlights > Choose Formats**.
 
 ### Supported services (remote)
+
+#### Nextcloud Notes
+See setup instructions here: https://github.com/koreader/koreader/wiki/Nextcloud-notes
+
 #### Joplin
 See Joplin setup instructions here: https://github.com/koreader/koreader/wiki/Joplin
 
 #### Readwise
 Get your Readwise authorization token from here: https://readwise.io/access_token
 
-#### Memos / Flomo
+#### Memos / Flomo (unsupported, will be removed soon)
 
 Create your Access Token from the `Settings` menu of your Memos installation and use it in Koreader's `Set Memos Token` field. The `Set Memos API URL` should have the following format:
 `http://<your-memos-IP>:<port>/api/v1/memos` 
@@ -28,11 +32,7 @@ Since the token is very long, you may find it easier to create a random string i
 
 Nothing to configure
 
-#### Json
-
-Nothing to configure
-
-#### Html
+#### Json, html, text
 
 Nothing to configure
 
