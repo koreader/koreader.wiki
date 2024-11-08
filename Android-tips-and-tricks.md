@@ -4,7 +4,11 @@ KOReader supports [keymappings](https://github.com/koreader/koreader/wiki/Keymap
 
 **NOTE:** it is impossible for a non-launcher app to override the behaviour of the home key. The rest of physical/virtual keys can be mapped.
 
-#### example: add support for the custom keys used on the [Nook Glowlight 3](https://www.mobileread.com/forums/showpost.php?p=3922840&postcount=23) (top keys as page back and bottom keys as page forward)
+To know which keycodes are being emmited by your device please follow [this link](https://github.com/koreader/koreader/issues/12541#issuecomment-2388522276)
+
+### Nook Glowlight 3
+
+Top keys as page back and bottom keys as page forward (Cf. [post on mobileread forums](https://www.mobileread.com/forums/showpost.php?p=3922840&postcount=23)): 
 
 ```lua
 return {
@@ -15,8 +19,16 @@ return {
 }
 ```
 
-To know which keycodes are being emmited by your device please follow [this link](https://github.com/koreader/koreader/issues/12541#issuecomment-2388522276)
+### Tolino
 
+Direction pad left/right as page back/forward:
+
+```lua
+return {
+   [21] = "LPgBack",
+   [22] = "LPgFwd",
+}
+```
 
 ## Customize dictionary list
 
