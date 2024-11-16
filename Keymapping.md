@@ -69,7 +69,7 @@ static const int KEY_NEXT = 25;
 static const int KEY_HOME = 26;
 ```
 
-### How to find the keys the logs?
+### How to find the keys in the logs?
 
 1. Enable the verbose logs
   - Check Settings > More tools > Developer options > Enable debug logging
