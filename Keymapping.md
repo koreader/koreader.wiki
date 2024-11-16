@@ -14,7 +14,7 @@ return {
 }
 ```
 
-## How to find the integer key associated to each physical button?
+## How to find the key associated to each physical button?
 
 Each vendor defines its own set of keys associated to the physical buttons. See vendor specific examples below.
 
@@ -78,7 +78,7 @@ static const int KEY_HOME = 26;
 3. Open the `koreader/crash.log` file
 4. Search for lines with the following pattern: `DEBUG key event`
 
-For instance, pressing the Menu, Previous page, Next page and Home button on a PocketBook device generates the following lines in the log file:
+For instance, pressing the _Menu_, _Previous page_, _Next page_ and _Home_ buttons on a PocketBook device generates the following lines in the log file:
 ```
 ...
 11/16/24-11:12:45 DEBUG key event => code: 23 (Menu), value: 1, time: 1731751992.873064 
