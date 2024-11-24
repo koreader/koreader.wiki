@@ -1,0 +1,13 @@
+Put into standby on no input, wake up from standby on UI input.
+
+# Settings
+## Min input idle seconds
+Initial delay period during which we won't standby
+## Max input idle seconds
+Input that happens further than N seconds since last input one reset delay back to 'min'
+## Input window seconds
+Additional time window to consider input contributing to standby delay
+## Always standby if battery below
+If battery is below this percent, make auto-standby aggressive again (disables scaling by `mul`)
+## `mul` (fixed setting, cannot be modified)
+Multiply the delay with each subsequent input that happens, scales up to max
