@@ -51,6 +51,7 @@
 
 # [Plugins](https://github.com/koreader/koreader/wiki/Plugins-overview)
 * [Auto frontlight](https://github.com/koreader/koreader/wiki/Auto-frontlight)
+* [Auto standby](https://github.com/koreader/koreader/wiki/Auto-Standby)
 * [Auto suspend](https://github.com/koreader/koreader/wiki/Auto-suspend)
 * [Background runner](https://github.com/koreader/koreader/wiki/Background-runner)
 * [Battery statistics](https://github.com/koreader/koreader/wiki/Battery-statistics)
