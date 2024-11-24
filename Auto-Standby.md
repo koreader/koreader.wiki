@@ -1,3 +1,9 @@
+/!\ This plugin is platform-specific (PocketBook) and depends on obscure behavior from the stock system. As such, it may not behave as expected, and may cause various glitches, ranging from missing refreshes to weirder and harder to debug mishaps. See #9493 for some context.
+
+Help is very much wanted to rethink the whole thing is a sensible way (i.e., a `Device:standby` method handled via the `AutoSuspend` plugin, see `Kobo` for a canonical implementation).
+
+----
+
 Put into standby on no input, wake up from standby on UI input.
 
 # Settings
