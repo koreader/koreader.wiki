@@ -20,5 +20,10 @@ Additional time window to consider input contributing to standby delay
 ## Always standby if battery below
 If battery is below this percent, make auto-standby aggressive again (disables scaling by `mul`, see below)
 
-## `mul` (fixed setting that cannot be modified, value = 1.5)
+# Fixed settings (that cannot be modified)
+
+## `filter` (value = 1)
+Consider input only further than this many seconds apart
+
+## `mul` (value = 1.5)
 Multiply the delay with each subsequent input that happens, scales up to max
