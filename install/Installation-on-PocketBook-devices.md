@@ -20,4 +20,6 @@ If you're interested have a look at https://github.com/jjrrw174/PocketBook-Deskt
 
 **Note:** these changes are not supported here, so feel free to ask in the repo linked above.
 
+### Known issues
 
+On some devices a firmware update will remove KOReader launcher icon. To solve it see https://github.com/koreader/koreader/issues/12143#issuecomment-2507825532
