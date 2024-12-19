@@ -6,11 +6,18 @@
 
 ## Installation
 
-1. Download [not yet available] 7z,
-2. Uncompress the [not yet available] 7z file using Keka or The Unarchiver.
+1. Choose a release from the [releases](https://github.com/koreader/koreader/releases/) page
+2. Click on the release tag
+<img width="150" alt="An arrow points to the tag field of a release" src="https://github.com/user-attachments/assets/373d4c8c-66ff-4f6e-b646-5b10b66e1c11">
+
+3. View workflows for the latest commit and select details for any macOS release
+
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/867c09b6-3879-4e44-8b7d-936acc3d4bee" />
+
+4. Select summary on the side and download the artifact appropriate for your device. Apple Silicon macs use arm64.
+2. Decompress the zip file, then decompress the 7z file using [Keka](https://www.keka.io/en/) or [The Unarchiver](https://theunarchiver.com/).
 3. Move the application somewhere outside ~/Downloads
-4. Do whatever Apple requires to run your own, unsigned code
-5. Execute the application by double clicking on its icon
+4. Right click and open the application to bypass gatekeeper. You only need to do this for the first launch.
 
 ## CLI interface
 
