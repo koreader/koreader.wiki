@@ -73,3 +73,10 @@ USB transfers rely on calibre and the way calibre interacts with your particular
 
 Both options should give you the same feature set. If you rely heavily on calibre you might want to try **1** since it preserves the calibre driver for your platform.
 
+### 2.4 Ports (Firewall)
+
+In order for the wireless connection to work, certain ports need to be opened in the firewall of the computer hosting Calibre.
+
+By default, the port used for the wireless connection is `9090`, though this may be changed by the user. It is a `TCP` connection.
+
+The automated discovery protocol (Calibre's "smart device app" protocol) [probes ports](https://github.com/kovidgoyal/calibre/blob/bdb77a370fa2f0ea2cde3b994bd7469322bfd065/src/calibre/devices/smart_device_app/driver.py#L251) `54982`, `48123`, `39001`, `44044`, and `59678` over `UDP` to discover the Calibre wireless server. At least one of these ports needs to be opened on the firewall. Note that these ports may conflict with mDNS and as such Calibre may not be able to bind to all of them.
