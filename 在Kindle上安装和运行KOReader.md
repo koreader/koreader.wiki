@@ -16,7 +16,7 @@
       * 安装 KPVBooklet，参考[这个 Wiki 页面](https://github.com/koreader/kpvbooklet/wiki)。
         **注意**：KPV 已被弃用，主要是因为无人维护，可能会无法在未来的固件版本中使用。
   3. 安装 KOReader
-      1. 阅读[本页末尾的这一节](#啊这有三个-kindle-软件包可供选择我该选哪个)，了解你要下载哪个 Kindle 版本。
+      1. 阅读[本页末尾的这一节](#啊这有四个-kindle-软件包可供选择我该选哪个)，了解你要下载哪个 Kindle 版本。
       1. 从[此页面](https://github.com/koreader/koreader/releases)下载最新的专为 Kindle 准备的包。
       1. 解压缩整个压缩文件到 Kindle 的 USB 根目录下。
   4. 安装 Stardict 词典（可选）
@@ -55,7 +55,7 @@
 **重要提示**：*不要*在 KOReader 运行时将设备连接至电脑，Kindle 的底层系统及 KOReader 可能会意外崩溃。近期的 KOReader 版本已经开始尝试修复这些问题，但我们仍然不建议你尝试。
 如果你需要在 KOReader 运行时给你的设备充电，请使用充电器或将设备切换到 USBNet 模式（如果安装了 USBNetwork Hack 插件）。
 
-## 啊这，有三个 Kindle 软件包可供选择，我该选哪个？
+## 啊这，有四个 Kindle 软件包可供选择，我该选哪个？
 
 下面标明了各个版本二进制文件所支持的设备系列，请选择与你的实际设备相同或最接近的那个，可获得最佳体验。
 
