@@ -14,9 +14,9 @@
   2. 安装启动器
       * 安装 KUAL，参考[官方帖子](http://www.mobileread.com/forums/showthread.php?t=203326)。如果你已经越狱，那很大可能你已经有了:)。
       * 安装 KPVBooklet，参考[这个 Wiki 页面](https://github.com/koreader/kpvbooklet/wiki)。
-        注意：KPV 已被弃用，主要是因为无人维护，可能会无法在未来的固件版本中使用。
+        **注意**：KPV 已被弃用，主要是因为无人维护，可能会无法在未来的固件版本中使用。
   3. 安装 KOReader
-      1. 阅读[本页末尾的这一节](#err-there-three-kindle-packages-to-choose-from-which-do-i-pick)，了解你要下载哪个 Kindle 版本。
+      1. 阅读[本页末尾的这一节](#啊这有三个-kindle-软件包可供选择我该选哪个)，了解你要下载哪个 Kindle 版本。
       1. 从[此页面](https://github.com/koreader/koreader/releases)下载最新的专为 Kindle 准备的包。
       1. 解压缩整个压缩文件到 Kindle 的 USB 根目录下。
   4. 安装 Stardict 词典（可选）
@@ -26,7 +26,7 @@
 
 ## 运行 KOReader
 ### 通过 KUAL 运行
-安装 KOReader 后，你会在 KUAL 菜单中看到有关条目，选择 Start KOReader 或 Start KOReader (ASAP) 即可打开（带有 ASAP 的选项会在启动 KOReader 的同时停止原生系统的 GUI 进程，退出 KOReader 后，系统会重启，此选项有助于节省内存开销）。请注意，部分选项可能仅适用于部分固件版本和设备。
+安装 KOReader 后，你会在 KUAL 菜单中看到有关条目，点击即可运行。其中带有 **(no framwork)** 的选项会在启动 KOReader 的同时停止原生系统的 GUI 进程，退出 KOReader 后，系统会重启（此选项有助于节省内存开销）。请注意，部分选项主要针对较旧的设备，可能仅适用于部分固件版本和设备。
 注意：固件更新后，你很可能需要重新安装部分插件，比如 KPVBooklet （如果你有在使用的话）以及 Booklet 版的 [KUAL](http://www.mobileread.com/forums/showthread.php?t=203326)。通常来说，尽管越狱没有丧失，[JB Hotfix](https://www.mobileread.com/forums/showpost.php?p=3004892&postcount=1597) 也应该在系统更新完毕后第一个安装。
 
 ### 通过 KOL 运行
@@ -41,18 +41,18 @@
 ## OTA 更新
 1. 点击设备的顶部部分，唤出菜单。
 2. 点击右上角的项目
-3. 选择“更新 KOReader“，并按照屏幕上的指示操作。
+3. 选择“更新 KOReader”，并按照屏幕上的指示操作。
 
 
 ## 手动更新
-根据前文安装指引的描述下载最新版 KOReader，将 **koreader-kindle\*.zip** 或者 **koreader-kindle\*.tar.gz** 复制到 Kindle 的根目录。安全弹出 Kindle，并在 Kindle 上选择 KUAL -> KOReader -> 工具 -> 更新 KOReader 即可开始更新。
+根据前文[安装指引](#安装)的描述下载最新版 KOReader，将 **koreader-kindle\*.zip** 或者 **koreader-kindle\*.tar.gz** 复制到 Kindle 的根目录（即 /mnt/us，直接包含 `documments` 的目录）。安全弹出 Kindle，并在 Kindle 上选择 KUAL -> KOReader -> 工具 -> 更新 KOReader 即可开始更新。
 
-（这将调用 Kindle 上的脚本 /mnt/us/extenstions/koreader/bin/koreader-ext.sh，原理是将新版本文件提取到 Kindle 上的 koreader 文件夹。）
+（这将调用 Kindle 上的脚本 `/mnt/us/extenstions/koreader/bin/koreader-ext.sh`，原理是将新版本文件提取到 Kindle 上的 koreader 文件夹。）
 
 [更多内容见这里](https://www.mobileread.com/forums/showthread.php?t=326052)
 
 ## 关于 USB
-重要提示：*不要*在 KOReader 运行时将设备连接至电脑，Kindle 的底层系统及 KOReader 可能会意外崩溃。近期的 KOReader 版本已经开始尝试修复这些问题，但我们仍然不建议你尝试。
+**重要提示**：*不要*在 KOReader 运行时将设备连接至电脑，Kindle 的底层系统及 KOReader 可能会意外崩溃。近期的 KOReader 版本已经开始尝试修复这些问题，但我们仍然不建议你尝试。
 如果你需要在 KOReader 运行时给你的设备充电，请使用充电器或将设备切换到 USBNet 模式（如果安装了 USBNetwork Hack 插件）。
 
 ## 啊这，有三个 Kindle 软件包可供选择，我该选哪个？
@@ -61,7 +61,7 @@
 
 * **Legacy**: K2, DX, K3（和它们的衍生版本）
 * **Kindle**: K4, K5, PW1
-* **PW2**: PW2 及更新型号（PW2, KV, KT2, PW3, KOA, KT3, KOA2, PW4, KT4, KOA3, PW5）。
-
+* **PW2**: PW2 及更新型号（PW2, KV, KT2, PW3, KOA, KT3, KOA2, PW4, KT4, KOA3, PW5, KS）
+* **KindleHF**：所有固件版本 >= 5.16.3 的 Kindle
 
 如果你不确定你的确切型号或不理解这些缩写，请参考[此表格](https://wiki.mobileread.com/wiki/Kindle_Serial_Numbers)。
