@@ -73,6 +73,6 @@ They're indicative of the earliest device family the binaries support (and are o
 * **Legacy**: K2, DX, K3 (and all their variants).
 * **Kindle**: K4, K5, PW1
 * **PW2**: Everything else, starting from the PW2 (i.e., PW2, KV, KT2, PW3, KOA, KT3, KOA2, PW4, KT4, KOA3, PW5, KS).
-* **KindleHF**: Any kindle running firmware >= 5.16.3
+* **KindleHF**: Any kindle running firmware >= 5.16.3 (**Note**: This version is *not* available on the releases page. It can instead be found on the [nightly builds server](https://build.koreader.rocks/download/nightly/))
 
 If you're unsure of which exact model you have, or if those nicknames confuse you, please refer to [this handy table](https://wiki.mobileread.com/wiki/Kindle_Serial_Numbers) ;).
