@@ -1,7 +1,7 @@
 ### How to lookup a word
 
-KOReader supports dictionary lookup in EPUB and even in scanned PDF/DJVU documents.
-All you need to do to select a phrase for the dictionary and Wikipedia is hold on a word, or hold and drag to select multiple words for other functions.
+KOReader supports dictionary lookup in EPUB and PDF/DJVU documents.
+To select a phrase for the dictionary or Wikipedia, simply hold on a word or, hold and drag to select multiple words for other functions.
 
 [![Dictionary lookup](https://github.com/koreader/koreader/wiki/screenshots/dictionary_lookup.png)](https://github.com/koreader/koreader/wiki/screenshots/dictionary_lookup.png)
 
@@ -9,9 +9,9 @@ All you need to do to select a phrase for the dictionary and Wikipedia is hold o
 
 To use the dictionary lookup function, you first need to install one or more dictionaries in the [StarDict](https://en.wikipedia.org/wiki/StarDict) format. 
 
-The StarDict format dictionary files have suffixes `*.idx`, `*.ifo` or `*.ifo.gz`, `*.dict` or `*.dict.dz`.
+The StarDict-format dictionary files have suffixes `*.idx`, `*.ifo` or `*.ifo.gz`, `*.dict` or `*.dict.dz`.
 
-The dictionaries need to be installed into one of those directories:
+The dictionaries need to be installed into one of these directories:
   * `/sdcard/koreader/data/dict` directory for Android
   * `/mnt/private/koreader/data/dict` for Cervantes
   * `koreader/data/dict` directory for Kindle
@@ -20,7 +20,7 @@ The dictionaries need to be installed into one of those directories:
   * `$HOME/.config/koreader/data/dict` directory for Linux
   * `$HOME/Library/Application Support/koreader/data/dict` directory for macOS
 
-Since *v2020.04* you can override the directory where dictionaries are installed. This is useful if your device has more than one app that can deal with StarDict dictionaries to avoid duplicates. To do so, you'll need to add the full path to `defaults.custom.lua`. For example: `STARDICT_DATA_DIR = "/mnt/onboard/.adds/vlasovsoft/dictionary"`.
+Since *v2020.04* you can override the directory where dictionaries are installed. This is useful if your device has more than one application that can read StarDict dictionaries to avoid duplicates. To do so, you'll need to add the full path to `defaults.custom.lua`. For example: `STARDICT_DATA_DIR = "/mnt/onboard/.adds/vlasovsoft/dictionary"`.
 
 ### Where to find  dictionaries
 
@@ -44,12 +44,12 @@ Also, dictionaries can be tweaked with a custom CSS file, as described [here](ht
 
 MuPDF is used to render the HTML dictionary results. If KOReader notices MuPDF didn't like the HTML, it falls back to stripping tags, keeping line feeds, and gives it back to MuPDF.
 
-We can't easily fix up HTML, but one can add a .lua file in the `dict` directory with code to tweak the output before feeding it to MuPDF.
+We can't easily fix up HTML, but one can add a `.lua` file in the `dict` directory with code to tweak the output before feeding it to MuPDF.
 
 You need to be at ease with Lua, or just hack the [samples](https://github.com/koreader/koreader/pull/3585#issuecomment-361203757) @poire-z created for some french dicts. More details in #3585 (and  #3606, [#3611](https://github.com/koreader/koreader/issues/3611#issuecomment-361557060)).
 
 #### To strip inline CSS
-You can strip (or more simply make them not interpreted by MuPDF) the inline css with something like the following in the `<dictfilename>.lua`:
+You can strip (or more simply make them not interpreted by MuPDF) the inline CSS with something like the following in the `<dictfilename>.lua`:
 ```lua
 return function(html)
     -- html = html:gsub(' style=', ' zzztyle=')
@@ -58,8 +58,8 @@ return function(html)
 end
 ```
 #### An example of how to apply this on a dictionary
-1) Edit an `.ifo` file in the dictionary folder. There should be a parameter `sametypesequence`. To make css stripping work it should be `sametypesequence=h`.
-2) Keep in mind that css stripping is a very powerful tool which can lead to enormous substitutions. To play safe, check out the output of stardict binary to find out what tags are used in the html layout. For example, from SSH or terminal on a device, go too koreader/ directory and call `sdcv -02 data/dict quaint` , where `data/dict` is the dictionary folder and `quaint` in a search query. The output should look like this:
+1) Edit an `.ifo` file in the dictionary folder. There should be a parameter `sametypesequence`. To make CSS stripping work it should be `sametypesequence=h`.
+2) Keep in mind that CSS stripping is a very powerful tool which can lead to enormous substitutions. To play it safe, check the output of the Stardict binary to find out what tags are used in the HTML layout. For example, from SSH or a terminal on a device, go to the `koreader/` directory and call `sdcv -02 data/dict quaint`, where `data/dict` is the dictionary folder and `quaint` in the search query. The output should look like this:
 ```
 [root@kindle koreader]# ./sdcv -02 data/dict/ quaint
 Found 2 items, similar to quaint.
@@ -72,9 +72,9 @@ Found 2 items, similar to quaint.
 <blockquote><blockquote> unusual and attractive, especially in an old-fashioned way: </blockquote></blockquote>
 <blockquote><blockquote><blockquote><blockquote>  <rref>exa_p008-000464505.wav</rref> <ex>a quaint little village in Yorkshire</ex></blockquote></blockquote></blockquote></blockquote>
 ```
-From the output, several things can be extracted. One - the main tag for paragraphs is `<blockquote>`. Two - the main tag for colored text is `<c c="color">` which is not a classical css-coloring scheme. Moreover, colors themselves are written out as text instead of html-rgb references, so they might be completely ignored by KOReader. Three - there are references to `.wav` sound files which are redundant for KOReader. In dictionary applications that support such references, these are essentially small icons of a speaker action as a button to trigger the sound. However in KOReader's dictionary they will be rendered plainly as in the html source, e.g. `bre_quaint0205.wav`. Four - there is an extra word of the query in the `<k>` tag.
+From the output, several things can be extracted. One - the main tag for paragraphs is `<blockquote>`. Two - the main tag for colored text is `<c c="color">` which is not a classical CSS-coloring scheme. Moreover, colors themselves are written out as text instead of HTML-RGB references, so they might be completely ignored by KOReader. Three - there are references to `.wav` sound files, which are redundant for KOReader. In dictionary applications that support such references, these are essentially small icons of a speaker action as a button to trigger the sound. However in KOReader, they will be rendered plainly as in the html source, e.g. `bre_quaint0205.wav`. Four - there is an extra word of the query in the `<k>` tag.
 
-3) After you find out what you would like to replace, create a `.lua` file with exactly the same name of the `.ifo` file before the file extension. Here is an example content of such a file to replace color schemes and definitions with classical ones, replaced `.wav` references with a Unicode icon of speaker (to distinguish sound examples from the word explanation), removed `<k>` tag word, and made sure the images are pointing to the right path, realtive to `...koreader/data/dict/DICTNAME/res/` directory.
+3) After you figure out what you would like to replace, create a `.lua` file with exactly the same name as the `.ifo` file (before the file extension). Here is an example content of such a file to replace color schemes and definitions with classical ones, in it, we replaced `.wav` references with a Unicode icon of a speaker (to distinguish sound examples from the word explanation), we removed any `<k>` tag words, and made sure the images are pointing to the right path, realtive to `...koreader/data/dict/DICTNAME/res/` directory.
 ```lua
 return function(html)
     html = html:gsub('<rref[^>]*>[^<]*%.wav</rref>', '🔊')
@@ -92,7 +92,7 @@ return function(html)
     return html
 end
 ```
-4) If you want to tweak the text output with css, create a `.css` file with the same name as `.ifo` and `.lua` files before the file extension. For this particular example, the css file looks like:
+4) If you want to tweak the text output with css, create a `.css` file with the same name as the `.ifo` and `.lua` files (before the file extension). For this particular example, the CSS file looks like:
 ```
 blockquote{
     margin-left: 1.0rem;
@@ -100,12 +100,12 @@ blockquote{
     text-align: justify;
 }
 ```
-Here is the screenshot of how it was before with `sametypesequence=x` by default, and after making it `sametypesequence=h` and adding `.lua` and `.css`:
+Here is a screenshot of how it was before with `sametypesequence=x` by default, and after making it `sametypesequence=h` and adding `.lua` and `.css`:
 ![](https://i.imgur.com/0PViowR.png)
 
 ### Dictionary lookups in scanned pages
 
-KOReader has a built-in OCR engine for recognizing words in scanned PDF/DJVU pages. In order to use OCR in scanned pages, you need to install respective Tesseract trained data and add new document languages to `koreader/defaults.lua`, if your language is other than English or Chinese.
+KOReader has a built-in OCR engine for recognizing words in scanned PDF/DJVU pages. To use OCR on scanned pages, you need to install the appropriate Tesseract trained data set and add new document languages to `koreader/defaults.lua` (if your language is other than English or Chinese).
 
 1) Download [language data files for Tesseract 4.00+](https://tesseract-ocr.github.io/tessdoc/Data-Files) and copy the appropriate language data file (e.g. `eng.traineddata` in the `tesseract-fast repository` for English and `spa.traineddata` for Spanish) into `koreader/data/tessdata`.
 
@@ -127,14 +127,14 @@ You can configure the order of dictionaries in the interface below.
 
 ![](https://user-images.githubusercontent.com/9250103/95028137-68560780-069e-11eb-8127-15a81499c64e.png)
 
-Tap the name of one dictionary(not the checkbox). Then it's selected. And you can move it upward and downward using the buttons on the bottom of the screen.
+Tap the name of one dictionary (not the checkbox) to select it, you can then move it up or down using the buttons at the bottom of the screen.
 
 More info can be found [here.](https://github.com/koreader/koreader/pull/6751)
 
 ### Tips and tricks
 
-To look up a word in the dictionary, press and hold on the word. If you press and hold for more than 3s, it will open a menu with more options, as described [here](https://github.com/koreader/koreader/pull/3199).
+To look up a word in the dictionary, press and hold on the word. If you press and hold for more than 3 seconds, it will open a menu with more options, as described [here](https://github.com/koreader/koreader/pull/3199).
 
 The dictionary supports a history of searched words, accessible through the menu. More info can be found [here](https://github.com/koreader/koreader/pull/3161) (with images).
 
-You can cancel (too) long, or any, search by tap. More on this [here.](https://github.com/koreader/koreader/pull/3228)
+You can cancel any search by tap. More on this [here.](https://github.com/koreader/koreader/pull/3228)
