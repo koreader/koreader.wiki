@@ -20,9 +20,9 @@ Besides the reader itself, you will also need to install a launcher. For that pu
       1. Download the latest Kindle package from [this page](https://github.com/koreader/koreader/releases).
       1. Unzip the whole archive into the Kindle's USB root directory
   1. Install Stardict dictionaries (optional)
-      * Copy Stardict format dictionary files (*.idx, *.ifo, *.dict) into the koreader/data/dict directory.
+      * Copy Stardict format dictionary files (*.idx, *.ifo, *.dict) into the `koreader/data/dict directory`.
   1. Install Tesseract language data (optional)
-      * Copy Tesseract-OCR language data files (eng.*) for Tesseract 3.02 into the koreader/data/tessdata directory.
+      * Copy [Tesseract-OCR language data files (eng.*) for Tesseract 4.00+](https://tesseract-ocr.github.io/tessdoc/Data-Files) into the `koreader/data/tessdata` directory.
 
 ## Launching
 ### via KUAL
