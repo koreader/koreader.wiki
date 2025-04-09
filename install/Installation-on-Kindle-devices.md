@@ -73,6 +73,6 @@ They're indicative of the earliest device family the binaries support (and are o
 * **Legacy**: Kindles with physical keyboards. i.e K2, DX, K3 (and all their variants).
 * **Kindle**: Silver/Black Kindle 4, kindle Touch and original Paperwhite. i.e K4, K5 (KT), PW1
 * **PW2**: All other touchscreen devices, starting from the PW2, running firmware <= 5.16.2 (i.e., PW2, KV, KT2, PW3, KOA, KT3, KOA2, PW4, KT4, KOA3, PW5, KS).
-* **KindleHF**: Any kindle running firmware >= 5.16.3 (**Note**: This version is *not* available on the releases page. It can instead be found on the [nightly builds server](https://build.koreader.rocks/download/nightly/))
+* **KindleHF**: Any kindle running firmware >= 5.16.3
 
 If you're unsure of which exact model you have, or if those nicknames confuse you, please refer to [this handy table](https://wiki.mobileread.com/wiki/Kindle_Serial_Numbers) ;).
