@@ -21,6 +21,10 @@ For each font, make a directory in `/applications/koreader/fonts/` and copy the 
 
 For each font, make a directory in `/.adds/koreader/fonts/` and copy the `.ttf` file(s) there.
 
+### Desktop
+
+To use a custom font on desktop, install the font to your system, then toggle the Use System Fonts option under font settings.
+
 ## Recommended fonts
 
 * [Chareink](https://www.mobileread.com/forums/showthread.php?t=184056) is a Serif font specifically designed for eInk devices.
