@@ -8,7 +8,7 @@ opkg install koreader
 
 - You may also install a [launcher](https://toltec-dev.org/stable#section-launchers)
 
-## Manual installation
+## Manual installation on reMarkable 1 & 2
 
 0. Install [rm2fb](https://github.com/ddvk/remarkable2-framebuffer#installation) (reMarkable 2 only; check system version requirements at the link first!)
 1. Download the [latest release](https://ota.koreader.rocks/) of KOReader
