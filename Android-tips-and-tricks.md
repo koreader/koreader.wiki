@@ -6,7 +6,9 @@ KOReader supports [keymappings](https://github.com/koreader/koreader/wiki/Keymap
 
 To know which keycodes are being emmited by your device please follow [this link](https://github.com/koreader/koreader/issues/12541#issuecomment-2388522276)
 
-### Nook Glowlight 3
+### some examples:
+
+#### Nook Glowlight 3
 
 Top keys as page back and bottom keys as page forward (Cf. [post on mobileread forums](https://www.mobileread.com/forums/showpost.php?p=3922840&postcount=23)): 
 
@@ -19,7 +21,7 @@ return {
 }
 ```
 
-### Tolino
+#### Tolino
 
 Direction pad left/right as page back/forward:
 
@@ -27,6 +29,28 @@ Direction pad left/right as page back/forward:
 return {
    [21] = "LPgBack",
    [22] = "LPgFwd",
+}
+```
+
+#### Onyx T68 and clones
+
+Keymap like default reader
+
+```lua
+return {
+    [104] = "LPgBack",
+    [109] = "LPgFwd",
+    [139] = "Menu",
+}
+```
+
+#### Big Me
+
+Fingerprint button as page forward:
+
+```lua
+return {
+    [139] = "LPgFwd",
 }
 ```
 
