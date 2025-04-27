@@ -2,7 +2,7 @@
 
 # Installation on regular Linux distributions
 
-KOReader releases binaries for Debian and universal packages in the form of `AppImage` and `Flatpak`.
+KOReader releases binaries for `Debian` and universal packages in the form of `AppImage` and `Flatpak`.
 
 ## Debian based distros
 
