@@ -1,6 +1,12 @@
-## Debian and Ubuntu-based distros
 
-Packages for Debian and Ubuntu-based distros can be obtained by heading to the [Releases](https://github.com/koreader/koreader/releases) page and finding the appropriate `.deb` for your architecture.
+
+# Installation on regular Linux distributions
+
+KOReader releases binaries for Debian and universal packages in the form of `AppImage` and `Flatpak`.
+
+## Debian based distros
+
+Packages for Debian and derived distros (such as Ubuntu, Linux Mint, Pop OS...)  can be obtained by heading to the [Releases](https://github.com/koreader/koreader/releases) page and finding the appropriate `.deb` for your architecture.
 
 * From the [Releases](https://github.com/koreader/koreader/releases) page, find the release version you would like to download (the latest stable one is a safe choice). 
 * Under the **Assets** section for the release, find the `.deb` package for your architecture. It will look something like `koreader-2023.08-amd64.deb`.
@@ -9,14 +15,8 @@ Packages for Debian and Ubuntu-based distros can be obtained by heading to the [
 After downloading the `.deb` file, it can be installed either via a graphical application provided by your distro, or from the command line:
 
 ```bash
-sudo apt install koreader-2023.08-amd64.deb
+sudo apt install ./koreader-2023.08-amd64.deb
 ```
-
-## Arch Linux
-
-Third-party packages are available for Arch Linux through the Arch User Repository (AUR). 
-
-KOReader is available through the AUR as both a regular [binary package](https://aur.archlinux.org/packages/koreader-bin) called `koreader-bin`, and an [AppImage package](https://aur.archlinux.org/packages/koreader-appimage) called `koreader-appimage`.
 
 ## Flatpak
 
@@ -37,11 +37,17 @@ The AppImage is a release version of what we KOReader developers call “the emu
 
 Because the AppImage is built on top of the emulator, you can set default window sizes and DPI through the command line. `EMULATE_READER_W=2000 EMULATE_READER_H=1500 EMULATE_READER_DPI=180 ./koreader-appimage-x86_64-linux-gnu-v2015.11-1644-ge39ed90_2018-04-09.AppImage`. You could also try out other debugging aids such as `EMULATE_READER_FLASH=100`. There's also another more practical use besides just reading documents: you could use the AppImage to verify whether a bug is specific to your device or if it's inherent in the program.
 
+## Third-party packages
 
+Third-party packages are available for Arch Linux through the Arch User Repository (AUR) and through the Nix package manager.
 
+These might contain bugs, being outdated and they're not supported here. If you're an user of those packages and experiment a bug please make sure to test on a official package before submitting your findings.
 
+If you want to package KOReader for your desired distro **please don't replace binaries, libraries or any asset (ie: fonts) with the ones provided by your distribution**
 
-## Reading controls
+The best way is to build a package from upstream `linux` binaries (for glibc based distributions) or - either if you want of you're building for musl, build koreader from source.
+
+# Reading controls
 
 Interaction with the KOReader GUI can be entirely handled using a mouse, and the function is the same as that of touch-native platforms. Additionally, KOReader implements [keyboard shortcuts](https://github.com/koreader/koreader/wiki/Keyboard-navigation) for navigating through pages of books, menu options, etc.
 
