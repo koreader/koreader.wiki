@@ -8,7 +8,7 @@ KOReader releases binaries for `Debian` and universal packages in the form of `A
 
 Packages for Debian and derived distros (such as Ubuntu, Linux Mint, Pop OS...)  can be obtained by heading to the [Releases](https://github.com/koreader/koreader/releases) page and finding the appropriate `.deb` for your architecture.
 
-* From the [Releases](https://github.com/koreader/koreader/releases) page, find the release version you would like to download (the latest stable one is a safe choice). 
+* From the [Releases](https://github.com/koreader/koreader/releases) page, find the latest released version.
 * Under the **Assets** section for the release, find the `.deb` package for your architecture. It will look something like `koreader-2023.08-amd64.deb`.
 * If you are in doubt about your computers architecture, choose `amd64`.
 
