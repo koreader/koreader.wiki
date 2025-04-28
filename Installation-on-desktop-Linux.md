@@ -39,13 +39,12 @@ Because the AppImage is built on top of the emulator, you can set default window
 
 ## Third-party packages
 
-Third-party packages are available for Arch Linux through the Arch User Repository (AUR) and through the Nix package manager.
+Unsupported packages are available for Arch through the AUR and through the Nix package manager.
 
-These might contain bugs, being outdated and they're not supported here. If you're an user of those packages and experiment a bug please make sure to test on a official package before submitting your findings.
+If you want to package KOReader for any other distro the easiest way is to build a package from upstream `linux` binaries (for glibc based distributions) or build koreader from source (required for musl distros!) using **kodev** `linux` target
 
-If you want to package KOReader for your desired distro **please don't replace binaries, libraries or any asset (ie: fonts) with the ones provided by your distribution**
+Please don't replace binaries, libraries or any asset (ie: fonts) with the ones provided by your distribution.
 
-The best way is to build a package from upstream `linux` binaries (for glibc based distributions) or - either if you want of you're building for musl, build koreader from source.
 
 # Reading controls
 
