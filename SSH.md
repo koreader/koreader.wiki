@@ -1,4 +1,4 @@
-**This feature is only available on Kobo, Kindle, and Cervantes**
+**This feature is only available on Cervantes, Kobo, Kindle, and PocketBook**
 
 The SSH server is [dropbear](https://github.com/mkj/dropbear). [OpenSSH](https://www.openssh.com)'s SFTP server is also installed.
 
@@ -13,7 +13,7 @@ This menu contains the following items:
 
 # Connecting through SFTP - without password
 
-You can connect to device when it is online (in your home WiFi network) with SFTP if you setup your SSH to allow root logins without password.
+You can connect to device when it is online (in your home WiFi network) with SFTP if you setup your SSH to allow root logins without password. **NB On PocketBook the username is typically `reader`.**
 
 First setup SSH to allow connecting without password in SSH menu (which is WiFi menu):
 
