@@ -30,7 +30,7 @@ This bundles both [**KFMon**](https://github.com/NiLuJe/kfmon) and [**NickelMenu
 - In case you skipped it, [read the note at the top of the page](https://github.com/koreader/koreader/wiki/Installation-on-Kobo-devices#important-notes), as you'll most likely have to [prevent Nickel from scanning our custom directories](https://github.com/NiLuJe/kfmon/blob/812b7dc46eef92772c8a5f756a92a54e1c7f6c37/tools/install.sh#L85-L99) as part of the installation process.
 - Download the latest [install package](http://www.mobileread.com/forums/showthread.php?t=274231) for [**KFMon**](https://github.com/NiLuJe/kfmon).
 - Extract the full content of this archive into the *root* directory of your device (i.e., not under *any* subdirectory).
-- Download the latest [release](https://github.com/koreader/koreader/releases) of KOReader: [https://github.com/koreader/koreader/releases/download/v2025.04/koreader-kobo-v2025.04.zip](https://github.com/koreader/koreader/releases/download/v2025.04/koreader-kobo-v2025.04.zip)
+- Download the latest [release](https://github.com/koreader/koreader/releases) of KOReader.
 - Extract the `koreader` folder of the zip into the `.adds` directory of your device (a directory which may have just been created by KFMon's archive).
 - Eject & unplug your device. Nickel should then appear to be processing a book, before restarting to process an update.
 
@@ -43,7 +43,7 @@ You'll then be able to simply tap the KOReader icon in your Home or your Library
 *This method requires KOReader 2020.05+ and firmware 4.6+.*
 
 - Install [**NickelMenu**](https://www.mobileread.com/forums/showthread.php?t=329525) ([KoboRoot.tgz](https://github.com/pgaskin/NickelMenu/releases/latest/download/KoboRoot.tgz), [Code](https://github.com/pgaskin/NickelMenu)).
-- Download the latest KOReader [release](https://github.com/koreader/koreader/releases).
+- Download the latest KOReader from the [release page](https://github.com/koreader/koreader/releases). Look for the file named `koreader-kobo-{release-version}.zip`
 - Extract the `koreader` folder of the zip into the `.adds` directory of your device. You'll probably also want to [prevent Kobo from scanning hidden folders on 4.17+](#important-notes).
 - Create a new file, `.adds/nm/koreader`, with the contents `menu_item:main:KOReader:cmd_spawn:quiet:exec /mnt/onboard/.adds/koreader/koreader.sh`.
 - Eject & unplug your device. Nickel should restart, and you should have a new `KOReader` item in the main menu.
