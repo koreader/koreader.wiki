@@ -1,6 +1,6 @@
 ## Notice
 
-These are instructions for devices running Pocketbook OS (based on Linux). If you're Pocketbook is running Android please [use this instead](https://github.com/koreader/koreader/wiki/Installation-on-Android-devices)
+These are instructions for devices running Pocketbook OS (based on Linux). If your Pocketbook is running Android please [use this instead](https://github.com/koreader/koreader/wiki/Installation-on-Android-devices)
 
 ## Installation
 You need to obtain a recent PocketBook package from [the releases page](https://github.com/koreader/koreader/releases). Then unzip the archive on your computer. There will be two directories in the unzipped directory, namely `applications` and `system`.
