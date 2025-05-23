@@ -49,6 +49,8 @@ systemctl disable remarkable-shutdown remarkable-reboot
 
 ## Manual Installation on reMarkable Paper Pro
 
+KOReader support for the reMarkable Paper Pro has not yet been released, but early nightly builds are available.
+
 ### Pre-installation steps
 
 1. Install [xovi](https://github.com/asivery/rm-xovi-extensions) by using included installation script.
@@ -98,4 +100,5 @@ cd xovi/exthome/appload/koreader
     }
 }
 ```
+   - KO_DONT_GRAB_INPUT being set here will result in taps on the reMarkable lock screen being sent to KOReader in the background. This will result in page turns, and other interactions. If you remove this line you will be unable to interact with the reMarkable lock screen on resume, and will be forced to reboot your device. If you choose to remove the KO_DONT_GRAB_INPUT line, you will need to turn off the reMarkable autosleep and autoshutdown features.
 7. Launch KOReader by opening sidebar, touch "AppLoad", and launch KOReader from the AppLoad menu.
