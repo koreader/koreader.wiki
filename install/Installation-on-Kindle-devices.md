@@ -4,6 +4,7 @@ KOReader can be installed on all *jailbroken* Kindle devices.
 **NOTE:** The ability to jailbreak a Kindle device depends on both the model, the specific variant of its model, and the current firmware version it's running.
 Detailing the whole process is out of scope for this document, so, please check the current state of things on [MobileRead](https://www.mobileread.com/forums/forumdisplay.php?f=150). Currently, [this thread](https://www.mobileread.com/forums/showthread.php?t=320564) should be a good starting point.
 In general, the newer the device, the trickier it gets.
+Winterbreak may work for newer kindle models: <https://kindlemodding.org/jailbreaking/WinterBreak/>
 
 
 Certain minor features may currently still be unavailable on non-touch devices such as the Kindle 4 (NT) and earlier. Don't hesitate to check and open an issue if you encounter such a problem.
