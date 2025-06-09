@@ -31,9 +31,9 @@ It's not advised that you leave your kindle ssh server unsecured. This text will
 
 ### Generate a ecdsa key pair using `ssh-keygen -t ecdsa`
 
-On windows, mac and linux you should be able to generate a ssh key pair with the command `ssh-keygen -t ecdsa`. You can skip the passphrase prompy. The ssh-keygen program will tell you where it stores your "identification" and "public key" files.
+On windows, mac and linux you should be able to generate a ssh key pair with the command `ssh-keygen -t ecdsa`. You can skip the passphrase prompt. The ssh-keygen program will tell you where it stores your "identification" and "public key" files.
 
-### Copy the contents of your public key from the .pub file to your authorized_keys file in your koreader installation
+### Copy the contents of your .pub file to your authorized_keys file in your koreader installation
 
 The key pair file that ends in .pub is the public portion of your key pair. Open this file with a text editor and copy it's contents (a single line). On your device access the main koreader directory. Inside it you will find the directory `settings/SSH` If a `authorized_keys` file doesn't exist then create it. Paste the single line from your .pub key pair to this file. Note, the `authorized_keys` file doesn't have an extension. If you want to add other public keys to it you can add each one on a new line.
 
@@ -41,7 +41,7 @@ The key pair file that ends in .pub is the public portion of your key pair. Open
 
 ### Put your private key in a safe place and direct your SFTP client to it
 
-When ssh-keygen generates the key pair files the file without a .pub extension is your private key. Move this file to a location where you can keep it sife and point your SFTP client to it. On filezilla you will select Logon Type -> Key file. And then click browse and select the key file. By default the filezilla application will likely only show .PPK files. Toggle this extension filter to show All Files (*.*) and then select your freshly generated private key.
+When ssh-keygen generates the key pair files the file without a .pub extension is your private key. Move this file to a location where you can keep it safe and point your SFTP client to it. On filezilla you will select Logon Type -> Key file. And then click browse and select the key file. By default the filezilla application will likely only show .PPK files. Toggle this extension filter to show All Files (*.*) and then select your freshly generated private key.
 
 ![filezilla_nLYzhKsN7o](https://github.com/user-attachments/assets/e83f6ad9-288a-402f-9fba-d15f8b358fe1)
 
