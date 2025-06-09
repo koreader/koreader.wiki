@@ -25,6 +25,30 @@ After that setup any standard SFTP client to connect using the device's specific
 
 After that you can transfer your files to and from your device with SFTP client.
 
+# Secure your SSH Server with a ecdsa key pair
+
+It's not advised that you leave your kindle ssh server unsecured. This text will briefly explain how to secure it using a ecdsa ssh key pair.
+
+### Generate a ecdsa key pair using `ssh-keygen -t ecdsa`
+
+On windows, mac and linux you should be able to generate a ssh key pair with the command `ssh-keygen -t ecdsa`. You can skip the passphrase prompy. The ssh-keygen program will tell you where it stores your "identification" and "public key" files.
+
+### Copy the contents of your public key from the .pub file to your authorized_keys file in your koreader installation
+
+The key pair file that ends in .pub is the public portion of your key pair. Open this file with a text editor and copy it's contents (a single line). On your device access the main koreader directory. Inside it you will find the directory `settings/SSH` If a `authorized_keys` file doesn't exist then create it. Paste the single line from your .pub key pair to this file. Note, the `authorized_keys` file doesn't have an extension. If you want to add other public keys to it you can add each one on a new line.
+
+![notepad++_coj0fuj9bS](https://github.com/user-attachments/assets/209ae364-2b3f-47cd-840b-8008f12d20c4)
+
+### Put your private key in a safe place and direct your SFTP client to it
+
+When ssh-keygen generates the key pair files the file without a .pub extension is your private key. Move this file to a location where you can keep it sife and point your SFTP client to it. On filezilla you will select Logon Type -> Key file. And then click browse and select the key file. By default the filezilla application will likely only show .PPK files. Toggle this extension filter to show All Files (*.*) and then select your freshly generated private key.
+
+![filezilla_nLYzhKsN7o](https://github.com/user-attachments/assets/e83f6ad9-288a-402f-9fba-d15f8b358fe1)
+
+### That's it! Disable login without password and test it!
+
+On koreader disable the SSH server and then disable the login without password option. Re-enable the ssh server. Now, you should only be able to connect with the private key selected as authorization.
+
 # Troubleshooting
 
 ## ssh fails with error message `packet_write_wait: Connection to ... port 2222: Broken pipe
