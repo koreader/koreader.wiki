@@ -18,6 +18,17 @@ After downloading the `.deb` file, it can be installed either via a graphical ap
 sudo apt install ./koreader-2023.08-amd64.deb
 ```
 
+If you run into trouble with paths, try running from the library directory, Here is a wrapper.
+
+```bash
+d=/usr/lib/koreader
+test -d /usr/local/lib/koreader && d=/usr/local/lib/koreader
+cd "$d"
+export LUA_PATH='?.lua;?/init.lua'
+export LUA_CPATH='?.so'
+exec koreader $@
+```
+
 ## Flatpak
 
 Flatpak versions of KOReader are available on [Flathub](https://flathub.org/apps/rocks.koreader.KOReader).
