@@ -37,3 +37,4 @@ To use a custom font on desktop, install the font to your system, then toggle th
 * [Google Fonts](https://fonts.google.com/)
 * [League of Moveable Type](https://www.theleagueofmoveabletype.com/)
 * [Font Library](https://fontlibrary.org/en)
+* [Velvetyne](https://velvetyne.fr/)
