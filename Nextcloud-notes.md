@@ -22,7 +22,7 @@ You can edit the config manually in your settings.reader.lua, then add / edit th
             ["enabled"] = true,
             ["host"] = "https://nextcloud-instance.com/",
             ["password"] = "pw from Security → Devices & Sessions",
-            ["username"] = "pw",
+            ["username"] = "username",
         },
     },
 ```
