@@ -4,7 +4,7 @@ You'll need three things. First, the Nextcloud server URL and your username (usu
 
 Next, go to your Nextcloud server, open your settings, then head to Security → Devices & Sessions (at the bottom of the page). Create a new app named KOReader (the name doesn't matter though). Once the app has been created, you'll be shown an app password. Enter the app password in KOReader, and you should be good to go.
 
-You can edit the config manually in your settings.reader.lua, then add / edit the exporter section. Make sure you have markdown enabled as well. sample congif : 
+You can edit the config manually in your settings.reader.lua, then add / edit the exporter section. **Make sure you have markdown enabled** as well. sample config : 
 
 ```lua
 ["exporter"] = {
@@ -26,3 +26,5 @@ You can edit the config manually in your settings.reader.lua, then add / edit th
         },
     },
 ```
+
+[As at June 2025, the export will fail for books with many highlights/notes. See issue 13623.](https://github.com/koreader/koreader/issues/13623)
