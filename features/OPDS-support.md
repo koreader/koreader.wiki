@@ -1,4 +1,13 @@
-This plugin adds an OPDS browser to the filemanager, which lets you browse public online OPDS catalogs and download ebooks from these. You can even add your own custom OPDS server. An overview of OPDS catalogs can be found in the [MobileRead Wiki](https://wiki.mobileread.com/wiki/OPDS).
+This plugin adds an OPDS browser to the filemanager, which lets you browse public online OPDS catalogs and download ebooks from these. You can even add your own custom OPDS server. An overview of OPDS catalogs can be found in the [MobileRead Wiki](https://wiki.mobileread.com/wiki/OPDS).  
+
+There is an option to enable synchronizing with OPDS servers. Servers must be sorted by new. This can be done by adding a custom catalog that is sorted by new, or adding a sub-catalog (for example: selecting "Standard Ebooks"->"Newest Standard Ebooks" then clicking the "plus" icon to add the sub-catalog to the main list).   
+
+A catalog can also have Sync enabled, which will allow it to be synchronized using the "Sync all" button in the menu accessed via the "plus" icon.
+
+Configurable global sync settings include:
+- Max number of files to sync — The number of books to download from each catalog when performing any syncing. Defaults to 50
+- File types to sync — A comma-separated list of accepted filetypes to download while syncing. Defaults to allow all file types with an empty string. 
+- Sync folder — Destination folder for files downloaded via sync feature. Must be set to perform any sync. 
 
 **Note**: In order to access an OPDS catalog search you have to go to:
 1. file browser (the OPDS catalog button is not available in book reading mode)
