@@ -9,6 +9,8 @@ Configurable global sync settings include:
 - File types to sync — A comma-separated list of accepted filetypes to download while syncing. Defaults to allow all file types with an empty string. 
 - Sync folder — Destination folder for files downloaded via sync feature. Must be set to perform any sync. 
 
+There is also a downloads list that can be added to by holding down on a desired filetype on a specific book in any catalog. The list can be downloaded later either individually or as a whole. These files are downloaded according to the settings specified when they were added to the list, not the most up-to-date settings.
+
 **Note**: In order to access an OPDS catalog search you have to go to:
 1. file browser (the OPDS catalog button is not available in book reading mode)
 2. "magnifying glass" toolbar icon
