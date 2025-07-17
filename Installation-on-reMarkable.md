@@ -49,7 +49,7 @@ systemctl disable remarkable-shutdown remarkable-reboot
 
 ## Manual Installation on reMarkable Paper Pro
 
-KOReader support for the reMarkable Paper Pro has not yet been released, but early nightly builds are available.
+KOReader support for the reMarkable Paper Pro has not yet been released, but early [nightly builds](https://build.koreader.rocks/download/nightly/) are available.
 
 ### Pre-installation steps
 
@@ -67,7 +67,7 @@ xovi/start
 
 ### Installation steps
 
-1. Download the [latest release](https://ota.koreader.rocks/) of KOReader
+1. Download the [latest release](https://ota.koreader.rocks/) of KOReader (Use the [nightly builds](https://build.koreader.rocks/download/nightly/) for now).
 2. Copy the file to your device:
 ```
 scp koreader-remarkable-aarch64-* root@10.11.99.1:
