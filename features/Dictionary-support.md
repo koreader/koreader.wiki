@@ -24,7 +24,7 @@ Since *v2020.04* you can override the directory where dictionaries are installed
 
 ### Where to find  dictionaries
 
-- The [ebook-reader-dict](https://github.com/BoboTiG/ebook-reader-dict) project provides StarDict version of daily dumps of [Wiktionary](https://www.wiktionary.org/) monolingual dictionaries for a variety of languages.
+- The [reader.dict](https://github.com/reader-dict/monolingual) (ex "BoboTiG/ebook-reader-dict") project provides StarDict version of daily dumps of [Wiktionary](https://www.wiktionary.org/) monolingual dictionaries for a variety of languages.
 - The [WikDict](https://www.wikdict.com) project provides bilingual StarDict dictionaries ([download link](https://www.wikdict.com/page/download)) based on [Wiktionary](https://www.wiktionary.org/) for a lot of language pairs.
 - This [Github repository](https://github.com/Vuizur/Wiktionary-Dictionaries) contains dictionaries based on [Wiktionary](https://www.wiktionary.org/) from many languages to English, including English-English.
 - The [DictInfo](https://www.dictinfo.com/) website provides outdated monolingual dictionaries based on [Wiktionary](https://www.wiktionary.org/).
