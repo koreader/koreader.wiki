@@ -101,7 +101,11 @@ blockquote{
 }
 ```
 Here is a screenshot of how it was before with `sametypesequence=x` by default, and after making it `sametypesequence=h` and adding `.lua` and `.css`:
-![](https://i.imgur.com/0PViowR.png)
+
+<div>
+<img width=40% alt="v1" src="https://github.com/user-attachments/assets/5ee5caea-ede1-4475-95ef-f4b217eb932f" />
+<img width=40% alt="v1 copy" src="https://github.com/user-attachments/assets/81cf28b5-bd37-4ff7-86c2-f3178e21ba77" />
+</div>
 
 ### Dictionary lookups in scanned pages
 
