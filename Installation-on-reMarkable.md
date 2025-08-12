@@ -8,7 +8,7 @@ opkg install koreader
 
 - You may also install a [launcher](https://toltec-dev.org/stable#section-launchers)
 
-## Manual installation on reMarkable 1 & 2
+## Manual installation on reMarkable 1 & 2 (old firmware with rm2fb)
 
 0. Install [rm2fb](https://github.com/ddvk/remarkable2-framebuffer#installation) (reMarkable 2 only; check system version requirements at the link first!)
 1. Download the [latest release](https://ota.koreader.rocks/) of KOReader
@@ -47,6 +47,43 @@ systemctl disable --now xochitl && systemctl enable --now koreader
 systemctl disable remarkable-shutdown remarkable-reboot
 ```
 
+## Manual Installation on reMarkable 1 & 2 on firmware 3.20 or later
+
+### Pre-installation steps
+
+1. Install [xovi](https://github.com/asivery/rm-xovi-extensions) by using included installation script.
+2. Install qt-resource-rebuilder (from the xovi repo), and [rm-appload](https://github.com/asivery/rm-appload). (copy qtfb-shim.so and qtfb-shim-32bit.so to /home/root/shims, you have to create the directory first)
+3. (Re)build hashtab by running:
+```
+xovi/rebuild_hashtable
+```
+4. Run xovi by running (you must do this every time you reboot your device, or you can automate this by writing systemd service):
+```
+xovi/start
+```
+
+### Installation steps
+
+1. Download the [latest release](https://ota.koreader.rocks/) of KOReader.
+2. Copy the file to your device:
+```
+scp koreader-remarkable-* root@10.11.99.1:
+```
+3. Log into your device:
+```
+ssh root@10.11.99.1
+```
+4. Extract the contents of the file:
+```
+tar -xf /home/root/koreader-remarkable-*
+```
+5. Create `xovi/exthome/appload` folder, and move KOReader into the directory by:
+```
+mkdir -p xovi/exthome/appload
+mv koreader xovi/exthome/appload/
+```
+7. Launch KOReader by opening sidebar, touch "AppLoad", and launch KOReader from the AppLoad menu.
+
 ## Manual Installation on reMarkable Paper Pro
 
 KOReader support for the reMarkable Paper Pro has not yet been released, but early [nightly builds](https://build.koreader.rocks/download/nightly/) are available.
@@ -54,13 +91,12 @@ KOReader support for the reMarkable Paper Pro has not yet been released, but ear
 ### Pre-installation steps
 
 1. Install [xovi](https://github.com/asivery/rm-xovi-extensions) by using included installation script.
-2. Install qt-resource-rebuilder (from the xovi repo), [rm-appload](https://github.com/asivery/rm-appload), and [qtfb](https://github.com/asivery/qtfb) (you need to compile it yourself with reMarkable official toolchain) as xovi extension.
-3. Compile [rmpp-qtfb-shim](https://github.com/asivery/rmpp-qtfb-shim) with reMarkable official toolchain, and copy the resulting qtfb-shim.so somewhere (e.g. `/home/root/shims/qtfb-shim.so`)
-4. (Re)build hashtab by running:
+2. Install qt-resource-rebuilder (from the xovi repo), and [rm-appload](https://github.com/asivery/rm-appload). (copy qtfb-shim.so and qtfb-shim-32bit.so to /home/root/shims, you have to create the directory first)
+3. (Re)build hashtab by running:
 ```
 xovi/rebuild_hashtable
 ```
-5. Run xovi by running (you must do this after reboot, you can automate this by writing systemd service):
+4. Run xovi by running (you must do this every time you reboot your device, or you can automate this by writing systemd service):
 ```
 xovi/start
 ```
@@ -80,25 +116,9 @@ ssh root@10.11.99.1
 ```
 tar -xf /home/root/koreader-remarkable-aarch64-*
 ```
-5. Create `xovi/exthome/appload/koreader` folder and cd into the directory by:
+5. Create `xovi/exthome/appload` folder, and move KOReader into the directory by:
 ```
-mkdir -p xovi/exthome/appload/koreader
-cd xovi/exthome/appload/koreader
+mkdir -p xovi/exthome/appload
+mv koreader xovi/exthome/appload/
 ```
-6. Create `external.manifest.json` in the directory and write this into the file:
-```
-{
-    "name": "KOReader",
-    "application": "reader.lua",
-    "workingDirectory": "/home/root/koreader",
-    "environment": {
-      "LD_PRELOAD": "(absolute path of where you put qtfb-shim.so file)",
-      "KO_DONT_GRAB_INPUT": "1",
-      "QTFB_SHIM_INPUT": "false",
-      "QTFB_SHIM_MODEL": "false",
-      "QTFB_SHIM_MODE": "RGB565"
-    }
-}
-```
-   - KO_DONT_GRAB_INPUT being set here will result in taps on the reMarkable lock screen being sent to KOReader in the background. This will result in page turns, and other interactions. If you remove this line you will be unable to interact with the reMarkable lock screen on resume, and will be forced to reboot your device. If you choose to remove the KO_DONT_GRAB_INPUT line, you will need to turn off the reMarkable autosleep and autoshutdown features.
 7. Launch KOReader by opening sidebar, touch "AppLoad", and launch KOReader from the AppLoad menu.
