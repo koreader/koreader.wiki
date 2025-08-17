@@ -86,8 +86,6 @@ mv koreader xovi/exthome/appload/
 
 ## Manual Installation on reMarkable Paper Pro
 
-KOReader support for the reMarkable Paper Pro has not yet been released, but early [nightly builds](https://build.koreader.rocks/download/nightly/) are available.
-
 ### Pre-installation steps
 
 1. Install [xovi](https://github.com/asivery/rm-xovi-extensions) by using included installation script.
