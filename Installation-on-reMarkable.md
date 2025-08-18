@@ -86,6 +86,9 @@ mv koreader xovi/exthome/appload/
 
 ## Manual Installation on reMarkable Paper Pro
 
+!!! DANGER
+Current version of rm-appload is dangerous to use and installation should not be attempted.
+
 ### Pre-installation steps
 
 1. Install [xovi](https://github.com/asivery/rm-xovi-extensions) by using included installation script.
