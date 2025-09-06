@@ -84,7 +84,7 @@ mv koreader xovi/exthome/appload/
 ```
 7. Launch KOReader by opening sidebar, touch "AppLoad", and launch KOReader from the AppLoad menu.
 
-## Manual Installation on reMarkable Paper Pro
+## Manual Installation on reMarkable Paper Pro (Move)
 
 ### Pre-installation steps
 
