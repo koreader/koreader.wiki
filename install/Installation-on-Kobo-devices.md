@@ -12,10 +12,9 @@ Refer to [the dedicated forum thread](https://www.mobileread.com/forums/showthre
 - Download KoReader from [the first post](https://www.mobileread.com/forums/showpost.php?p=3797095&postcount=1). This bundles both [**KFMon**](https://github.com/NiLuJe/kfmon) and [**NickelMenu**](https://www.mobileread.com/forums/showthread.php?t=329525), and should be the most logical choice for brand new users (with no other launcher currently installed on their device).
 - Download the installation script from [the second post](https://www.mobileread.com/forums/showpost.php?p=3797096&postcount=2). The installation script provides a script to automate the process, including dealing with the FW 4.17+ quirk mentioned above.  
 
-
 ### Manual Installation Method based on KFMon:
 
-- On FW >= 4.17, Nickel will attempt to index content found in hidden directories. KOReader happens to live in one of those. Therefore you'll most likely have to [prevent Nickel from scanning our custom directories](https://github.com/NiLuJe/kfmon/blob/812b7dc46eef92772c8a5f756a92a54e1c7f6c37/tools/install.sh#L85-L99). If you choose to install KOReader manually, *start* by double-checking that your Kobo configuration file (`.kobo/Kobo/Kobo eReader.conf`) contains:
+- On FW >= 4.17, Nickel will attempt to index content found in hidden directories, and KOReader happens to live in one of those. Therefore you have to [prevent Nickel from scanning our custom directories](https://github.com/NiLuJe/kfmon/blob/812b7dc46eef92772c8a5f756a92a54e1c7f6c37/tools/install.sh#L85-L99). Double-check that your Kobo configuration file (`.kobo/Kobo/Kobo eReader.conf`) contains:
     ```
     [FeatureSettings]
     ExcludeSyncFolders=(\\.(?!kobo|adobe).+|([^.][^/]*/)+\\..+)
