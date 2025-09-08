@@ -25,8 +25,8 @@ Since *v2020.04* you can override the directory where dictionaries are installed
 ### Where to find  dictionaries
 
 - The [reader.dict](https://github.com/reader-dict/monolingual) (ex "BoboTiG/ebook-reader-dict") project provides StarDict version of daily dumps of [Wiktionary](https://www.wiktionary.org/) monolingual dictionaries for a variety of languages. It also provides [non-free multilingual](https://www.reader-dict.com) dictionaries.
-- The [WikDict](https://www.wikdict.com) project provides bilingual StarDict dictionaries ([download link](https://download.wikdict.com/dictionaries/stardict/)) based on [Wiktionary](https://www.wiktionary.org/) for a lot of language pairs.
-- This [`Vuizur/Wiktionary-Dictionaries`](https://github.com/Vuizur/Wiktionary-Dictionaries) contains dictionaries based on [Wiktionary](https://www.wiktionary.org/) from many languages to English, including English-English.
+- The [WikDict](https://www.wikdict.com) project provides free bilingual dictionaries based on [Wiktionary](https://www.wiktionary.org/) for a lot of language pairs. StarDict versions can be [downloaded from here](https://download.wikdict.com/dictionaries/stardict/).
+- The [`Vuizur/Wiktionary-Dictionaries`](https://github.com/Vuizur/Wiktionary-Dictionaries) repository contains dictionaries based on [Wiktionary](https://www.wiktionary.org/) from many languages to English, including English-English.
 - The [DictInfo](https://www.dictinfo.com/) website provides outdated monolingual dictionaries based on [Wiktionary](https://www.wiktionary.org/).
 - The [Firedict site](https://tuxor1337.frama.io/firedict/dictionaries.html) contains a list of freely available dictionaries.
 - One can convert between different dictionaries formats using [PyGlossary](https://github.com/ilius/pyglossary).
