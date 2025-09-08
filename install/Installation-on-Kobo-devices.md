@@ -2,19 +2,6 @@
 
 The full Kobo lineup is currently supported, starting from the Touch.
 
-## Important Notes
- 
-NOTE: On FW >= 4.17, Nickel will attempt to index content found in hidden directories. KOReader happens to live in one of those ;).  
-If you choose to install KOReader manually, *start* by double-checking that your Kobo configuration file (`.kobo/Kobo/Kobo eReader.conf`) contains:
-
-```
-[FeatureSettings]
-ExcludeSyncFolders=(\\.(?!kobo|adobe).+|([^.][^/]*/)+\\..+)
-```
-See [#5430](https://github.com/koreader/koreader/issues/5430) for more details.
-
-----
-
 KOReader can be installed in multiple ways, some of which will be detailed below in order of simplicity & compatibility.
 Most new users should stick to the first one, which relies on a semi-automated install script.
 
@@ -25,11 +12,16 @@ Refer to [the dedicated forum thread](https://www.mobileread.com/forums/showthre
 - Download KoReader from [the first post](https://www.mobileread.com/forums/showpost.php?p=3797095&postcount=1). This bundles both [**KFMon**](https://github.com/NiLuJe/kfmon) and [**NickelMenu**](https://www.mobileread.com/forums/showthread.php?t=329525), and should be the most logical choice for brand new users (with no other launcher currently installed on their device).
 - Download the installation script from [the second post](https://www.mobileread.com/forums/showpost.php?p=3797096&postcount=2). The installation script provides a script to automate the process, including dealing with the FW 4.17+ quirk mentioned above.  
 
-----
 
 ### Manual Installation Method based on KFMon:
 
-- In case you skipped it, [read the note at the top of the page](https://github.com/koreader/koreader/wiki/Installation-on-Kobo-devices#important-notes), as you'll most likely have to [prevent Nickel from scanning our custom directories](https://github.com/NiLuJe/kfmon/blob/812b7dc46eef92772c8a5f756a92a54e1c7f6c37/tools/install.sh#L85-L99) as part of the installation process.
+- On FW >= 4.17, Nickel will attempt to index content found in hidden directories. KOReader happens to live in one of those ;). Therefore you'll most likely have to [prevent Nickel from scanning our custom directories](https://github.com/NiLuJe/kfmon/blob/812b7dc46eef92772c8a5f756a92a54e1c7f6c37/tools/install.sh#L85-L99). If you choose to install KOReader manually, *start* by double-checking that your Kobo configuration file (`.kobo/Kobo/Kobo eReader.conf`) contains:
+
+    ```
+    [FeatureSettings]
+    ExcludeSyncFolders=(\\.(?!kobo|adobe).+|([^.][^/]*/)+\\..+)
+    ```
+    See [#5430](https://github.com/koreader/koreader/issues/5430) for more details.
 - Download the latest [install package](http://www.mobileread.com/forums/showthread.php?t=274231) for [**KFMon**](https://github.com/NiLuJe/kfmon).
 - Extract the full content of this archive into the *root* directory of your device (i.e., not under *any* subdirectory).
 - Download the latest [release](https://github.com/koreader/koreader/releases) of KOReader.
