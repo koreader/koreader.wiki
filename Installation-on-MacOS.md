@@ -8,9 +8,11 @@
 1. Choose a release from the [releases](https://github.com/koreader/koreader/releases/) page.
 2. Click on the release tag.
 <img width="150" alt="An arrow points to the tag field of a release" src="https://github.com/user-attachments/assets/373d4c8c-66ff-4f6e-b646-5b10b66e1c11">
+
 3. View workflows for the latest commit and select details for any macOS release. 
 (Click on the little green checkmark or little red x, which will open a dialog, where you need to look for "macOS". Then click on "Details" at the end of the same line.)
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/867c09b6-3879-4e44-8b7d-936acc3d4bee" />
+
 4. Click on the heading "Summary" on the left hand side. Then download the artifact appropriate for the CPU architecture of your device. Apple Silicon macs use arm64.
 5. Decompress the zip file.
 3. Move the application somewhere outside of the ~/Downloads folder.
