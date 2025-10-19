@@ -1,16 +1,16 @@
 ## Customize keys
 
-KOReader supports [keymappings](https://github.com/koreader/koreader/wiki/Keymapping). While most phones and tablets use common keycodes defined by AOSP, some "closed-android" e-ink vendors use their own scheme.
+KOReader supports [keymapping](https://github.com/koreader/koreader/wiki/Keymapping). While most phones and tablets use common keycodes defined by AOSP, some "closed-android" E-ink vendors use their own scheme.
 
 **NOTE:** it is impossible for a non-launcher app to override the behaviour of the home key. The rest of physical/virtual keys can be mapped.
 
-To know which keycodes are being emmited by your device please follow [this link](https://github.com/koreader/koreader/issues/12541#issuecomment-2388522276)
+To know which keycodes are being emitted by your device, please follow [this link](https://github.com/koreader/koreader/issues/12541#issuecomment-2388522276).
 
-### some examples:
+### Some examples:
 
 #### Nook Glowlight 3
 
-Top keys as page back and bottom keys as page forward (Cf. [post on mobileread forums](https://www.mobileread.com/forums/showpost.php?p=3922840&postcount=23)): 
+Top keys as page back and bottom keys as page forward (Cf. [post on MobileRead forums](https://www.mobileread.com/forums/showpost.php?p=3922840&postcount=23)): 
 
 ```lua
 return {
@@ -129,7 +129,11 @@ For Onyx devices running Android version 11 and above, enabling the Lights drive
 
 Note: After applying the permission changes in step 2, it is important to close and reopen KOReader for the changes to take effect.
 
-#### Other settings
+## Tolino B300 devices (Shine 4, Vision 6, Epos 3)
+
+These devices have a quirk with the E-ink controller: if `persist.mode.global` is not `0`, the driver will not function correctly. The official Tolino app sets this value to `8000`, but this can be reliably set back to `0` by going into the AOSP settings, scroll around to trigger a screen refresh, and then launching KOReader.
+
+## Other settings
 
 **Enable USB debugging**: Apps > top right hamburger icon > App Management > USB Debug Mode: enable
 
