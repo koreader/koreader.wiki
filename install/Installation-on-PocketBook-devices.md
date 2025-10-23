@@ -7,6 +7,10 @@ You need to obtain a recent PocketBook package from [the releases page](https://
 
 Copy and merge both the `applications` and `system` directories into your PocketBook's USB root directory
 
+## Run KOReader
+
+On the PocketBook home screen, click on Apps, scroll down to USER'S and click on `@koreader`.
+
 ### Integration with PocketBook OS (optional)
 
 You can associate the file extensions you want to open in KOReader directly from Pocketbook home/library.
