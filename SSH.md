@@ -19,11 +19,15 @@ First setup SSH to allow connecting without password in SSH menu (which is WiFi 
 
 ![](https://user-images.githubusercontent.com/202757/62869299-de1f4700-bd17-11e9-946c-1940853e1069.png)
 
-After that setup any standard SFTP client to connect using the device's specific IP address (this is shown when starting the SSH server and also available under network info), and using port `2222` (standard SFTP port is 22). Like shown on image below (leave password field empty):
+After that setup any standard SFTP client to connect using the device's specific IP address (this is shown when starting the SSH server and also available under network info), and using port `2222` (standard SFTP port is 22). Use `root` as both username and password. 
 
-![](https://user-images.githubusercontent.com/202757/62867437-8a126380-bd13-11e9-8d08-4ebd5f25dcf8.png)
+The following image show the connection configuration screen for [FileZilla](https://filezilla-project.org/):
+
+<img width="1083" height="627" alt="image" src="https://github.com/user-attachments/assets/7e82330f-41e7-4e0e-a518-0991678ec795" />
 
 After that you can transfer your files to and from your device with SFTP client.
+
+The root folder that KOReader displays is `/mnt/onboard'.
 
 # Secure your SSH Server with a ecdsa key pair
 
