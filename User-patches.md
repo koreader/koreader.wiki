@@ -39,6 +39,7 @@ Names starting with:
 * [2-TOC-title-patch.lua](https://gist.github.com/zwim/1edcd34ef8a59166f203d5ee8c08f7e3): adds a button in the table of contents to toggle between the book name and `Table of contents`. The selection is book specific, this was the origin of developing user-patches (thanks to @poire-z).
 * [2-touchmenu-update-clock.lua](https://gist.github.com/zwim/40ab3866bee35f414feed95d1717e4c1): Enable updating clock and battery state in the touchmenu every minute.
 * [2-translator-http-override.lua](https://gist.githubusercontent.com/equwal/865272f14ec6aaae2766d9438e3e7bfc/raw/f89b040a01d9013a184bfb80ad17e55317d804ab/2-translator-http-override.lua): Translation has not been available in China since about one day ago [#9574](https://github.com/koreader/koreader/issues/9574)
+* [2-sleep-overlay.lua](https://github.com/omer-faruq/koreader-user-patches/blob/main/2-sleep-overlay.lua): combines your transparent image with the current wallpaper image ( book cover, etc) to use as the wallpaper
 
 
 ## Device specific
