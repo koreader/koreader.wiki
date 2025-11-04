@@ -41,6 +41,7 @@ Names starting with:
 * [2-translator-http-override.lua](https://gist.githubusercontent.com/equwal/865272f14ec6aaae2766d9438e3e7bfc/raw/f89b040a01d9013a184bfb80ad17e55317d804ab/2-translator-http-override.lua): Translation has not been available in China since about one day ago [#9574](https://github.com/koreader/koreader/issues/9574)
 * [2-sleep-overlay.lua](https://github.com/omer-faruq/koreader-user-patches/blob/main/2-sleep-overlay.lua): combines your transparent image with the current wallpaper image ( book cover, etc) to use as the wallpaper
 * [2-exclude-books-from-wallpaper-cover-mode.lua](https://github.com/omer-faruq/koreader-user-patches/blob/main/2-exclude-books-from-wallpaper-cover-mode.lua): to set custom screensaver for only specific books
+* [2-book-receipt-shortcut-and-lockscreen.lua](https://github.com/omer-faruq/koreader-user-patches/blob/main/2-book-receipt-shortcut-and-lockscreen.lua): Displays reading progress in a visual "receipt" format showing book/chapter progress, estimated time remaining, and book cover.
 
 
 ## Device specific
