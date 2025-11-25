@@ -26,5 +26,3 @@ You can edit the config manually in your settings.reader.lua, then add / edit th
         },
     },
 ```
-
-[As at June 2025, the export will fail for books with many highlights/notes. See issue 13623.](https://github.com/koreader/koreader/issues/13623)
