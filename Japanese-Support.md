@@ -14,8 +14,6 @@ In order to make lookups efficient enough on lower-powered hardware, there is a 
 
 Note that some dictionaries (notably JMDict) like to create entries for phrases or multi-word compounds which probably shouldn't be considered "words". This means sometimes we will select a longer word than is appropriate -- in which case you'll need to either disable the offending dictionary or manually correct the selection. Luckily this doesn't happen very often.
 
-Please also note there is a [known bug](https://github.com/koreader/koreader/issues/8619) in KOReader which makes selecting the first character slightly more cumbersome than necessary (you often have to tap and hold slightly to the left of the character you are trying to select). This issue should be fixed in a future KOReader version.
-
 ## Deinflection ##
 
 Japanese verbs can be highly inflected in a way that most dictionary lookup programs cannot handle. Most StarDict dictionaries for Japanese instead have workarounds (using the synonym database) to make looking up Japanese words somewhat tolerable with StarDict-powered readers. 
