@@ -101,7 +101,7 @@ xovi/start
 
 ### Installation steps
 
-1. Download the [latest release](https://ota.koreader.rocks/) of KOReader.
+1. Download the [latest release](https://ota.koreader.rocks/) of KOReader; take care to download the release with `aarch64` in the name.
 2. Copy the file to your device:
 ```
 scp koreader-remarkable-aarch64-* root@10.11.99.1:
