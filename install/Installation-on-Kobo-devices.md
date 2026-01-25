@@ -40,7 +40,11 @@ You'll then be able to simply tap the KOReader icon in your Home or your Library
 
 - Install [**NickelMenu**](https://www.mobileread.com/forums/showthread.php?t=329525) ([KoboRoot.tgz](https://github.com/pgaskin/NickelMenu/releases/latest/download/KoboRoot.tgz), [Code](https://github.com/pgaskin/NickelMenu)).
 - Download the latest KOReader from the [release page](https://github.com/koreader/koreader/releases). Look for the file named `koreader-kobo-{release-version}.zip`
-- Extract the `koreader` folder of the zip into the `.adds` directory of your device. You'll probably also want to [prevent Kobo from scanning hidden folders on 4.17+](#important-notes).
+- Extract the `koreader` folder of the zip into the `.adds` directory of your device. You'll also want to [prevent Kobo from scanning hidden folders on 4.17+](https://github.com/koreader/koreader/issues/5430), by adding the following lines (if not already present) to your Kobo configuration file (`.kobo/Kobo/Kobo eReader.conf`):
+    ```
+    [FeatureSettings]
+    ExcludeSyncFolders=(\\.(?!kobo|adobe).+|([^.][^/]*/)+\\..+)
+    ```
 - Create a new file, `.adds/nm/koreader`, with the contents `menu_item:main:KOReader:cmd_spawn:quiet:exec /mnt/onboard/.adds/koreader/koreader.sh`.
 - Eject & unplug your device. Nickel should restart, and you should have a new `KOReader` item in the main menu.
 
