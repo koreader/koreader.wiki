@@ -70,3 +70,5 @@ Since now, whatever book you open last in KOReader should end up as a screensave
 10. Check `Scale, gray background` and `BMP file format`
 
 ***: if that doesn't work use `pb_shutdownlogo.bmp` or `/mnt/ext1/system/resources/Line/taskmgr_lock_background.bmp` instead. (Tested on Pocketbook Era)
+
+For 6.10 firmware version try `/mnt/ext1/system/logo/bookcover.bmp` location instead. In the System Settings, select Book Cover option as the logo.
