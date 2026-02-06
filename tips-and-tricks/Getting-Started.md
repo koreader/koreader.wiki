@@ -1,6 +1,6 @@
 # Getting Started 
 
-## Initial considerations
+## Initial considerationsi
 
 Get a copy of Notepad++, it makes reading script files and others much easier. https://notepad-plus-plus.org/ 
 
