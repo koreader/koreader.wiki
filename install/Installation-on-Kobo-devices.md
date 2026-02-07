@@ -89,4 +89,4 @@ We highly recommend that you stick with the in-app update mechanism, though ;).
 They're entirely safe to install (in fact, we highly recommend doing so, especially on newer devices).  
 You just need to be aware that applying an official FW update will disable [**KFMon**](https://github.com/NiLuJe/kfmon), so, if you happen to be using it, you'll need to reinstall it (either manually, or via the automated script mentioned above).
 
-Note that one advantage of the [manual Nickelmenu installation method](#alternative-manual-installation-method-based-on-nickelmenu) installation method is that it survives Kobo firmware updates and does not require reinstallation.
+Note that one advantage of the [manual Nickelmenu installation method](#alternative-manual-installation-method-based-on-nickelmenu) is that it does not require reinstallation after Kobo firmware updates.
