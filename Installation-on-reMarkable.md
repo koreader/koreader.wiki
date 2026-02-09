@@ -1,3 +1,11 @@
+## Installation via Vellum
+
+1. Install [Vellum](https://github.com/vellum-dev/vellum-cli#installation)
+2. Run: 
+```
+vellum install koreader
+```
+
 ## Installation via Toltec
 
 1. Install [Toltec](https://toltec-dev.org/) (check system version requirements on their website *before* attempting anything!)
