@@ -90,6 +90,21 @@ return {
 }
 ```
 
+
+#### example 4: FOSS dictionary apps
+
+Some open-source dictionary apps that work with KOReader but aren't in the default list:
+
+- [Ciyue](https://github.com/mumu-lhl/Ciyue) — a Flutter-based MDict (.mdx) dictionary app ([F-Droid](https://f-droid.org/en/packages/org.eu.mumulhl.ciyue/))
+- [OSS-Dict](https://github.com/niclasberg/aard2-android) — an Aard2 fork for dictionary files
+
+```lua
+return {
+    { "Ciyue", "Ciyue", false, "org.eu.mumulhl.ciyue", "send" },
+    { "OSS-Dict", "OSS-Dict", false, "com.akylas.aard2", "send" },
+}
+```
+
 ## ADB Stuff
 
 Android Debug Bridge (ADB) stands as a multifaceted command-line utility, facilitating seamless communication with your Android device.
