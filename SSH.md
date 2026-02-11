@@ -13,13 +13,15 @@ This menu contains the following items:
 
 # Connecting through SFTP - without password
 
-You can connect to device when it is online (in your home WiFi network) with SFTP if you setup your SSH to allow root logins without password. **NB On PocketBook the username is typically `reader`.**
+* Make sure your device is connected to your local network
+* Open KOReader
+* Tap the top edge of the screen to open the menu
+* Click on the Cog Wheel -> `Network` -> `SSH Server`
+* Check `Login without password (DANGEROUS)`
+* Check `SSH server`
+* A pop-up will open with the IP address of the server. If the pop-up does not list such an IP address, the operation was unsucessful (is your device actually connected to the internet?)
 
-First setup SSH to allow connecting without password in SSH menu (which is WiFi menu):
-
-![](https://user-images.githubusercontent.com/202757/62869299-de1f4700-bd17-11e9-946c-1940853e1069.png)
-
-After that setup any standard SFTP client to connect using the device's specific IP address (this is shown when starting the SSH server and also available under network info), and using port `2222` (standard SFTP port is 22). Use `root` as both username and password. 
+From your PC, use any standard SFTP client to connect to the device using its specific IP address (shown when starting the SSH server and available under network info), and port `2222` (the standard SFTP port is 22). Use `root` as both username and password. 
 
 The following image show the connection configuration screen for [FileZilla](https://filezilla-project.org/):
 
