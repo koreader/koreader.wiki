@@ -96,7 +96,7 @@ return {
 Some open-source dictionary apps that work with KOReader but aren't in the default list:
 
 - [Ciyue](https://github.com/mumu-lhl/Ciyue) — a Flutter-based MDict (.mdx) dictionary app ([F-Droid](https://f-droid.org/en/packages/org.eu.mumulhl.ciyue/))
-- [OSS-Dict](https://github.com/niclasberg/aard2-android) — an Aard2 fork for dictionary files
+- [OSS-Dict](https://github.com/farfromrefug/OSS-Dict) — an Aard2 fork for dictionary files
 
 ```lua
 return {
