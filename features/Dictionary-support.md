@@ -29,13 +29,14 @@ Since *v2020.04* you can override the directory where dictionaries are installed
 - The [`Vuizur/Wiktionary-Dictionaries`](https://github.com/Vuizur/Wiktionary-Dictionaries) repository contains dictionaries based on [Wiktionary](https://www.wiktionary.org/) from many languages to English, including English-English.
 - The [DictInfo](https://www.dictinfo.com/) website provides outdated monolingual dictionaries based on [Wiktionary](https://www.wiktionary.org/).
 - The [Firedict site](https://tuxor1337.frama.io/firedict/dictionaries.html) contains a list of freely available dictionaries.
+- [wiktionary_stardict](https://github.com/xxyzz/wiktionary_stardict/releases): created from [kaikki.org](https://kaikki.org) data, update monthly.
 - One can convert between different dictionaries formats using [PyGlossary](https://github.com/ilius/pyglossary).
 - Some freely available dictionaries can be converted to the StarDict format with [stardicter](https://blog.cihar.com/archives/2017/01/27/stardicter-011/). See also [wiktionary-to-stardict](https://gitlab.com/artefact2/wiktionary-to-stardict).
 - It is also possible to convert [dict.cc](https://www.dict.cc/) dictionaries to the StarDict format with [dictcc-stardict](https://github.com/Linus789/dictcc-stardict).
 - You may also be able to use `DICT` files used by the [standard dictd daemon](https://manpages.debian.org/dictd) and the related [dict packages](https://packages.debian.org/search?keywords=dict-) that contain `.dict` files. Those files can be converted to `stardict` format using the `/usr/lib/stardict-tools/dictd2dic` command provided in the `stardict-tools` package, although it seems to fail to create the necessary metadata files like the `.ifo` file.
 - You can download dictionaries from the internet within KOReader as shown [here.](https://github.com/koreader/koreader/wiki/Dictionary-download)
 - [Fictionaries](https://fictionary.gumroad.com/) provides dictionaries for various speculative fiction books and series.
-- [wiktionary_stardict](https://github.com/xxyzz/wiktionary_stardict/releases): created from [kaikki.org](https://kaikki.org) data, update monthly.
+- [World Factbooks Archive](https://github.com/MilkMp/CIA-World-Factbooks-Archive-1990-2025) provides 36 years years of CIA's World Factbook dictionaries in StarDict format. Two editions per year.
 
 ### HTML encoding within StarDict dictionaries supported
 
