@@ -29,7 +29,7 @@ To use a custom font on desktop, install the font to your system, then toggle th
 
 * [Chareink](https://www.mobileread.com/forums/showthread.php?t=184056) is a Serif font specifically designed for eInk devices.
 * [Fanwood](https://www.theleagueofmoveabletype.com/fanwood) is tailored to increase readability on eInk screens.
-* [Andika New Basic](https://software.sil.org/andika/download/) features clear, simply designed letters. Ideal for people learning to read.
+* [Andika](https://software.sil.org/andika/download/) features clear, simply designed letters. Ideal for people learning to read.
 * [Charis](https://software.sil.org/charis/) a Unicode-based font family that supports the wide range of languages that use the Latin and Cyrillic scripts. It is specially designed to make long texts pleasant and easy to read, even in less than ideal reproduction and display environments.
 
 ## Where to get more fonts
@@ -39,3 +39,4 @@ To use a custom font on desktop, install the font to your system, then toggle th
 * [League of Moveable Type](https://www.theleagueofmoveabletype.com/)
 * [Font Library](https://fontlibrary.org/en)
 * [Velvetyne](https://velvetyne.fr/)
+* [WP Fonts](https://github.com/Chairzard/WP-Fonts) is a repository of fonts which are modified to include small-caps, for use with KOReader.
