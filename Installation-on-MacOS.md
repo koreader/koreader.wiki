@@ -13,7 +13,7 @@
 (Click on the little green checkmark or little red x, which will open a dialog, where you need to look for "macOS". Then click on "Details" at the end of the same line.)
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/867c09b6-3879-4e44-8b7d-936acc3d4bee" />
 
-4. Click on the heading "Summary" on the left hand side. Then download the artifact appropriate for the CPU architecture of your device. Apple Silicon macs use arm64.
+4. Click on the heading "Summary" on the left hand side. Then download the artifact appropriate for the CPU architecture of your device. Apple Silicon macs use arm64. You have to be logged in into GitHub account in order to download listed file.
 5. Decompress the zip file.
 3. Move the application somewhere outside of the ~/Downloads folder.
 4. On macOS below 15.6: Right click and open the application to bypass gatekeeper.
