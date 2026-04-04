@@ -1,4 +1,4 @@
-* * *** =*** * ** ** ** * # [Installation](https://github.com/koreader/koreader/wiki#installationupgrading)=
+__* * *** =*** * ** ** ** * # [Installation](https://github.com/koreader/koreader/wiki#installationupgrading)=
 
 * * =*** * ** ** ** * * [Changelog](https://github.com/koreader/koreader/releases)=
 * * =*** * ** ** ** * * [Install on Android](https://github.com/koreader/koreader/wiki/Installation-on-Android-devices)=
