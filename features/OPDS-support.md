@@ -32,14 +32,18 @@ Connect/Share > Start Content Server
 <BR><BR>
 2. In KOReader go to Search (magnifying glass) > OPDS Catalog
 <BR><BR>
-3. Tap on LOCAL CALIBRE LIBRARY (long-press if you wish to edit an existing connection)
+3. Click the icon in the top left to Add a new catalog
 <BR><BR>
 4. Enter the following:
 <BR>
 - Calibre host: the address shown in Calibre (at 1a)
 - Port: the port (at 1a)
+- Username/password if necessary
 <BR>
-5. Tap on LOCAL CALIBRE LIBRARY again. You will see a list of parameters that will match various parameters in your Calibre library - including custom columns you created yourself. On newer version, there is an top-left plus sign button, tap on it, provide your favorite connection name and also provide URL to Calibre server content host. E.g.: "http://192.168.10.123:8080/opds".
+5. Tap on LOCAL CALIBRE LIBRARY again. You will see a list of parameters that will match various parameters in your Calibre library - including custom columns you created yourself. On newer version, there is an top-left plus sign button, tap on it, provide your favorite connection name and also provide URL to Calibre server content host. E.g.: "http://192.168.10.123:8080/opds.
+
+Note: if you are using [calibre-web](https://github.com/janeczku/calibre-web), you may need to make sure you have a trailing slash after `opds`, like `http://192.168.10.123:8080/opds/`
+
 
 Eg.<BR>
 - By Newest<BR>
