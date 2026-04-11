@@ -42,6 +42,7 @@ Names starting with:
 * [2-sleep-overlay.lua](https://github.com/omer-faruq/koreader-user-patches/blob/main/2-sleep-overlay.lua): combines your transparent image with the current wallpaper image ( book cover, etc) to use as the wallpaper
 * [2-exclude-books-from-wallpaper-cover-mode.lua](https://github.com/omer-faruq/koreader-user-patches/blob/main/2-exclude-books-from-wallpaper-cover-mode.lua): to set custom screensaver for only specific books
 * [2-book-receipt-shortcut-and-lockscreen.lua](https://github.com/omer-faruq/koreader-user-patches/blob/main/2-book-receipt-shortcut-and-lockscreen.lua): Displays reading progress in a visual "receipt" format showing book/chapter progress, estimated time remaining, and book cover.
+* [2-dim-during-refresh.lua](https://github.com/Euphoriyy/KOReader.patches/blob/master/2-dim-during-refresh.lua): Dims the frontlight during refreshes in night mode to prevent bright white flashes from being shown.
 
 
 ## Device specific
