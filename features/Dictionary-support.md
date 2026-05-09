@@ -33,13 +33,14 @@ You can download dictionaries from the internet within KOReader as shown [here.]
 - [wiktionary_stardict](https://xxyzz.github.io/wiktionary_stardict/): update monthly.
 - [Fictionaries](https://fictionary.gumroad.com/) provides dictionaries for various speculative fiction books and series.
 - [World Factbooks Archive](https://github.com/MilkMp/CIA-World-Factbooks-Archive-1990-2025) provides 36 years of CIA's World Factbook dictionaries in StarDict format.
+- [DPD](https://github.com/digitalpalidictionary/dpd-db) provides high quality Pāḷi dictionary in multiple formats including Stardict.
 
-#### Tools to create StarDict format dictionaries
+### Tools to create StarDict format dictionaries
 
 - One can convert between different dictionaries formats using [PyGlossary](https://github.com/ilius/pyglossary).
 - It is also possible to convert [dict.cc](https://www.dict.cc/) dictionaries to the StarDict format with [dictcc-stardict](https://github.com/Linus789/dictcc-stardict).
 - Some freely available dictionaries can be converted to the StarDict format with [stardicter](https://blog.cihar.com/archives/2017/01/27/stardicter-011/). See also [wiktionary-to-stardict](https://gitlab.com/artefact2/wiktionary-to-stardict).
-- You can convert OPF or EPUB to StarDict via [Kindling](https://github.com/ciscoriordan/kindling#stardict-export)
+- You can convert OPF or EPUB to StarDict via [Kindling](https://github.com/ciscoriordan/kindling#stardict-export).
 - You may also be able to use `DICT` files used by the [standard dictd daemon](https://manpages.debian.org/dictd) and the related [dict packages](https://packages.debian.org/search?keywords=dict-) that contain `.dict` files. Those files can be converted to `stardict` format using the `/usr/lib/stardict-tools/dictd2dic` command provided in the `stardict-tools` package, although it seems to fail to create the necessary metadata files like the `.ifo` file.
 
 ### HTML encoding within StarDict dictionaries supported
