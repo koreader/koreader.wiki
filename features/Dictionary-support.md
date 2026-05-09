@@ -33,7 +33,7 @@ You can download dictionaries from the internet within KOReader as shown [here.]
 - [wiktionary_stardict](https://xxyzz.github.io/wiktionary_stardict/): update monthly.
 - [Fictionaries](https://fictionary.gumroad.com/) provides dictionaries for various speculative fiction books and series.
 - [World Factbooks Archive](https://github.com/MilkMp/CIA-World-Factbooks-Archive-1990-2025) provides 36 years of CIA's World Factbook dictionaries in StarDict format.
-- [DPD](https://github.com/digitalpalidictionary/dpd-db) provides high quality Pāḷi dictionary in multiple formats including Stardict.
+- [DPD](https://github.com/digitalpalidictionary/dpd-db) provides high quality Pāḷi-to-English dictionary in multiple formats including Stardict. They also provide other Pāḷi, Sanskrit, and Sinhala language dictionaries [here](https://github.com/digitalpalidictionary/other-dictionaries).
 
 ### Tools to create StarDict format dictionaries
 
