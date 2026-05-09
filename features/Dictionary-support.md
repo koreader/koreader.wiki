@@ -22,7 +22,8 @@ The dictionaries need to be installed into one of these directories:
 
 Since *v2020.04* you can override the directory where dictionaries are installed. This is useful if your device has more than one application that can read StarDict dictionaries to avoid duplicates. To do so, you'll need to add the full path to `defaults.custom.lua`. For example: `STARDICT_DATA_DIR = "/mnt/onboard/.adds/vlasovsoft/dictionary"`.
 
-### Where to find  dictionaries
+### Where to find dictionaries
+You can download dictionaries from the internet within KOReader as shown [here.](https://github.com/koreader/koreader/wiki/Dictionary-download)
 
 - The [reader.dict](https://www.reader-dict.com) (ex "BoboTiG/ebook-reader-dict") project provides StarDict version of daily dumps of [Wiktionary](https://www.wiktionary.org/) monolingual dictionaries for a variety of languages. It also provides [non-free multilingual](https://www.reader-dict.com) dictionaries.
 - The [WikDict](https://www.wikdict.com) project provides free bilingual dictionaries based on [Wiktionary](https://www.wiktionary.org/) for a lot of language pairs. StarDict versions can be [downloaded from here](https://download.wikdict.com/dictionaries/stardict/).
@@ -31,14 +32,14 @@ Since *v2020.04* you can override the directory where dictionaries are installed
 - The [Firedict site](https://tuxor1337.frama.io/firedict/dictionaries.html) contains a list of freely available dictionaries.
 - [wiktionary_stardict](https://xxyzz.github.io/wiktionary_stardict/): update monthly.
 - [Fictionaries](https://fictionary.gumroad.com/) provides dictionaries for various speculative fiction books and series.
-- [World Factbooks Archive](https://github.com/MilkMp/CIA-World-Factbooks-Archive-1990-2025) provides 36 years of CIA's World Factbook dictionaries in StarDict format. Two editions per year.
+- [World Factbooks Archive](https://github.com/MilkMp/CIA-World-Factbooks-Archive-1990-2025) provides 36 years of CIA's World Factbook dictionaries in StarDict format.
 
----
+#### Tools to create StarDict format dictionaries
 
-- You can download dictionaries from the internet within KOReader as shown [here.](https://github.com/koreader/koreader/wiki/Dictionary-download)
 - One can convert between different dictionaries formats using [PyGlossary](https://github.com/ilius/pyglossary).
 - It is also possible to convert [dict.cc](https://www.dict.cc/) dictionaries to the StarDict format with [dictcc-stardict](https://github.com/Linus789/dictcc-stardict).
 - Some freely available dictionaries can be converted to the StarDict format with [stardicter](https://blog.cihar.com/archives/2017/01/27/stardicter-011/). See also [wiktionary-to-stardict](https://gitlab.com/artefact2/wiktionary-to-stardict).
+- You can convert OPF or EPUB to StarDict via [Kindling](https://github.com/ciscoriordan/kindling#stardict-export)
 - You may also be able to use `DICT` files used by the [standard dictd daemon](https://manpages.debian.org/dictd) and the related [dict packages](https://packages.debian.org/search?keywords=dict-) that contain `.dict` files. Those files can be converted to `stardict` format using the `/usr/lib/stardict-tools/dictd2dic` command provided in the `stardict-tools` package, although it seems to fail to create the necessary metadata files like the `.ifo` file.
 
 ### HTML encoding within StarDict dictionaries supported
