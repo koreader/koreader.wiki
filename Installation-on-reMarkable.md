@@ -1,3 +1,7 @@
+## Installation via freeMarkable
+
+Follow instructions on https://github.com/wowitsjack/freeMarkable
+
 ## Installation via Vellum
 
 1. Install [Vellum](https://github.com/vellum-dev/vellum-cli#installation)
