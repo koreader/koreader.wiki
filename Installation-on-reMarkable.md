@@ -1,6 +1,6 @@
-## Installation via freeMarkable
+## Installation via reManager
 
-Follow instructions on https://github.com/wowitsjack/freeMarkable
+Follow instructions on https://github.com/rmitchellscott/reManager to install the GUI on Windows/Mac/Linux and install the koreader package
 
 ## Installation via Vellum
 
