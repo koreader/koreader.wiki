@@ -1,6 +1,6 @@
 ## Installation via reManager
 
-0. Follow instructions on https://github.com/rmitchellscott/reManager to install the GUI on Windows/Mac/Linux
+0. Follow the [instructions](https://github.com/rmitchellscott/reManager#installation) to install reManager on your PC or Mac
 1. Install the koreader package
 
 ## Installation via Vellum
