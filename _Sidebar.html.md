@@ -14,18 +14,25 @@
 * [Install using Linux container (Docker, Podman)](https://github.com/koreader/koreader/wiki/Install-using-Linux-container-(Docker,-Podman))
 
 # Usage
-<details><summary>Basic reading controls (click to open)</summary>
-* [Keyboard navigation](https://github.com/koreader/koreader/wiki/Keyboard-navigation)
+<details>
+<summary>Basic reading controls (click to open)</summary>
+<ul>
+<a href="https://github.com/koreader/koreader/wiki/Keyboard-navigation"> <li>Keyboard navigation</li></a>
+</ul>
+
 </details>
 
-<details><summary>Advanced reading controls (click to open)</summary>
-* [Gestures](https://github.com/koreader/koreader/wiki/KOReader-Gestures)
-* [Press and hold](https://github.com/koreader/koreader/wiki/Press-and-hold-function)
-* [Frontlight control](https://github.com/koreader/koreader/wiki/Light-control)
-* [Multiswipe gestures](https://github.com/koreader/koreader/wiki/multiswipes)
-* [Gamepad](https://github.com/koreader/koreader/wiki/Gamepad-support)
-* [Keymapping](https://github.com/koreader/koreader/wiki/Keymapping)
-* [Extended keyboard](https://github.com/koreader/koreader/wiki/Extended-keyboard---swipe-to-get-new-characters)
+<details>
+<summary>Advanced reading controls (click to open)</summary>
+<ul>
+<a href= "https://github.com/koreader/koreader/wiki/KOReader-Gestures"> <li> Gestures</l1></a>
+<a href= "https://github.com/koreader/koreader/wiki/Press-and-hold-function"> <li> Press and hold</l1></a>
+<a href= "https://github.com/koreader/koreader/wiki/Light-control"> <li> Frontlight control</l1></a>
+<a href= "https://github.com/koreader/koreader/wiki/multiswipes"> <li> Multiswipe gestures</l1></a>
+<a href= "https://github.com/koreader/koreader/wiki/Gamepad-support"> <li> Gamepad</l1></a>
+<a href= "https://github.com/koreader/koreader/wiki/Keymapping"> <li> Keymapping</l1></a>
+<a href= "https://github.com/koreader/koreader/wiki/Extended-keyboard---swipe-to-get-new-characters"> <li> Extended keyboard</l1></a>
+</ul>
 </details>
 
 # [Tips and Tricks](https://github.com/koreader/koreader/wiki/Tips-and-Tricks)
