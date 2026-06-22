@@ -5,7 +5,7 @@
 
 ## Installation via Vellum
 
-Using reManager is recommended, which is a frontend for Vellum and stuff, has sane defaults, instructions and recommendations. Vellum is for those who know what to do.
+- Using reManager is recommended, which is a frontend for Vellum and also manages xovi modding framework configurations, has sane defaults, instructions and recommendations. Vellum is for advanced users comfortable with how reMarkable modding ecosystem works.
 
 1. Install [Vellum](https://github.com/vellum-dev/vellum-cli#installation)
 2. Run: 
