@@ -39,4 +39,4 @@ To use a custom font on desktop, install the font to your system, then toggle th
 * [League of Moveable Type](https://www.theleagueofmoveabletype.com/)
 * [Font Library](https://fontlibrary.org/en)
 * [Velvetyne](https://velvetyne.fr/)
-* [WP Fonts](https://github.com/Chairzard/WP-Fonts) is a repository of fonts which are modified to include small-caps, for use with KOReader.
+* [WP Fonts](https://github.com/Chairzard/WP-Fonts) is a large collection of modified fonts for use with KOReader.
