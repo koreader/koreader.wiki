@@ -2,12 +2,12 @@ KOReader has some built-in fonts, and you can also install your own fonts.
 
 ## Installing Fonts
 
-You *must* use `.ttf` [TrueType](https://en.wikipedia.org/wiki/TrueType) or `.otf` [OpenType](https://en.wikipedia.org/wiki/OpenType). The `.pfb` and `.pfa` formats are also supported. You cannot use `.woff`, `.woff2`, `.eot`, `.svg` or other font types.
+You *must* use `.ttf` [TrueType](https://en.wikipedia.org/wiki/TrueType) or `.otf` [OpenType](https://en.wikipedia.org/wiki/OpenType) format font files. `.woff`/`.woff2`, `.pfb`, and `.pfa` formats are also supported. You cannot use `.eot`, `.svg` or other font types.
 
 Also, when adding fonts, they can be in many different types (i.e. different file names). Very useful info about which font types (i.e. file names) to use  can be found [here](https://github.com/koreader/koreader/issues/4174#issuecomment-698520071).
 
 ### Android
-On Android devices, copy the `.ttf` font file to:
+On Android devices, copy the font file(s) to:
 
 `/koreader/fonts/`
 
@@ -15,11 +15,11 @@ You may need to create the `/fonts/` directory
 
 ### PocketBook
 
-For each font, make a directory in `/applications/koreader/fonts/` and copy the `.ttf` file(s) there.
+For each font, make a directory in `/applications/koreader/fonts/` and copy the font file(s) there.
 
 ### Kobo
 
-For each font, make a directory in `/.adds/koreader/fonts/` and copy the `.ttf` file(s) there.
+For each font, make a directory in `/.adds/koreader/fonts/` and copy the font file(s) there.
 
 ### Desktop
 
