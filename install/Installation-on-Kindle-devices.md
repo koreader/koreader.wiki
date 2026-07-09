@@ -55,7 +55,7 @@ NOTE: KPVBooklet may have some issues that don't happen with KUAL:
 
 
 ## Manual Update
-Download the latest version as described in the [Install section](#Install). Copy the **koreader-kindle\*.zip** or koreader-kindle\*.tar.gz** in the kindle root folder (a.k.a. /mnt/us, this is the folder that directly contains `documents` folder ). On the kindle, go to KUAL->KOReader->Tools->Update KOReader. 
+Download the latest version as described in the [Install section](#installation). Copy the **koreader-kindle\*.zip** or koreader-kindle\*.tar.gz** in the kindle root folder (a.k.a. /mnt/us, this is the folder that directly contains `documents` folder ). On the kindle, go to KUAL->KOReader->Tools->Update KOReader. 
 
 Done!
 
