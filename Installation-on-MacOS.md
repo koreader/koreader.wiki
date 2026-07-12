@@ -1,6 +1,6 @@
 ## :warning: Known Issues
 
-- No binarie downloads on the release page yet, but you can download artifacts from each commit/PR tests.
+- No binary downloads on the release page yet, but you can download artifacts from each commit/PR tests.
 - The **App won't ever be sandboxed, hardened, notarized or signed**. If you do not trust the binaries otherwise, please build the app from source yourself.
 
 ## Installation
