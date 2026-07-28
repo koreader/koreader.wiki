@@ -14,6 +14,8 @@ vellum install koreader
 
 ## Installation via Toltec
 
+- WARNING!: KOReader on Toltec is outdated, and it's subject to sunset soon. Consider this deprecated, upgrade your device and use Vellum (CLI or via reManager) instead.
+
 1. Install [Toltec](https://toltec-dev.org/) (check system version requirements on their website *before* attempting anything!)
 2. Run: 
 ```
