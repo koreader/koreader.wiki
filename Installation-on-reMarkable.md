@@ -1,14 +1,13 @@
-## Installation via reManager
+## Installation via reManager (RECOMMENDED METHOD!)
 
 0. Follow the [instructions](https://github.com/rmitchellscott/reManager#installation) to install reManager on your PC or Mac
 1. Install the koreader package
 
 ## Installation via Vellum
 
-- Using reManager is recommended, which is a frontend for Vellum and also manages xovi modding framework configurations, has sane defaults, instructions and recommendations. Using raw Vellum command line interface is for advanced users comfortable with how reMarkable modding ecosystem works.
-
 1. Install [Vellum](https://github.com/vellum-dev/vellum-cli#installation)
-2. Run: 
+2. Install any [launcher](https://vellum.delivery/#/?category=launchers) that would suit your needs, and set it up. (Setup guide is out of scope for this guide.)
+3. Run: 
 ```
 vellum install koreader
 ```
