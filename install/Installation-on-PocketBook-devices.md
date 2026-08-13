@@ -32,4 +32,4 @@ If you're interested have a look at https://github.com/jjrrw174/PocketBook-Deskt
 
 On some devices a firmware update will remove KOReader launcher icon. To solve it see https://github.com/koreader/koreader/issues/12143#issuecomment-2507825532
 
-As of May 18th 2026 it is not possible to make KOreader run on PocketBook InkPad One because it has a different type of processor and 64 bit architecture. Unlike all other PocketBook readers that run on 32bit allwinner InkPad One runs on Rockchip RK3566. It looks like devices with firmware with number 6.10,xyz can run KOreader and devices with firmware number 6.11.xyz can't yet. 
+As of August 13th 2026 you can not install release KOreader on PocketBook InkPad One because it has a different type of processor and 64 bit architecture. Use installer from https://github.com/koreader/koreader/issues/15018#issuecomment-5120670219 . This should be corrected in Release 2026/09 or perhaps recent nightly builds. 
