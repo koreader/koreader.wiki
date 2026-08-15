@@ -15,10 +15,10 @@ In general, the newer the device, the trickier it gets.
 **2) Kindle OTA updates are blocked**\
 **3) You removed temporary filler files to prevent OTA**
 
-Refer to the original instructions/sources of the Jailbreaking method for details and help, if you are uncertain.
+Refer to the original instructions/sources of the jailbreaking method for details and help, if you are uncertain.
 
 To open KOReader, you will need to have its **files copied** to Kindle as well as a **launcher**.
-As of August 2026, there are a few ways to install and launch KOReader depending on the firmware and Jailbreak method used. This guide sorts the installation types from most recent to legacy.
+As of August 2026, there are a few ways to install and launch KOReader depending on the firmware and the jailbreak method used. This guide sorts the installation types from most recent to legacy.
 
 For **non-touch** devices such as the Kindle 4 Non-Touch (NT), Kindle 3 Keyboard, and Kindle 2, refer to "Manual copying and KUAL (deprecated starting from FW 5.19.4)" installation method below. Certain minor features may currently still be unavailable on these devices. Don't hesitate to check and open an issue if you encounter such a problem.
 
@@ -32,11 +32,11 @@ To install KOReader, enable Wi-Fi on Kindle and search for these commands in Kin
 `;kpm install koreader`
 This should install KOReader in `/mnt/us/koreader` as well as a scriplet in `documents` folder. You should see a new "book" (the scriplet) among Kindle documents. Tap this book to open KOReader.
 
-Alternatively, if you don't see the scriplet, search for `;kpm launch koreader`. Also please report the scriplet not appearing issue so it can be fixed.
+Alternatively, if you don't see the scriplet, search for `;kpm launch koreader`. Also please report the scriplet not appearing issue on Discord so it can be fixed.
 
 Should you wish to delete KOReader, search for `;kpm uninstall koreader`.
 
-**Keep in mind that KPM is an experimental installation method and there might be KPM-specific bugs in KOReader. Feel free to report such bugs in [KMC](https://discord.gg/kindle-modding-community-1083603487025274911) discord server and KOReader's GitHub Issues page.**
+**Keep in mind that KPM is an experimental installation method and there might be KPM-specific bugs in KOReader. Feel free to report such bugs in [KMC](https://discord.gg/kindle-modding-community-1083603487025274911) Discord server and KOReader's GitHub Issues page.**
 
 ***
 
@@ -81,7 +81,7 @@ If you have Jailbroken your Kindle using even older JB methods (LanguageBreak, W
 ## What else to know and install
 [**KOReader User Guide**](https://koreader.rocks/user_guide/) - it is strongly recommended to read the guide. It is a well-structured documentation with thorough explanations of KOReader features.
 
-[KOmpanion](https://github.com/[notmarek/koreader-companion](https://github.com/notmarek/koreader-companion)) - if your Kindle supports KPM and scriplets, install KOmpanion by searching for `;kpm install kompanion` in the Kindle search bar. This will allow you to copy your EPUB books (other formats support pending) in KOReader directly from Kindle documents list. Again, this is an experimental feature, so feel free to report about issues on [KMC](https://discord.gg/kindle-modding-community-1083603487025274911) discord server.
+[KOmpanion](https://github.com/[notmarek/koreader-companion](https://github.com/notmarek/koreader-companion)) - if your Kindle supports KPM and scriplets, install KOmpanion by searching for `;kpm install kompanion` in the Kindle search bar. This will allow you to copy your EPUB books (other formats support pending) in KOReader directly from Kindle documents list. Again, this is an experimental feature, so feel free to report about issues on [KMC](https://discord.gg/kindle-modding-community-1083603487025274911) Discord server.
 
 **Install plugins and patches (optional)** - feel free to install plugins and patches to `koreader/plugins` and `koreader/patches` folders, respectively. Keep in mind that most of them are not endorsed by KOReader developers and there might be broken features and KOReader crashes. Refer to their respective origins for debugging.
 
