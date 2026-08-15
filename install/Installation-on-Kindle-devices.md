@@ -27,9 +27,13 @@ For **non-touch** devices such as the Kindle 4 Non-Touch (NT), Kindle 3 Keyboard
 ## 1) Kindle Package Manager (KPM)
 If you have jailbroken your Kindle with WinterBreak (around June 2026 and later), SpringBreak, Sanctuary, Véra, and other JBs released afterwards, you should have Kindle Package Manager (KPM) bundled with Kindle.
 To install KOReader, enable Wi-Fi on Kindle and search for these commands in Kindle search bar one by one:
+
 `;kpm update`
+
 `;kpm upgrade`
+
 `;kpm install koreader`
+
 This should install KOReader in `/mnt/us/koreader` as well as a scriplet in `documents` folder. You should see a new "book" (the scriplet) among Kindle documents. Tap this book to open KOReader.
 
 Alternatively, if you don't see the scriplet, search for `;kpm launch koreader`. Also please report the scriplet not appearing issue on Discord so it can be fixed.
