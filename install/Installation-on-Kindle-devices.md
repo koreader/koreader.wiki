@@ -34,7 +34,7 @@ To install KOReader, enable Wi-Fi on Kindle and search for these commands in Kin
 
 `;kpm install koreader`
 
-This should install KOReader in `/mnt/us/koreader` as well as a scriplet in `documents` folder. You should see a new "book" (the scriplet) among Kindle documents. Tap this book to open KOReader.
+This should install KOReader in `/mnt/us/koreader` as well as a scriplet in `documents` folder. You should see a new "book" (the scriplet) among Kindle documents. Tap it to open KOReader.
 
 Alternatively, if you don't see the scriplet, search for `;kpm launch koreader`. Also please report the scriplet not appearing issue on Discord so it can be fixed.
 
