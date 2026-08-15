@@ -25,7 +25,7 @@ For **non-touch** devices such as the Kindle 4 Non-Touch (NT), Kindle 3 Keyboard
 ***
 
 ## 1) Kindle Package Manager (KPM)
-If have jailbroken your Kindle with WinterBreak (around June 2026 and later), SpringBreak, Sanctuary, Véra, and other JBs released afterwards, you should have Kindle Package Manager (KPM) bundled with Kindle.
+If you have jailbroken your Kindle with WinterBreak (around June 2026 and later), SpringBreak, Sanctuary, Véra, and other JBs released afterwards, you should have Kindle Package Manager (KPM) bundled with Kindle.
 To install KOReader, enable Wi-Fi on Kindle and search for these commands in Kindle search bar one by one:
 `;kpm update`
 `;kpm upgrade`
@@ -54,7 +54,7 @@ If you have jailbroken your Kindle using older WinterBreak (before June 2026), W
 ***
 
 ## 3) Manual copying and Booklet
-If you have Jailbroken your Kindle using even older JB methods (LanguageBreak, WatchThis, KindleBreak, Legacy), you can use a Booklet as a launcher.
+If you have jailbroken your Kindle using even older JB methods (LanguageBreak, WatchThis, KindleBreak, Legacy), you can use a Booklet as a launcher.
 1. Read [this section at the end of the page](#err-there-are-four-kindle-packages-to-choose-from-which-do-i-pick) to figure out which Kindle release you want to download. E.g., you will need "koreader-kindle**hf**" package if your Kindle FW is at or above 5.16.3.
       1. Download the latest Kindle package from [this page](https://github.com/koreader/koreader/releases).
       1. Unzip the whole archive into the Kindle's USB root directory. `koreader` and `extensions` must end up in "USB root" of Kindle.
