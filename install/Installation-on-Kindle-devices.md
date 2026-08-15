@@ -35,8 +35,9 @@ This should install KOReader in `/mnt/us/koreader` as well as a scriplet in `doc
 Alternatively, if you don't see the scriplet, search for `;kpm launch koreader`. Also please report the scriplet not appearing issue on Discord so it can be fixed.
 
 Should you wish to delete KOReader, search for `;kpm uninstall koreader`.
+If the KPM method doesn't work for you, feel free to try other methods below.
 
-**Keep in mind that KPM is an experimental installation method and there might be KPM-specific bugs in KOReader. Feel free to report such bugs in [KMC](https://discord.gg/kindle-modding-community-1083603487025274911) Discord server and KOReader's GitHub Issues page.**
+**Please keep in mind that KPM is an experimental installation method and there might be KPM-specific bugs in KOReader. Feel free to report such bugs in [KMC](https://discord.gg/kindle-modding-community-1083603487025274911) Discord server and KOReader's GitHub Issues page.**
 
 ***
 
@@ -92,7 +93,7 @@ If you have jailbroken your Kindle using even older JB methods (LanguageBreak, W
 
 ## OTA Update of KOReader
 1. In KOReader, open Top menu - "Hamburger" icon - Update. Internet connection needed, of course.
-1. Default channel is stable, but you can also select Development (Nighlty). For details about their differences, see https://github.com/koreader/koreader/issues/11068
+1. Default channel is stable, but you can also select Development (Nighlty). For details about their differences, see [FAQ: How to track latest nightly builds](https://github.com/koreader/koreader/issues/11068)
 1. Most of the time OTA updates work seamlessly. Should you encounter any problems with OTA updating, refer to "Manual Update" section below.
 
 
