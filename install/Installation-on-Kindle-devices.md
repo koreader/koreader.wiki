@@ -25,7 +25,7 @@ For **non-touch** devices such as the Kindle 4 Non-Touch (NT), Kindle 3 Keyboard
 ***
 
 ## 1) Kindle Package Manager (KPM)
-If you have jailbroken your Kindle with WinterBreak (around June 2026 and later), SpringBreak, Sanctuary, Véra, and other JBs released afterwards, you should have Kindle Package Manager (KPM) bundled with Kindle.
+If you have jailbroken your Kindle with updated WinterBreak (around June 2026 and later), updated AdBreak or NoseBleed (around August 2026 and later), SpringBreak, Sanctuary, Véra, and other JBs released afterwards, you should have Kindle Package Manager (KPM) bundled with Kindle.
 To install KOReader, enable Wi-Fi on Kindle and search for these commands in Kindle search bar one by one:
 
 `;kpm update`
@@ -35,6 +35,8 @@ To install KOReader, enable Wi-Fi on Kindle and search for these commands in Kin
 `;kpm install koreader`
 
 This should install KOReader in `/mnt/us/koreader` as well as a scriplet in `documents` folder. You should see a new "book" (the scriplet) among Kindle documents. Tap it to open KOReader.
+
+KPM-installed KOReader supports OTA updates from within KOReader as well as KPM-side updates. 
 
 Alternatively, if you don't see the scriplet, search for `;kpm launch koreader`. Also please report the scriplet not appearing issue on Discord so it can be fixed.
 
@@ -46,7 +48,7 @@ If the KPM method doesn't work for you, feel free to try other methods below.
 ***
 
 ## 2) Manual copying and scriplet
-If you have jailbroken your Kindle using older WinterBreak (before June 2026), WinterBreak2, AdBreak, or NoseBleed, you will need to copy KOReader files and a **scriplet** manually.
+If you have jailbroken your Kindle using older WinterBreak (before June 2026), WinterBreak2, older AdBreak or NoseBleed (before August 2026), you will need to copy KOReader files and a **scriplet** manually.
 
 1. Read [this section at the end of the page](#err-there-are-four-kindle-packages-to-choose-from-which-do-i-pick) to figure out which Kindle release you want to download. E.g., you will need "koreader-kindle**hf**" package if your Kindle FW is at or above 5.16.3.
       1. Download the latest Kindle package from [this page](https://github.com/koreader/koreader/releases).
