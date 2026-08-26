@@ -1,6 +1,8 @@
 ## Supported Devices
 KOReader can be installed on all *jailbroken* Kindle devices.
 
+# **IMPORTANT: KOReader barely supports Amazon-specific book formats like MOBI, KFX, AZW3. Use EPUB instead.**
+
 **NOTE:** The ability to jailbreak a Kindle device depends on both the model, the specific variant of its model, and the current firmware version (FW) it's running. Detailing the whole process is out of scope for this document, so, please check the current state of things on [Kindle Modding](https://kindlemodding.org/jailbreaking/) and [MobileRead](https://www.mobileread.com/forums/forumdisplay.php?f=150). Currently, [Find My Jailbreak](https://kindlemodding.org/jailbreak-wizard.html) should be a good starting point for relatively modern Kindles, and [this thread](https://www.mobileread.com/forums/showthread.php?t=320564) for older ones.
 In general, the newer the device, the trickier it gets.
 
@@ -74,12 +76,23 @@ If you have jailbroken your Kindle using even older JB methods (LanguageBreak, W
 
 ***
 
-## 4) Manual copying and KUAL (deprecated starting from FW 5.19.4)
-1. KUAL cannot be start on Kindles with firmware 5.19.4 and above because Amazon phased out underlying system mechanism necessary for KUAL.
+## 4) Manual copying and KUALA (for Kindle firmware 5.16.3 or above)
 1. Read [this section at the end of the page](#err-there-are-four-kindle-packages-to-choose-from-which-do-i-pick) to figure out which Kindle release you want to download. E.g., you will need "koreader-kindle**hf**" package if your Kindle FW is at or above 5.16.3.
       1. Download the latest Kindle package from [this page](https://github.com/koreader/koreader/releases).
       1. Unzip the whole archive into the Kindle's USB root directory. `koreader` and `extensions` must end up in "USB root" of Kindle.
+1. You will need to have KUALA (**K**indle **U**nified **A**pplication **L**auncher **After** Java) installed on Kindle:
+      1. Download the latest release of KUALA from [here](https://github.com/kasparcode/kuala/releases)
+      1. Extract `documents` and `kuala` folders to Kindle's USB root folder.
+1. Safely eject and unplug Kindle from PC.
+1. Open KUALA in Kindle and select KOReader - Start KOReader.
+1. Alternatively, use "Start KOReader (no framework)" if you need to free up more RAM before opening KOReader. Although it will take longer to exit from KOReader.
+
+## 5) Manual copying and KUAL (for Kindle firmware <5.16.3)
+1. Read [this section at the end of the page](#err-there-are-four-kindle-packages-to-choose-from-which-do-i-pick) to figure out which Kindle release you want to download. E.g., you will need "koreader-kindle**pw2**" package if your Kindle FW is lower than 5.16.3.
+      1. Download the latest Kindle package from [this page](https://github.com/koreader/koreader/releases).
+      1. Unzip the whole archive into the Kindle's USB root directory. `koreader` and `extensions` must end up in "USB root" of Kindle.
 1. You will need to have KUAL (**K**indle **U**nified **A**pplication **L**auncher) installed on Kindle. See [this guide](https://kindlemodding.org/jailbreaking/Legacy/post-jailbreak/installing-kual-mrpi/) for details, if not already done.
+1. Safely eject and unplug Kindle from PC.
 1. Open KUAL in Kindle and select KOReader - Start KOReader.
 1. Alternatively, use "Start KOReader (no framework)" if you need to free up more RAM before opening KOReader. Although it will take longer to exit from KOReader.
 
