@@ -1,7 +1,7 @@
 ## Supported Devices
 KOReader can be installed on all *jailbroken* Kindle devices.
 
-# **IMPORTANT: KOReader barely supports Amazon-specific book formats like MOBI, KFX, AZW3. Use EPUB instead.**
+# **IMPORTANT: KOReader’s best supported format is EPUB. Other formats like MOBI may not support all features. KFX is not supported at all. DRM-protected books are not supported either.**
 
 **NOTE:** The ability to jailbreak a Kindle device depends on both the model, the specific variant of its model, and the current firmware version (FW) it's running. Detailing the whole process is out of scope for this document, so, please check the current state of things on [Kindle Modding](https://kindlemodding.org/jailbreaking/) and [MobileRead](https://www.mobileread.com/forums/forumdisplay.php?f=150). Currently, [Find My Jailbreak](https://kindlemodding.org/jailbreak-wizard.html) should be a good starting point for relatively modern Kindles, and [this thread](https://www.mobileread.com/forums/showthread.php?t=320564) for older ones.
 In general, the newer the device, the trickier it gets.
