@@ -119,7 +119,7 @@ If you have jailbroken your Kindle using even older JB methods (LanguageBreak, W
 ## Manual Update
 If your KOReader installation got damaged, or OTA update fails, you can always restore KOReader functionality by a manual update.
 1. Make sure your problems are not related to a plugin or a patch (refer to their origins for help).
-1. Download the latest version as described in the [Install section](#installation). Copy the **koreader-kindle\*.zip** or **koreader-kindle\*.tar.gz** in the Kindle USB root folder, agreeing to **overwrite** files. Open KUALA (or KUAl), go to KOReader -> Tools -> Update KOReader.
+1. Download the latest version as described in the [Install section](#installation). Copy the **koreader-kindle\*.zip** or **koreader-kindle\*.tar.gz** in the Kindle USB root folder, agreeing to **overwrite** files. Open KUALA (or KUAL), go to KOReader -> Tools -> Update KOReader.
 1. Your settings will be preserved, as long as you don't delete `koreader` folder.
 
 
