@@ -33,6 +33,7 @@ You can download dictionaries from the internet within KOReader as shown [here.]
 - [Fictionaries](https://fictionary.gumroad.com/) provides dictionaries for various speculative fiction books and series.
 - [World Factbooks Archive](https://github.com/MilkMp/CIA-World-Factbooks-Archive-1990-2025) provides 36 years of CIA's World Factbook dictionaries in StarDict format.
 - [DPD](https://github.com/digitalpalidictionary/dpd-db) provides high quality Pāḷi-to-English dictionary in multiple formats including Stardict. They also provide other Pāḷi, Sanskrit, and Sinhala language dictionaries [here](https://github.com/digitalpalidictionary/other-dictionaries).
+- [Ordbøkene for lesebrett](https://github.com/sinic/ordboekene-for-lesebrett) provides StarDict versions of high quality monolingual Norwegian dictionaries for Bokmål and Nynorsk.
 
 **Abandoned**
 
