@@ -98,7 +98,7 @@ NOTE: the use of negated values when declaring the mapping (to avoid conflicts w
 
 ### How to find the keys in the logs?
 
-1. Enable the verbose logs
+1. Enable the verbose logs in the file browser
   - Check Settings > More tools > Developer options > Enable debug logging
   - Check Settings > More tools > Developer options > Enable verbose debug logging
 2. Press each button on your device
