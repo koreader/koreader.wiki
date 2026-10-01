@@ -1,5 +1,7 @@
 The calibre plugin supports sending documents from your calibre library using a wireless connection. It also supports searching across the calibre metadata available on the device.
 
+Please note that KOReader uses the Calibre **Wireless Server**, not the Calibre **Content Server**. Make sure you follow this guide on how to enable the correct feature!
+
 ## 1. Metadata search
 
 **TODO**
@@ -7,17 +9,17 @@ The calibre plugin supports sending documents from your calibre library using a 
 ## 2. Wireless client
 
 To use this plugin you need to keep your PC that runs Calibre and your KOReader device in one local network usually in one router. Then start your Calibre wireless device connection as the following screenshot shows:
-[![Start calibre wireless connection](https://github.com/koreader/koreader/wiki/screenshots/calibre_companion_start.png)](https://github.com/koreader/koreader/wiki/screenshots/calibre_companion_start.png)
+[![Starting calibre wireless connection from Toolbar → Connect/Share → Start wireless connection](https://github.com/koreader/koreader/wiki/screenshots/calibre_companion_start.png)](https://github.com/koreader/koreader/wiki/screenshots/calibre_companion_start.png)
 
 Use the default option in the popup window should be OK as for Calibre version 4.19.
 
 After the calibre wireless device connection is established (the red indicator of the connection button changes into green), go to the plugin tab of KOReader and select "Connect" option in the "Calibre" plugin. If all things go right Koreader should say "Connected to Calibre Server at _somehost:someport_" and your Calibre should recognize KOReader as a wireless device like this:
-[![Connected calibre server](https://github.com/koreader/koreader/wiki/screenshots/calibre_companion_connected.png)](https://github.com/koreader/koreader/wiki/screenshots/calibre_companion_connected.png)
+[![Connected calibre server showing notification “Device: Wireless Device: Koreader detected.”](https://github.com/koreader/koreader/wiki/screenshots/calibre_companion_connected.png)](https://github.com/koreader/koreader/wiki/screenshots/calibre_companion_connected.png)
 
 You can send one or more documents to your KOreader device from your Calibre Library now:
-[![Send documents to KOReader](https://github.com/koreader/koreader/wiki/screenshots/calibre_companion_send.png)](https://github.com/koreader/koreader/wiki/screenshots/calibre_companion_send.png)
+[![Send documents to KOReader using Book Menu → Send to Device → Send to Main Memory](https://github.com/koreader/koreader/wiki/screenshots/calibre_companion_send.png)](https://github.com/koreader/koreader/wiki/screenshots/calibre_companion_send.png)
 
-Note that if it's the first time you run Calibre plugin, you may be prompted to choose the "Inbox" directory in which the received documents will be saved.
+Note that if it’s the first time you run Calibre plugin, you may be prompted to choose the "Inbox" directory in which the received documents will be saved.
 
 If your device doesn't show up but you can connect to Calibre on your ereader, your wifi is probably disabled after being inactive.
 
