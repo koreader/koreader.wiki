@@ -98,11 +98,11 @@ NOTE: the use of negated values when declaring the mapping (to avoid conflicts w
 
 ### How to find the keys in the logs?
 
-1. Enable the verbose logs in the file browser
-  - Check Settings > More tools > Developer options > Enable debug logging
-  - Check Settings > More tools > Developer options > Enable verbose debug logging
+1. Enable the verbose logs in the file browser:
+  - Check Top menu > "Hamburger menu" icon (three lines) > Help > Report a bug > Enable verbose logging
+  - Agree to restart KOReader
 2. Press each button on your device
-3. Open the `koreader/crash.log` file
+3. Open the `koreader/crash.log` file.
 4. Search for lines with the following pattern: `DEBUG key event`
 
 For instance, pressing the _Menu_, _Previous page_, _Next page_ and _Home_ buttons on a PocketBook device generates the following lines in the log file:
