@@ -1,6 +1,6 @@
 # What is key mapping?
 
-KoReader supports key mapping, i.e. associate different actions to physical buttons (for devices such as Kobo, PocketBook, etc.).
+KOReader supports key mapping, i.e. associate different actions to physical buttons (for devices such as Kobo, PocketBook, etc.).
 
 # How does key mapping work?
 
@@ -123,7 +123,7 @@ For instance, pressing the _Menu_, _Previous page_, _Next page_ and _Home_ butto
 
 A common use-case for changing key mapping is to invert the _Next page_ and _Previous page_ buttons.
 
-**Important note:** recent versions of KoReader have a built-in feature for inverting page turn buttons (under Settings > Navigation > Physical buttons > Invert page turn buttons), so this key mapping trick is now obsolete.
+**Important note:** recent versions of KOReader have a built-in feature for inverting page turn buttons (under Settings > Navigation > Physical buttons > Invert page turn buttons), so this key mapping trick is now obsolete.
 
 For inverting page turn buttons, simply swap the keys associated with the `"RPgBack"` and `"RPgFwd"` events.
 
@@ -148,4 +148,4 @@ return {
 
 ## Complex use-cases (for advanced users)
 
-`event_map.lua` is limited to associating predefined actions with each button. It is however possible to create customized actions, but this requires patching the KoReader code. See [this discussion](https://github.com/koreader/koreader/issues/9695#issuecomment-2476920164) for more details.
+`event_map.lua` is limited to associating predefined actions with each button. It is however possible to create customized actions, but this requires patching the KOReader code. See [this discussion](https://github.com/koreader/koreader/issues/9695#issuecomment-2476920164) for more details.
