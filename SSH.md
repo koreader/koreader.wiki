@@ -21,7 +21,7 @@ This menu contains the following items:
 * Check `SSH server`
 * A pop-up will open with the IP address of the server. If the pop-up does not list such an IP address, the operation was unsucessful (is your device actually connected to the internet?)
 
-From your PC, use any standard SFTP client to connect to the device using its specific IP address (shown when starting the SSH server and available under network info), and port `2222` (the standard SFTP port is 22). Use `root` as both username and password. 
+From your PC, use any standard SFTP client to connect to the device using its specific IP address (shown when starting the SSH server and available under network info), and port `2222` (the standard SFTP port is 22). Use `root` as both username and password. Use `reader` as username on Pocketbook devices.
 
 The following image show the connection configuration screen for [FileZilla](https://filezilla-project.org/):
 
