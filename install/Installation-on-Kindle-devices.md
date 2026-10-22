@@ -15,7 +15,7 @@ In general, the newer the device, the trickier it gets.
 **The following steps assume that:**\
 **1) You have already jailbroken your Kindle and all required post-JB steps are complete**\
 **2) Kindle OTA updates are blocked**\
-**3) You removed temporary filler files to prevent OTA**
+**3) You removed temporary filler files to prevent OTA (and emptied the Trash/Recycle bin!)**
 
 Refer to the original instructions/sources of the jailbreaking method for details and help, if you are uncertain.
 
