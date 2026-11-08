@@ -36,6 +36,7 @@ You can download dictionaries from the internet within KOReader as shown [here.]
 - [DPD](https://github.com/digitalpalidictionary/dpd-db) provides high quality Pāḷi-to-English dictionary in multiple formats including Stardict. They also provide other Pāḷi, Sanskrit, and Sinhala language dictionaries [here](https://github.com/digitalpalidictionary/other-dictionaries).
 - [Ordbøkene for lesebrett](https://github.com/sinic/ordboekene-for-lesebrett) provides StarDict versions of high quality monolingual Norwegian dictionaries for Bokmål and Nynorsk.
 - [Greenfield New Testament Greek-English Lexicon](https://github.com/open-greek/greenfield-nt-lexicon/releases/latest) provides a public-domain Greek-to-English StarDict dictionary with 5,334 headwords.
+- The [StarWiki](https://github.com/oneorseveralcats/starwiki) project provides the introduction section of Wikipedia articles in StarDict format for the top 1 million articles in a growing list of languages.
 
 **Abandoned**
 
