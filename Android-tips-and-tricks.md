@@ -146,6 +146,10 @@ Note: After applying the permission changes in step 2, it is important to close 
 
 These devices have a quirk with the E-ink controller: if `persist.mode.global` is not `0`, the driver will not function correctly. The official Tolino app sets this value to `8000`, but this can be reliably set back to `0` by going into the AOSP settings, scroll around to trigger a screen refresh, and then launching KOReader.
 
+## Follow the device's orientation (auto-rotate)
+
+KOReader on Android does not follow the accelerometer: it keeps the rotation set in Settings → Screen → Rotation ([#13038](https://github.com/koreader/koreader/issues/13038); native support is in progress in [#15507](https://github.com/koreader/koreader/pull/15507)). Until then, the third-party plugin [koreader-follow-rotation](https://github.com/6801318d8d/koreader-follow-rotation) makes KOReader turn with the device like other apps, with no rebuild, also on the F-Droid build: copy its `followrotation.koplugin` folder into `koreader/plugins/` and restart KOReader. The system rotation lock still works; while the plugin is enabled, KOReader's own Rotation menu no longer locks the orientation.
+
 ## Other settings
 
 **Enable USB debugging**: Apps > top right hamburger icon > App Management > USB Debug Mode: enable
