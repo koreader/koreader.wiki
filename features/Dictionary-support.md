@@ -25,6 +25,7 @@ Since *v2020.04* you can override the directory where dictionaries are installed
 ### Where to find dictionaries
 You can download dictionaries from the internet within KOReader as shown [here.](https://github.com/koreader/koreader/wiki/Dictionary-download)
 
+- [inkdict](https://github.com/6801318d8d/inkdict), a fork of reader.dict, builds monolingual and bilingual StarDict dictionaries from [Wiktionary](https://www.wiktionary.org/) dumps on your own computer (for example English words explained in Italian, from the Italian Wiktionary), with a graphical interface for Windows and Linux.
 - [ai-dictionary-koreader](https://github.com/SahandMalaei/ai-dictionary-koreader) provides AI-enhanced explanations, simplifications, and definitions. You need an OpenAI compatible endpoint. Not a dictionary in the technical sense but a plugin, so follow the installation instructions in that repo, not the ones here.
 - The [reader.dict](https://www.reader-dict.com) (ex "BoboTiG/ebook-reader-dict") project provides StarDict dumps of [Wiktionary](https://www.wiktionary.org/) dictionaries. The monolingual versions are free, the bilingual ones are paid.
 - The [WikDict](https://www.wikdict.com) project provides free bilingual dictionaries based on [Wiktionary](https://www.wiktionary.org/) for a lot of language pairs. StarDict versions can be [downloaded from here](https://download.wikdict.com/dictionaries/stardict/).
@@ -49,7 +50,6 @@ You can download dictionaries from the internet within KOReader as shown [here.]
 - It is also possible to convert [dict.cc](https://www.dict.cc/) dictionaries to the StarDict format with [dictcc-stardict](https://github.com/Linus789/dictcc-stardict).
 - Some freely available dictionaries can be converted to the StarDict format with [stardicter](https://blog.cihar.com/archives/2017/01/27/stardicter-011/). See also [wiktionary-to-stardict](https://gitlab.com/artefact2/wiktionary-to-stardict).
 - You can convert OPF or EPUB to StarDict via [Kindling](https://github.com/ciscoriordan/kindling#stardict-export).
-- [inkdict](https://github.com/6801318d8d/inkdict), a fork of reader.dict, builds monolingual and bilingual StarDict dictionaries from [Wiktionary](https://www.wiktionary.org/) dumps on your own computer (for example English words explained in Italian, from the Italian Wiktionary), with a graphical interface for Windows and Linux.
 - You may also be able to use `DICT` files used by the [standard dictd daemon](https://manpages.debian.org/dictd) and the related [dict packages](https://packages.debian.org/search?keywords=dict-) that contain `.dict` files. Those files can be converted to `stardict` format using the `/usr/lib/stardict-tools/dictd2dic` command provided in the `stardict-tools` package, although it seems to fail to create the necessary metadata files like the `.ifo` file.
 
 ### HTML encoding within StarDict dictionaries supported
