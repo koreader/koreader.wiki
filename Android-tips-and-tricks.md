@@ -150,6 +150,13 @@ These devices have a quirk with the E-ink controller: if `persist.mode.global` i
 
 KOReader on Android does not follow the accelerometer: it keeps the rotation set in Settings → Screen → Rotation ([#13038](https://github.com/koreader/koreader/issues/13038); native support is in progress in [#15507](https://github.com/koreader/koreader/pull/15507)). Until then, the third-party plugin [koreader-follow-rotation](https://github.com/6801318d8d/koreader-follow-rotation) makes KOReader turn with the device like other apps, with no rebuild, also on the F-Droid build: copy its `followrotation.koplugin` folder into `koreader/plugins/` and restart KOReader. The system rotation lock still works; while the plugin is enabled, KOReader's own Rotation menu no longer locks the orientation.
 
+## Smoother scrolling in continuous mode
+
+In continuous mode, a drag can feel slow to start and then jerky. Two causes, two fixes:
+
+- **Activation delay.** While the menus open with a swipe (Settings → Taps and gestures → Activate menu, by default "swipe and tap") or multiswipes are on, KOReader waits 500 ms before a drag scrolls. Set Settings → Taps and gestures → Scrolling → Activation delay to 0 ms. A swipe that opens a menu then moves the page for a moment before it snaps back.
+- **Redraw cap.** Scrolling redraws at most 30 times per second on every non-eInk device ([#12947](https://github.com/koreader/koreader/issues/12947)): about 23 frames per second on a 120 Hz tablet. The third-party plugin [koreader-scroll-tuning](https://github.com/6801318d8d/koreader-scroll-tuning) raises the cap to 120 per second (56 frames per second on the same tablet) and halves the movement needed before a drag starts; it also works on the F-Droid build. Copy its `scrolltuning.koplugin` folder into `koreader/plugins/` and restart KOReader.
+
 ## Other settings
 
 **Enable USB debugging**: Apps > top right hamburger icon > App Management > USB Debug Mode: enable
