@@ -25,7 +25,7 @@ Since *v2020.04* you can override the directory where dictionaries are installed
 ### Where to find dictionaries
 You can download dictionaries from the internet within KOReader as shown [here.](https://github.com/koreader/koreader/wiki/Dictionary-download)
 
-- [ai-dictionary-koreader](https://github.com/SahandMalaei/ai-dictionary-koreader) provides AI-enhanced explanations, simplifications, and definitions. You need an OpenAI compatible endpoint. Not a KOReader's dictionary in the technical term (it's a plugin for KOReader).
+- [ai-dictionary-koreader](https://github.com/SahandMalaei/ai-dictionary-koreader) provides AI-enhanced explanations, simplifications, and definitions. You need an OpenAI compatible endpoint. Not a dictionary in the technical sense but a plugin, so follow the installation instructions in that repo, not the ones here.
 - The [reader.dict](https://www.reader-dict.com) (ex "BoboTiG/ebook-reader-dict") project provides StarDict dumps of [Wiktionary](https://www.wiktionary.org/) dictionaries. The monolingual versions are free, the bilingual ones are paid.
 - The [WikDict](https://www.wikdict.com) project provides free bilingual dictionaries based on [Wiktionary](https://www.wiktionary.org/) for a lot of language pairs. StarDict versions can be [downloaded from here](https://download.wikdict.com/dictionaries/stardict/).
 - [wiktionary_stardict](https://xxyzz.github.io/wiktionary_stardict/): Monolingual and bilingual dictionaries based on Wiktionary. Updated monthly.
