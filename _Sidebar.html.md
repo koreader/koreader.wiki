@@ -80,6 +80,7 @@
 * [Time sync](https://github.com/koreader/koreader/wiki/Time-sync)
 * [Vocabulary builder](https://github.com/koreader/koreader/wiki/Vocabulary-builder)
 * [Wallabag](https://github.com/koreader/koreader/wiki/Wallabag)
+* [AI Dictionary](https://github.com/SahandMalaei/ai-dictionary-koreader) (third-party)
 * [Follow device rotation](https://github.com/6801318d8d/koreader-follow-rotation) (third-party, Android)
 * [Scroll tuning](https://github.com/6801318d8d/koreader-scroll-tuning) (third-party, Android)
 
