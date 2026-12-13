@@ -10,7 +10,7 @@ placeholder: edit, please.
 
 **Question:** why scroll slow?
 
-**Answer:** Something something history and something target devices / shared source
+**Answer:** KOReader is aimed first at eInk readers, where every redraw is slow, and Android runs the same code: scrolling redraws at most 30 times per second on every non-eInk device ([#12947](https://github.com/koreader/koreader/issues/12947)), and a drag starts only after the finger has moved 35 density-independent pixels. See [Smoother scrolling in continuous mode](https://github.com/koreader/koreader/wiki/Android-tips-and-tricks#smoother-scrolling-in-continuous-mode) for a setting and a third-party plugin that help.
 
 **Question:** why common android feature not?
 
