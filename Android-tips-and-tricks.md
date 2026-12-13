@@ -152,10 +152,13 @@ KOReader on Android does not follow the accelerometer: it keeps the rotation set
 
 ## Smoother scrolling in continuous mode
 
-In continuous mode, a drag can feel slow to start and then jerky. Two causes, two fixes:
+In continuous mode, a drag can feel slow to start and then jerky. Three causes:
 
 - **Activation delay.** While the menus open with a swipe (Settings → Taps and gestures → Activate menu, by default "swipe and tap") or multiswipes are on, KOReader waits 500 ms before a drag scrolls. Set Settings → Taps and gestures → Scrolling → Activation delay to 0 ms. A swipe that opens a menu then moves the page for a moment before it snaps back.
-- **Redraw cap.** Scrolling redraws at most 30 times per second on every non-eInk device ([#12947](https://github.com/koreader/koreader/issues/12947)): about 23 frames per second on a 120 Hz tablet. The third-party plugin [koreader-scroll-tuning](https://github.com/6801318d8d/koreader-scroll-tuning) raises the cap to 120 per second (56 frames per second on the same tablet) and halves the movement needed before a drag starts; it also works on the F-Droid build. Copy its `scrolltuning.koplugin` folder into `koreader/plugins/` and restart KOReader.
+- **Pan threshold.** A touch becomes a drag only after it has moved 35 density-independent pixels, about 7 mm on a 270 ppi tablet. Android's own scrolling views start after 8 (Android's touch slop).
+- **Redraw cap.** Scrolling redraws at most 30 times per second on every non-eInk device ([#12947](https://github.com/koreader/koreader/issues/12947)): about 23 frames per second on a 120 Hz tablet.
+
+Only the first has a setting. The third-party plugin [koreader-scroll-tuning](https://github.com/6801318d8d/koreader-scroll-tuning) lowers the pan threshold to 8 density-independent pixels (about 1.5 mm) and raises the redraw cap to 120 per second (56 frames per second on the same tablet). It also keeps a drag scrolling when the finger comes back past its starting height, where KOReader v2026.07.1 freezes the page for about half a second (fixed in the development version by [#16451](https://github.com/koreader/koreader/pull/16451)). It works on the F-Droid build too: copy its `scrolltuning.koplugin` folder into `koreader/plugins/` and restart KOReader.
 
 ## Other settings
 
