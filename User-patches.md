@@ -30,6 +30,7 @@ Names starting with:
 * [2-cre-rotate-japanese-book.lua](https://gist.githubusercontent.com/equwal/28561ed2b44e28989291a9ca367422fc/raw/c20b9987f1fad6964966a0878b9b99c153d39fea/2-cre-rotate-japanese-book.lua): Formats books vertically for Japanese, Chinese etc. The fonts are not rotated -- you need to rotate the font itself. This is usually done with fontforge. [One script that can do it is tategakifont](https://github.com/MyK00L/tategakifont). This solution is hacky and user edits to the patch are recommended. [#11469](https://github.com/koreader/koreader/issues/11469)
 * [2-custom-sort.lua](https://gist.github.com/wfdewith/978e4f8e09f481a480cb1bf645e8d518): An example of what you can do with custom file sorting algorithms.
 * [2-dict-auto-copy-current-definition.lua](https://gist.githubusercontent.com/equwal/1de4816b70dfbed95ba0ae8b3e87bd48/raw/c31239609fab68d2fd4a9a2fc35a9b400055524a/2-dict-auto-copy-current-definition.lua): Possibility to share and/or copy into the clipboard dictionary definitions. [#9336](https://github.com/koreader/koreader/issues/9336)
+* [2-dict-book-language.lua](https://gist.github.com/benoitperrin/f0683940c94228e87dc75065a5b50b7e): In a book that declares its language, the dictionaries for this language come first. [#9410](https://github.com/koreader/koreader/issues/9410)
 * [2-infomessage-opening-filemanager.lua](https://gist.github.com/noxhirsch/47d0cb4ee35980ec3c5bc4fc6f2afd2a) Show InfoMessage while opening the filemanager [#12281](https://github.com/koreader/koreader/issues/12281)
 * [2-limit-crashlog-size.lua](https://gist.github.com/zwim/9896498977c8eeb679b516059e752de7): Limits the size of the `crash.log` file (if available on the platform), can be of interest when verbose debugging is enabled.
 * [2-movable-not-movable.lua](https://gist.githubusercontent.com/equwal/6f39b71af18663dbbe6a7d63f61bae6f/raw/6292a2535c5962aa2c455f5690e9d1c31c144572/2-movable-not-movable.lua): Disable floating window movement? [#9646](https://github.com/koreader/koreader/discussions/9646)
@@ -51,6 +52,3 @@ Names starting with:
 ### Kobo
 * [2-disable-hw-invert.lua](https://gist.github.com/NiLuJe/4be737eb123cf1199590b626be131345): disables hardware inversion for nightmode, in case it's unreliable on your device (generally, *really* old devices).
 * [2-toggle-usbnet.lua](https://gist.github.com/zwim/b0d46fa83d9dbb853324f3e0c17562b5): adds an entry in the `Network` menu to toggle usbnet.
-
-
-
